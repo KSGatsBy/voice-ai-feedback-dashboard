@@ -1,0 +1,29 @@
+{
+  "id": "b64d1973-9a4c-4c8d-a5e1-b1eda374a2f7",
+  "userName": "aasha",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJB_1I8tqQFlauIRONFDIow7zXHvafm-XE3raoAhgfMZGNVbA=mo",
+  "date": "2026-12-09T04:38:38.103Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=b64d1973-9a4c-4c8d-a5e1-b1eda374a2f7",
+  "title": null,
+  "text": "It sometimes makes mistakes but it is well, on good. 💯",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    }
+  ]
+}

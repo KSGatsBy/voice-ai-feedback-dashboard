@@ -1,0 +1,48 @@
+name: Test October-December pipeline every 10 minutes
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: test-window-pipeline
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Run isolated October-December test pipeline
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          OPENAI_MODEL: gbu-azure-gpt-6-luna
+          OPENAI_BASE_URL: https://gw.gburouter.com/v1
+          TEST_MODE: 'true'
+          TEST_START: '2026-10-01T00:00:00+08:00'
+          TEST_END: '2027-01-01T00:00:00+08:00'
+          ANALYSIS_LIMIT: '100000'
+        run: node scripts/test-window-pipeline.mjs
+      - name: Append successful test records to dashboard data
+        env:
+          TEST_RUN_ID: ${{ github.run_id }}
+        run: node scripts/publish-test-results.mjs
+      - name: Save test results and dashboard update
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add comments.json data/test
+          git diff --cached --quiet || git commit -m "Run marked October-December test pipeline"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: october-december-test-${{ github.run_id }}
+          path: data/test/
+          retention-days: 30

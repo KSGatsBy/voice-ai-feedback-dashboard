@@ -1,0 +1,29 @@
+{
+  "id": "d7ea0e92-1721-4e53-91aa-c19d5f65fb79",
+  "userName": "Marty Taylor",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXnNDsNlS1iFOEpwH6_eOIGjGbTHV3e57En3y8aYORRaiCqiN35",
+  "date": "2026-12-11T15:33:50.310Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=d7ea0e92-1721-4e53-91aa-c19d5f65fb79",
+  "title": null,
+  "text": "it works good but it gets in the way. if it could integrate into my Samsung or gboard keyboard taking the place of the regular microphone it would be a definite five-star. but the floating bubble that keeps changing positions is extremely annoying.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

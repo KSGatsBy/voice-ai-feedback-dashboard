@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id41115429"
+    },
+    "name": {
+      "label": "bitburn.org"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-05T12:45:23-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14876363203"
+  },
+  "title": {
+    "label": "Very good tool!"
+  },
+  "content": {
+    "label": "I have multiple sclerosis. I'm having a hard time typing with my fingers nowadays, and I'm super excited with that tool for iOS. Brilliant tool!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

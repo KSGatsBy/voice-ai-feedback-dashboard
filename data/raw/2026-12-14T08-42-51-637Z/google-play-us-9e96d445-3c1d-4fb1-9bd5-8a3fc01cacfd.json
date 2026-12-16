@@ -1,0 +1,29 @@
+{
+  "id": "9e96d445-3c1d-4fb1-9bd5-8a3fc01cacfd",
+  "userName": "Dan Williams",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKMm2soebvqkGC37EIsas245Qd6xyAKjloRNgFlBeJrTclwSg=mo",
+  "date": "2026-11-30T04:50:28.904Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=9e96d445-3c1d-4fb1-9bd5-8a3fc01cacfd",
+  "title": null,
+  "text": "best like I said \"i ℏ ∂/∂t Ψ = -ℏ²/(2m) ∇²Ψ + VΨ \" and it got it correct 10000/10",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}

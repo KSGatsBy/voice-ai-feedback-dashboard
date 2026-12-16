@@ -1,0 +1,29 @@
+{
+  "id": "85af1b0b-407a-40cb-9aef-d47aa0a3bdb0",
+  "userName": "Chris Hutchings",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKIw3ZXpAjEmTcXfKgc97X9Eo7EDJGrmi-_E8plTyQYyJxIjg=mo",
+  "date": "2026-12-02T19:40:08.619Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=85af1b0b-407a-40cb-9aef-d47aa0a3bdb0",
+  "title": null,
+  "text": "I like the fact that I can change apps while I'm dictating but the word limit on the free plan is not very big and run out quite quick",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id24539381"
+    },
+    "name": {
+      "label": "eto456"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-09T07:45:15-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.16.0"
+  },
+  "id": {
+    "label": "14891793043"
+  },
+  "title": {
+    "label": "ローマ字日本語入力対応希望"
+  },
+  "content": {
+    "label": "音声文字入力のストレスのなさや正確性に驚いています。\n\n唯一お願いしたいと思っているのは、手動での日本語文字入力の時に五十音フリック入力にしか対応していないのでぜひローマ字日本語入力にも対応してほしいと思っています。\n\nよろしくお願いいたします。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

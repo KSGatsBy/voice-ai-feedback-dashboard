@@ -1,0 +1,53 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "bilater"
+    },
+    "story_text": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "Nothing original here, but like a lot of you, I mostly just talk to Claude Code and Codex these days. <em>Wispr Flow</em> is great, but it’s $15 a month, so I decided to try to build a free, open-source version that runs locally."
+    },
+    "title": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "Show HN: Saylark – Open-source voice dictation for Mac, like <em>Wispr Flow</em>"
+    },
+    "url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://github.com/btahir/saylark"
+    }
+  },
+  "_tags": [
+    "story",
+    "author_bilater",
+    "story_50504932",
+    "show_hn"
+  ],
+  "author": "bilater",
+  "children": [
+    50581075,
+    50538620
+  ],
+  "created_at": "2026-11-15T07:50:07Z",
+  "created_at_i": 1794729007,
+  "num_comments": 0,
+  "objectID": "50504932",
+  "points": 2,
+  "story_id": 50504932,
+  "story_text": "Nothing original here, but like a lot of you, I mostly just talk to Claude Code and Codex these days. Wispr Flow is great, but it’s $15 a month, so I decided to try to build a free, open-source version that runs locally.",
+  "title": "Show HN: Saylark – Open-source voice dictation for Mac, like Wispr Flow",
+  "updated_at": "2026-11-20T20:03:42Z",
+  "url": "https://github.com/btahir/saylark"
+}

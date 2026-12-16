@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1997680393"
+    },
+    "name": {
+      "label": "_ななさん73"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T03:03:23-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14861588589"
+  },
+  "title": {
+    "label": "便利すぎて離れられない"
+  },
+  "content": {
+    "label": "慣れたら他のキーボードアプリに乗り換えれない…\nただ百度输入法ではあるキータッチ音が1部ないことが残念。作ってるとこも同じ系列の会社のはずだし、一致してる部分が複数あるので、キータッチ音ももっと増やしてほしい…🙏ほんと可愛い音たくさんあったから、Simejiでも使いたい…切実\nなんだかんだこれからも使い続けると思います。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

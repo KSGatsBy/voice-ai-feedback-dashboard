@@ -1,0 +1,29 @@
+{
+  "id": "35b31bbb-7c99-4898-bbff-496b77328eb0",
+  "userName": "Shark Gamer",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLohuomehehRmFN64gHYjNSDKb5vPzNcKgdInRlou7BsKxQ3w=mo",
+  "date": "2026-12-12T07:05:07.226Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=35b31bbb-7c99-4898-bbff-496b77328eb0",
+  "title": null,
+  "text": "It works with a lot of languages, and it understand most of the time.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    }
+  ]
+}

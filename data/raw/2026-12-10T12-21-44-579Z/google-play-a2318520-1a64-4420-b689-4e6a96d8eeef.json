@@ -1,0 +1,29 @@
+{
+  "id": "a2318520-1a64-4420-b689-4e6a96d8eeef",
+  "userName": "Rajalakshmi R",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJdoK026K-KilHTaM1yoNU6Nz09hHf8M7aKvC51VtDzLY307kM=mo",
+  "date": "2026-12-05T13:59:16.623Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=a2318520-1a64-4420-b689-4e6a96d8eeef",
+  "title": null,
+  "text": "BAD, I say, BAD, I used it many times and most of the time it just doesn't load, I would speak for 30 seconds and it just wouldn't load. It's a waste of time.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    }
+  ]
+}

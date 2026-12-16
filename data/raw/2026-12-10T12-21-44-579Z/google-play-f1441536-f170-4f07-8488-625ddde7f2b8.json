@@ -1,0 +1,29 @@
+{
+  "id": "f1441536-f170-4f07-8488-625ddde7f2b8",
+  "userName": "Doyle",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXvu1WDk5tnHKJJFEa89NXuFNjHhy4GJk7suNd9M-bpb09SknLN",
+  "date": "2026-12-05T12:06:50.643Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=f1441536-f170-4f07-8488-625ddde7f2b8",
+  "title": null,
+  "text": "wispr flow is an easy to use app",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    }
+  ]
+}

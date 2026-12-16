@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id122285996"
+    },
+    "name": {
+      "label": "伊勢谷"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-08T04:03:16-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.16.0"
+  },
+  "id": {
+    "label": "14886967394"
+  },
+  "title": {
+    "label": "最高の音声入力"
+  },
+  "content": {
+    "label": "これまでの音声入力とは別格のものです。これは必ず課金してでも使用した方が良いと思う。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

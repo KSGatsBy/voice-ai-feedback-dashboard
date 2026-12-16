@@ -1,0 +1,70 @@
+name: Update v2 dynamic comments
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 1 * * 3'
+permissions:
+  contents: write
+concurrency:
+  group: review-data-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Collect and queue
+        id: collect
+        run: npm run collect && npm run validate && npm run prune-raw
+        env:
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+          PRODUCT_HUNT_TOKEN: ${{ secrets.PRODUCT_HUNT_TOKEN }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+      - name: Preserve collection before AI
+        if: always()
+        run: bash scripts/save-data.sh
+      - name: Promote verified community candidates
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: npm run promote-candidates
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: gbu-azure-gpt-6-luna
+          OPENAI_BASE_URL: https://gw.gburouter.com/v1
+      - name: Analyze resumable queue
+        id: analyze
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 40
+        run: npm run enrich
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: gbu-azure-gpt-6-luna
+          OPENAI_BASE_URL: https://gw.gburouter.com/v1
+          ANALYSIS_LIMIT: '300'
+          ENRICH_CONCURRENCY: '5'
+      - name: Preserve completed and pending records
+        if: always()
+        run: bash scripts/save-data.sh
+      - name: Upload recovery snapshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-recovery-${{ github.run_id }}
+          path: |
+            comments.json
+            data/
+          retention-days: 30
+      - name: Report analysis failure
+        if: steps.analyze.outcome == 'failure'
+        run: |
+          echo 'Analysis paused or contains pending cases. Completed data and checkpoints have been preserved.'
+          exit 1

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id566021540"
+    },
+    "name": {
+      "label": "ばにー、"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-24T09:47:10-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "2.13.0"
+  },
+  "id": {
+    "label": "14829495586"
+  },
+  "title": {
+    "label": "課金した途端、馬鹿になった"
+  },
+  "content": {
+    "label": "使用感も気に入り、変換誤りも少なかったので、課金することにしました。\nしかし課金した途端に、人名や地名など辞書登録をしているにもかかわらず正しく変換がされないようになり、これでは使い物になりません。正直解約して返金してほしいぐらいです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

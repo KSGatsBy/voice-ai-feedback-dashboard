@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id38071999"
+    },
+    "name": {
+      "label": "BKLA"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T11:39:12-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14884494804"
+  },
+  "title": {
+    "label": "Great addition to work flow for all my daily tasks"
+  },
+  "content": {
+    "label": "I heard about it on the Twit network originally and from several other people using Wispr Flow. I got to say, what a great discovery.\n\nAt first, I tried it off. I quickly used it up right away. It's very good for organizing how you say things and getting the punctuation right. Regular dictation that's built into my iPhone is good, but this helps format things, especially when I'm doing longer-form dictation.\n\nI used to dictate as an attorney all the time, and I would send a tape over to a secretary who processed all of this. That was years ago, and I hadn't done it for a while, so I know how to dictate.\n\nOne of the things I really like about this is that if I dictate long and do many different things, it helps organize that dictation very well, and it's very accurate. Usually, I have fewer mistakes with it. It's incorporated into my workflow on my phone, my iPad, and my computer. I highly recommend it. It is  a great app.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

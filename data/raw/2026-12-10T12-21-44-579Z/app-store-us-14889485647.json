@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1139465347"
+    },
+    "name": {
+      "label": "James Will iams"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-08T17:56:42-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14889485647"
+  },
+  "title": {
+    "label": "Paid only"
+  },
+  "content": {
+    "label": "I went through the tutorial and my free usage was already at 25% or so. Must have said 100 words total.\n\nYou will never catch me spending $12 a month on a typing app 😂\n\nAlso no emoji keyboard button",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

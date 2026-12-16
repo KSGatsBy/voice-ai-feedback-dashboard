@@ -1,0 +1,29 @@
+{
+  "id": "cd175f9b-4811-44ec-9b40-2650952de558",
+  "userName": "鳥井凛",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV-JOwsG_MdPopxz_otkGpzAC-2Vuy61uVj3YMnCHKNwVq3oukT",
+  "date": "2026-12-02T02:22:14.918Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=cd175f9b-4811-44ec-9b40-2650952de558",
+  "title": null,
+  "text": "かわいいキーボードもできてうれしかったです",
+  "replyDate": "2026-12-07T06:28:22.903Z",
+  "replyText": "レビューをお寄せいただき、ありがとうございます。\n\nお楽しみいただけているとのこと、大変嬉しく思います！\nこれからも皆さまに快適にご利用いただけるよう、より良いサービスづくりに努めてまいります。\n\n今後ともSimejiをよろしくお願いいたします。",
+  "version": "23.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

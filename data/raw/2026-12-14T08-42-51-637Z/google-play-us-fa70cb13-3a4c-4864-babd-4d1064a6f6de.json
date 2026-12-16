@@ -1,0 +1,29 @@
+{
+  "id": "fa70cb13-3a4c-4864-babd-4d1064a6f6de",
+  "userName": "Raymond Green",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLYhh5qUOlBBX-xJcKKxzMUY42QYeS_R74yHHK3duxEPxWlGm_g=mo",
+  "date": "2026-11-28T19:54:48.531Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=fa70cb13-3a4c-4864-babd-4d1064a6f6de",
+  "title": null,
+  "text": "don't work",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    }
+  ]
+}

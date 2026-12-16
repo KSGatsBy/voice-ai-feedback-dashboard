@@ -1,0 +1,29 @@
+{
+  "id": "9ec58e85-fb3c-4c22-8beb-5856bd0543b1",
+  "userName": "Allen Russell",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWC-vjFwu-j7E0tE3JmTEORESs8O6wCQetFD9kLz7fMJMo7QUnL",
+  "date": "2026-12-03T02:18:43.400Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=9ec58e85-fb3c-4c22-8beb-5856bd0543b1",
+  "title": null,
+  "text": "Wispr Flow is easy to use. You don't have to go back and correct stuff on your Android and your iPhone and all, so 5 stars. I use Wispr Flow for that.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    }
+  ]
+}

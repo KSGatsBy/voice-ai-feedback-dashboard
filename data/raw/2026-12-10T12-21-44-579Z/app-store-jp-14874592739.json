@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1954600581"
+    },
+    "name": {
+      "label": "こんにちはぁぁ！！！˃ 𖥦 ˂"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-05T04:15:53-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14874592739"
+  },
+  "title": {
+    "label": "最初は怖かった"
+  },
+  "content": {
+    "label": "やっぱり噂のせいで凄く警戒しながらAI、レビューを見てやろうと決心。\n\nAIによると、前の事件？のせいで今回も誤解されやすい、と言っていました。だけど、Simejiさん本社もしっかりとAppleの審査？に合格して公開できてるみたいなこと言っていて、恐らく危険はないんじゃないでしょうか……！でも少なくても私の感想だから真に受けないで頂きたい！！私はいいと思います！(　-`ω-)b",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

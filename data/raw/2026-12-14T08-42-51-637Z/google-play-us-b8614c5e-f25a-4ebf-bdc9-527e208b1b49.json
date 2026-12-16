@@ -1,0 +1,29 @@
+{
+  "id": "b8614c5e-f25a-4ebf-bdc9-527e208b1b49",
+  "userName": "Ceanna Eckhoff",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLKLuUQE_P7D4D_N_ZiUjElmDI2-CW0F02bmQ8JPPdzJpaL2g=mo",
+  "date": "2026-11-30T22:58:59.449Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=b8614c5e-f25a-4ebf-bdc9-527e208b1b49",
+  "title": null,
+  "text": "I went back to typing, It left My mistakes in there I had to edit it.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 1
+    }
+  ]
+}

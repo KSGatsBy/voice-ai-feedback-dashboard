@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1937856730"
+    },
+    "name": {
+      "label": "ｱｵﾁｬﾝﾁｰ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T02:25:31-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14861486897"
+  },
+  "title": {
+    "label": "めっちゃ使える！"
+  },
+  "content": {
+    "label": "ママに頼んで入れてもらったらすごく可愛いのやかっこいいのが沢山あって面白い(笑)！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cb5a483e-b352-4ec4-bd35-d24b3ea7b40c",
+  "userName": "Latteらて（Rate.）",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWZmu2mMNd5spacKva2IsmGAdS-GJyakM17GdM7LtpcIB3tZsL3Dw",
+  "date": "2026-12-08T10:16:29.556Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=cb5a483e-b352-4ec4-bd35-d24b3ea7b40c",
+  "title": null,
+  "text": "大変使いやすくていつも愛用してるんですけど、添付した画像をそのままのサイズでキーボードに設定することが出来なくて、不便さを感じてます 設定後になって欲しいように画像の位置を調節しても、コンパネが勝手にズレたりして想像通りできません キーボード全体のサイズと一緒のサイズの画像を選択して設定しても、コンパネの位置か、画像サイズが勝手に変わってしまいます なので、画像サイズがキーボードのサイズとあまり変わらない場合は画像をそのまま設定できるように改善して欲しいです！",
+  "replyDate": null,
+  "replyText": null,
+  "version": "23.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "308b4a60-16bd-407d-8abd-86c0077897fa",
+  "userName": "Renuka Ms",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJbwINgU-6e-HkubdPPB9V-g68POUjEI3tAnX75uRPe-TT2MQ=mo",
+  "date": "2026-12-08T15:23:31.450Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=308b4a60-16bd-407d-8abd-86c0077897fa",
+  "title": null,
+  "text": "it's not good very very bad..... I hate it",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    }
+  ]
+}

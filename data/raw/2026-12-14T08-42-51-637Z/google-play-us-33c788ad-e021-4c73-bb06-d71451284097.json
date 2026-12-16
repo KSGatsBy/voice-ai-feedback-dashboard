@@ -1,0 +1,29 @@
+{
+  "id": "33c788ad-e021-4c73-bb06-d71451284097",
+  "userName": "Kaarthika Shetty",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVmuIVHwv_3i6HtCg61gf2zVeUq0P7pbTm8wVgA8QQiWZOlLGqJ",
+  "date": "2026-11-30T15:28:03.462Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=33c788ad-e021-4c73-bb06-d71451284097",
+  "title": null,
+  "text": "so gooddddd this is super fun. You should definitely install it. It's making me do it right now.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    }
+  ]
+}

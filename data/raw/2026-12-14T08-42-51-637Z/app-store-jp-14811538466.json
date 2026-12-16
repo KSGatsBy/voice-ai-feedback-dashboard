@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id604851607"
+    },
+    "name": {
+      "label": "ぶかぶかぶぶか"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-19T23:12:34-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.13.0"
+  },
+  "id": {
+    "label": "14811538466"
+  },
+  "title": {
+    "label": "使いづらい"
+  },
+  "content": {
+    "label": "キーボードが使いづらい",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

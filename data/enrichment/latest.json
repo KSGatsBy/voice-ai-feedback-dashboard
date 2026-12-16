@@ -1,0 +1,17 @@
+{
+  "prompt_sha256": "f3bc8adf9af8258298ee5f8c693d0ba3b74b85930b95f4f12b7af82a853775e1",
+  "total": 24,
+  "completed": 23,
+  "skipped_non_voice": 5,
+  "remaining": 756,
+  "quarantined": 0,
+  "failed": [
+    {
+      "id": "AS-jp-14901521413",
+      "source": "app_store",
+      "source_id": "14901521413",
+      "retry_count": 2,
+      "reason": "Semantic review: 摘要：遗漏了原文中对识别精度的肯定，以及对免费版每周2,000词上限被超过后仍可继续使用、是否因此采用精度较低模型的疑问与推测；摘要只保留了键盘无法收起的问题。"
+    }
+  ]
+}

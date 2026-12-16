@@ -1,0 +1,29 @@
+{
+  "id": "0ffa2ef9-f7c0-4525-83fb-5245debc94e8",
+  "userName": "Brigita Kujic",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJSX_yZVqWF4FNvjPZbon0oNhKgk4adwacve9zwKbfKL-e_XA=mo",
+  "date": "2026-12-01T16:40:18.690Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=0ffa2ef9-f7c0-4525-83fb-5245debc94e8",
+  "title": null,
+  "text": "I actually use Wispr Flow to make this review. Here are the three listed things that Wispr Flow is best at: 1. It actually dictates most words really well. Sometimes, like I said, it can make lists too. 2. Maybe I could say 5:00. No, actually it changes to 6:00. It changes from 5 to 6. 3. The best part: it's really accurate in most words and it can also make listings like this list.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 3,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}

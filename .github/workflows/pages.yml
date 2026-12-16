@@ -1,0 +1,51 @@
+name: Publish dashboard
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'baseline-data.js', 'dynamic-data.js', 'comments.json', '.github/workflows/pages.yml']
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Update v2 dynamic comments', 'Test October-December pipeline every 10 minutes']
+    types: [completed]
+permissions:
+  actions: read
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - run: |
+          mkdir public
+          cp index.html dynamic-data.js comments.json public/
+          if [ -f baseline-data.js ]; then cp baseline-data.js public/; fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+          name: github-pages-${{ github.run_attempt }}
+      - name: Wait for deployment artifact visibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq "[.artifacts[] | select(.name == \"$ARTIFACT_NAME\")] | length")
+            if [ "$count" = "1" ]; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

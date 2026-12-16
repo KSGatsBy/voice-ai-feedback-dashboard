@@ -1,0 +1,1 @@
+globalThis.STATIC_BASELINE = [];

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id110974646"
+    },
+    "name": {
+      "label": "steven.barber"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T12:47:47-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14884695470"
+  },
+  "title": {
+    "label": "Great!"
+  },
+  "content": {
+    "label": "Works unbelievably well!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

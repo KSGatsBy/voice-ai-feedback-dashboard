@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id100587824"
+    },
+    "name": {
+      "label": "GTBK13"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T09:16:44-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.0.6"
+  },
+  "id": {
+    "label": "14862888748"
+  },
+  "title": {
+    "label": "Latest update is a failure"
+  },
+  "content": {
+    "label": "Yesterday's update totally blew up Flow. I have to hit the mic button twice now to start dictation, which never happened before. The dictation fails about half the time and garbles my words another half of the time, which is very uncharacteristic of how it behaved before this update.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

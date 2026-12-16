@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1337694330"
+    },
+    "name": {
+      "label": "PokémonFan1999"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T19:55:54-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14885845049"
+  },
+  "title": {
+    "label": "Great app, if your rich"
+  },
+  "content": {
+    "label": "It's a great app, and I've loved using it, but I've already reached my 500-word weekly limit, and I can't afford the subscription. I'm sad because I was really looking forward to using this app. (PS if a dev is seeing this please give me a free pass, I'm desperate\"",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

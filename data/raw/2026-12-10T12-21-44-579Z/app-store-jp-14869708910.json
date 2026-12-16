@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1149141883"
+    },
+    "name": {
+      "label": "mimitan3821"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-04T00:10:16-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14869708910"
+  },
+  "title": {
+    "label": "凍った絵文字"
+  },
+  "content": {
+    "label": "色々な絵文字がある",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id13432513"
+    },
+    "name": {
+      "label": "0188294729!!/);82)!;"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-06T18:31:41-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14881573024"
+  },
+  "title": {
+    "label": "Iphone keyboard"
+  },
+  "content": {
+    "label": "So your normal app is amazing, and I think most people know that. Your iPhone keyboard app has always been weak, both because of the clumsiness of trying to use the dictation and because of the actual keyboard itself.\n\nI recently re-downloaded it and the new version is by far the best keyboard I have ever used on my iPhone. The dictation is amazing: you don't have to switch back and forth to get it to go live. Even without the dictation, your swipe-to-text far exceeds Apple's. Its accuracy is 100% and I've yet to have an error. I'm so glad y'all focused on this part of your service.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

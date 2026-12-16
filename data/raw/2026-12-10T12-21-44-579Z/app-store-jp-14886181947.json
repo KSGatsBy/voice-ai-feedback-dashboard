@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1650248366"
+    },
+    "name": {
+      "label": "風です。"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T22:29:26-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14886181947"
+  },
+  "title": {
+    "label": "最高"
+  },
+  "content": {
+    "label": "使いやすいしめちゃ便利！！\n打ちやすいしキーボードも可愛くてめちゃめちゃ最高です😀\nですが、\n直して欲しいとこがあります。\nたまに流れてくるリスカなどの写真や投稿は消して欲しいです。たまに流れてきてとても不愉快です💦よろしくない写真は、運営様が動いて消してくれると嬉しいです☺️",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

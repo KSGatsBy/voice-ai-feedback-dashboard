@@ -1,0 +1,21 @@
+{
+  "id": "6512bc49-caa8-45ad-8a93-09edac240055",
+  "userName": "Bruce Sowles",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKAtsTiMMcWc_dOE3zo_5Z8dzY3Ahje_RKn6g3QcanTfDwJvg=mo",
+  "date": "2026-12-01T12:48:15.112Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6512bc49-caa8-45ad-8a93-09edac240055",
+  "title": null,
+  "text": "Failed to work",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    }
+  ]
+}

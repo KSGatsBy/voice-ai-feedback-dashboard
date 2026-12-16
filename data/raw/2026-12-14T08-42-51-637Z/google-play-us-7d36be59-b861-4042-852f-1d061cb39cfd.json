@@ -1,0 +1,29 @@
+{
+  "id": "7d36be59-b861-4042-852f-1d061cb39cfd",
+  "userName": "G Chetty",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUm7rA5S6fCRl0rRsDZNBlwrN_SS_TQffBToY03chnkcpoiQNWjFQ",
+  "date": "2026-12-12T17:43:32.889Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=7d36be59-b861-4042-852f-1d061cb39cfd",
+  "title": null,
+  "text": "Absolutely great app. Accuracy is amazing. Only reason for 4⭐ is because it can't seamlessly integrate into my messaging system. Has to have a floating bubble. Which makes it inconvenient. If it did integrate, it would be worth using all the time.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    }
+  ]
+}

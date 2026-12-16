@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1844967758"
+    },
+    "name": {
+      "label": "( ･̆-･̆ )( ⑅˃̵o˂̵⑅ )"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-08T04:20:29-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14887000745"
+  },
+  "title": {
+    "label": "書いてるものバレるって本当？"
+  },
+  "content": {
+    "label": "Simejiのキーボードを使って打つと、打ってるものがバレるって聞いたんですけど本当ですか？",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

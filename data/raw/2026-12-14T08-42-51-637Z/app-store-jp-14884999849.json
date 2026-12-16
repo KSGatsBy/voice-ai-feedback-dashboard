@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1688319427"
+    },
+    "name": {
+      "label": "Map1e_Kaede"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T14:38:00-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.15.0"
+  },
+  "id": {
+    "label": "14884999849"
+  },
+  "title": {
+    "label": "アカウント登録が『必須』"
+  },
+  "content": {
+    "label": "初手から求められます。なぜ必要なのかの説明もなく、プライバシーに不安がある設計です。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

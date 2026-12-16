@@ -1,0 +1,29 @@
+{
+  "id": "6bc5566b-700f-4c3b-b71d-7662d7004e81",
+  "userName": "Lena Myszkiewicz",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWEalaf-uLi_azQa2WOd7exAAccDxhgEKMs-G2QCLS1Z9Z5LEo",
+  "date": "2026-12-09T18:19:49.380Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6bc5566b-700f-4c3b-b71d-7662d7004e81",
+  "title": null,
+  "text": "If I get one of these ads again I'm going to crash out. I use a third-party music app, and because the ads have sound on right when you get them, the music I'm listening to dosen't only pause, but it closes the music app. Please fix this",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 3
+    }
+  ]
+}

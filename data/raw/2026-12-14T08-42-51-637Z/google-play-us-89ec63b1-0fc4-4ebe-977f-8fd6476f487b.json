@@ -1,0 +1,29 @@
+{
+  "id": "89ec63b1-0fc4-4ebe-977f-8fd6476f487b",
+  "userName": "Elizabeth",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWXNOs-5c3gpvkH2JOS5c4CdCL5U2RZsfGl3QumgqjWImlubWXItQ",
+  "date": "2026-12-02T01:48:24.303Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=89ec63b1-0fc4-4ebe-977f-8fd6476f487b",
+  "title": null,
+  "text": "This is a great app, the perfect app that I needed. It properly writes down everything that I say. So much easier than the microphone. However you can only have a small amount of words per week, then you have to either pay or just wait. to me it's pretty pricey. Way too expensive. not very good.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 14,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

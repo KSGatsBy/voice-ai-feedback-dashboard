@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1515914581"
+    },
+    "name": {
+      "label": "Jack Dixon5"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-06T11:43:38-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14880412779"
+  },
+  "title": {
+    "label": "Love whisper flow"
+  },
+  "content": {
+    "label": "I honestly never write reviews for apps ever but I love Wispr Flow and I really enjoy using it. It saves me so much time. It's way better than Apple Dictation built into your phone and my only drawback is that it does not work if you do not have internet but I guess that's fine. I would just test it out. A really nice feature is that you can say things and then go back and delete them, like if you made a mistake in what you were saying, and you can just edit it out with your voice.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

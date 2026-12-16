@@ -1,0 +1,29 @@
+{
+  "id": "0a79d718-4389-4e30-af75-d961fd351f62",
+  "userName": "ああ",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIiJD198RdJ374X2dPvwjUrHHxuBHd02y1fgQPKUu60ywb1Sg=mo",
+  "date": "2026-11-17T12:23:12.902Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=0a79d718-4389-4e30-af75-d961fd351f62",
+  "title": null,
+  "text": "縦になると英語になってしまうのでそこを直して欲しいです",
+  "replyDate": "2026-12-07T06:45:12.978Z",
+  "replyText": "レビューをお寄せいただきありがとうございます。\n\n今後の改善に向けた貴重なご提案をいただき誠にありがとうございます。\n\nいただいたご意見は担当部署へ報告し、より使いやすく快適にご利用いただけるキーボードアプリを目指して、今後の開発やサービス改善の参考とさせていただきます。\n\nこれからも皆様にご満足いただけるよう、機能や操作性の向上に努めてまいりますので、今後ともSimejiをよろしくお願いいたします。",
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": null
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 1
+    }
+  ]
+}

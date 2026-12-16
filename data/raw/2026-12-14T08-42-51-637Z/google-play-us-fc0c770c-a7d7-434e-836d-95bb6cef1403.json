@@ -1,0 +1,29 @@
+{
+  "id": "fc0c770c-a7d7-434e-836d-95bb6cef1403",
+  "userName": "pironiero",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUtU_QNHR8Og97YAfjFp8RUtlQJ67xGiXn-cBMEWLq1k5FuNxzt",
+  "date": "2026-12-01T08:55:11.825Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=fc0c770c-a7d7-434e-836d-95bb6cef1403",
+  "title": null,
+  "text": "works good but the price is too high, at least for my region",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    }
+  ]
+}

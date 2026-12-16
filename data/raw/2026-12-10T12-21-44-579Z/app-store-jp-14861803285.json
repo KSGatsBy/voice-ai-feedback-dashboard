@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1986218750"
+    },
+    "name": {
+      "label": "伝説のイッヌ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T04:13:50-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14861803285"
+  },
+  "title": {
+    "label": "ちょっと..."
+  },
+  "content": {
+    "label": "友人がほとんど使っていたので気になって入れてみました。でもフルアクセスを許可してしまうと個人情報がC国にばれてしまうそうなので入れようとしている人はそれを覚悟してください。デマだったらすみません。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

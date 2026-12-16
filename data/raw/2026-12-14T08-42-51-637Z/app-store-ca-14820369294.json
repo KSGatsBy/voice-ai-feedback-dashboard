@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id198674095"
+    },
+    "name": {
+      "label": "C.Martellino"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-22T04:17:57-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.4"
+  },
+  "id": {
+    "label": "14820369294"
+  },
+  "title": {
+    "label": "Game changer"
+  },
+  "content": {
+    "label": "Depuis que j'utilise WisprFlow, ça me simplifie la vie pour la rédaction, la création! Je pense prendre l'option payante pour avoir un plus grand accès sinon ça coupe ton inspiration que d'avoir à limiter les mots... seul hic!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

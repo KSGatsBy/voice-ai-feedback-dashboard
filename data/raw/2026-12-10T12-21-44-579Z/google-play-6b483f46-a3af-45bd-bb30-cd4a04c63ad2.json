@@ -1,0 +1,29 @@
+{
+  "id": "6b483f46-a3af-45bd-bb30-cd4a04c63ad2",
+  "userName": "Yes Yes",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIj-MRo3LGlOnaT2w0cAc-o1jCLE-kBWOmn80nsQ-AN9GrYcQ=mo",
+  "date": "2026-12-04T17:46:16.844Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6b483f46-a3af-45bd-bb30-cd4a04c63ad2",
+  "title": null,
+  "text": "does work..ok free plan..no mention at all about what's allowed free and way too much privacy issues..so...uninstalled.i don't trust my info ,might be sold too anyone.and why the hell does it want too know my role at work.thats none of your bloody business!!! dodgy company.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    }
+  ]
+}

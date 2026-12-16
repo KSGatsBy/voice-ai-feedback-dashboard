@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1825290902"
+    },
+    "name": {
+      "label": "あいうえおかきくやね"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-01T22:40:46-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14860957455"
+  },
+  "title": {
+    "label": "いちごあめᥫᩣが本当に嫌だ"
+  },
+  "content": {
+    "label": "キーボード自体はいいのですが文セ厨やいちごあめᥫᩣなどの荒らし＆出会い厨がうじゃうじゃいて無理です 通報しても対処してくれないので正直呆れています",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

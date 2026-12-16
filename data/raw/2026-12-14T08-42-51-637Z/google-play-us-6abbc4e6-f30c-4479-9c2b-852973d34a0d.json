@@ -1,0 +1,29 @@
+{
+  "id": "6abbc4e6-f30c-4479-9c2b-852973d34a0d",
+  "userName": "Shiking Dayshawn Ray",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWw7wpMkKxIq2BfXxcED-SP-0-fHMFEcJFaIFqPWr-17h6zd4-c",
+  "date": "2026-11-29T03:52:00.929Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6abbc4e6-f30c-4479-9c2b-852973d34a0d",
+  "title": null,
+  "text": "I absolutely love this app. I'm not sure if there were any ads in the way of my experience. It did run reliably on both of my phones and I don't know if I saw any ads. But I can tell you one thing for certain: this app is great for people who work more reliably while speaking and everything. The bottom line: I love it 10 out of 10",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 3
+    }
+  ]
+}

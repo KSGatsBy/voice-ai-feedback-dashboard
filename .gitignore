@@ -1,0 +1,9 @@
+node_modules/
+data/collected.json
+data/test/
+
+.env
+.env.*
+!.env.example
+
+.DS_Store

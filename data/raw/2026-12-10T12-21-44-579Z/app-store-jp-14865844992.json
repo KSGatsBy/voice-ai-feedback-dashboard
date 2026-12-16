@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id371873636"
+    },
+    "name": {
+      "label": "アシードベッド"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-03T02:51:40-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14865844992"
+  },
+  "title": {
+    "label": "瑠菜💕︎"
+  },
+  "content": {
+    "label": "🫧ྀི🫧ྀི",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

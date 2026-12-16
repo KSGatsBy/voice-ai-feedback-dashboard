@@ -1,0 +1,29 @@
+{
+  "id": "447d355c-1dda-46b3-84b8-fef24010fb32",
+  "userName": "Kc Dc",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIjxK7EJp5lp4q83kMUAZ_S_gqHIb81LK1NRhRdb6K-gP6xJ5zN=mo",
+  "date": "2026-12-11T17:32:58.129Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=447d355c-1dda-46b3-84b8-fef24010fb32",
+  "title": null,
+  "text": "it started off okay and worked pretty decently well during the free trial period and then when that was over it started declining so I bought a small subscription and noticed that the quality went downhill quite a bit and it took much longer to generate the text onto the screen also that goes for PC as well and it didn't understand as much as it used to and it honestly seems almost like a different worst product after they get you to pay for a overpriced monthly subscription cost",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 3,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    }
+  ]
+}

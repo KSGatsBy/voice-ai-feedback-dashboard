@@ -1,0 +1,29 @@
+{
+  "id": "aa9c9be7-89b5-4dce-bd88-c701850904dc",
+  "userName": "SHAILENDRA P",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJl0QFL1VTCKwXVA0QYOSWuUEuxYVMQnqiWjcxpoOeq4SSj-g=mo",
+  "date": "2026-12-04T10:18:11.580Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=aa9c9be7-89b5-4dce-bd88-c701850904dc",
+  "title": null,
+  "text": "why icon is not appearing when i opened whatsapp",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1925358794"
+    },
+    "name": {
+      "label": "My name is not ChatGPT"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-05T00:29:08-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.7"
+  },
+  "id": {
+    "label": "14873966886"
+  },
+  "title": {
+    "label": "It make me run out of words. but I do like it. but I don’t like it because I can’t chat"
+  },
+  "content": {
+    "label": "Five star reading",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

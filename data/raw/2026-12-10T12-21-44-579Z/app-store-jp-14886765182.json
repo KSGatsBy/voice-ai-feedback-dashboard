@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id353574530"
+    },
+    "name": {
+      "label": "haru...rin..."
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-08T02:47:32-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14886765182"
+  },
+  "title": {
+    "label": "キーボードかわいい"
+  },
+  "content": {
+    "label": "キーボードの柄が作れたり、かわいいです♡\nたまに候補の文字が、全然求めてない言葉や顔文字とかが出てくるのはちょっと不便です。謎の学習機能だなぁって思ってます",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

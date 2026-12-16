@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1575061654"
+    },
+    "name": {
+      "label": "Lockdown.survivor"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T07:59:57-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14883777710"
+  },
+  "title": {
+    "label": "I love this app so much I have started hating iPhone dictation"
+  },
+  "content": {
+    "label": "This makes it very easy to type anything because the dictation is so flawless that you can literally write sentences and paragraphs without even missing a word or having it transcribed wrong. This is a great app to have to speed up your workflows",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1859115691"
+    },
+    "name": {
+      "label": "Vbjuygc n"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T16:22:22-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14885281086"
+  },
+  "title": {
+    "label": "Only serve one star I’m never using Wispr Flow ever again"
+  },
+  "content": {
+    "label": "When I was using this, it made everything that it was supposed to and then I exited the text box I was in and it only left the last paragraph deleted everything else so be careful when you hear using it and it might be fine for everything else, but I don’t know, but I was using it particularly on Canva to make like a presentation type thing. Well, not presentation just some list so be careful.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

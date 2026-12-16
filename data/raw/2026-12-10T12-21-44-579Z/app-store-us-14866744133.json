@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id264192858"
+    },
+    "name": {
+      "label": "Aman - E"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-03T07:00:08-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.7"
+  },
+  "id": {
+    "label": "14866744133"
+  },
+  "title": {
+    "label": "Super easy to use"
+  },
+  "content": {
+    "label": "Easy easy easy",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id213696232"
+    },
+    "name": {
+      "label": "ハアサ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T16:22:30-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.16.0"
+  },
+  "id": {
+    "label": "14901521413"
+  },
+  "title": {
+    "label": "精度は素晴らしい"
+  },
+  "content": {
+    "label": "精度はとっても素晴らしい。ニュアンスとか微妙な間違いも正してくれるし、語尾もちゃんと拾ってくれる。全体から同音異義語を推測してちゃんと調整してくれるから信頼できる。\n\nただ、よくわからないのは、フリーの場合「毎週2,000語まで」と決まっているが、上限を突破しても使えているのは何だろう？精度を落としたモデルで使ってんのかな？\n\n現在時点では入力後にキーボードがしまえなくなるバグのようなものが発生しています。改善お願いします。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

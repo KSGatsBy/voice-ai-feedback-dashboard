@@ -1,0 +1,29 @@
+{
+  "id": "0b60cdf8-2220-430b-8f98-9baa342f0c7b",
+  "userName": "Ken Gross",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUyeo972TWGqzAE4Q24WEmwq8ab60VpI5h0DB6szzoPQo0yQwCgWg",
+  "date": "2026-11-28T02:10:05.870Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=0b60cdf8-2220-430b-8f98-9baa342f0c7b",
+  "title": null,
+  "text": "I love Wispr Flow's simplicity and ease of operation. It works exactly as advertised. It's far superior to other speech-to-text apps I have tried. The free version is more than adequate for my needs, but the pro version is useful if you are dictating more than 3,000 words per week. Wispr Flow's Customer Service is outstanding! Their quick and helpful responses and the care & concern they showed me are \"Off The Chain\" 🤗",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 5,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 1
+    }
+  ]
+}

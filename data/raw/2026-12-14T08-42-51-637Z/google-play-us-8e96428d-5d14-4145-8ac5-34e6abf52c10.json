@@ -1,0 +1,29 @@
+{
+  "id": "8e96428d-5d14-4145-8ac5-34e6abf52c10",
+  "userName": "Xxdemonslayerxx King",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU7nHZ2fKL80TOYPT7I0Go3tYAP135TjjEKft0NYlherY5N_HY",
+  "date": "2026-12-12T17:44:40.221Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=8e96428d-5d14-4145-8ac5-34e6abf52c10",
+  "title": null,
+  "text": "Devolpers if you get this I Am rating this a 3 star because I don't see the thing to to talk on whisper flow. I'd like it so it's easier to use the record thing",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

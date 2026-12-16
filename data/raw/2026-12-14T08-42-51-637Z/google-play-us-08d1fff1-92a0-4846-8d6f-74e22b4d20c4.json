@@ -1,0 +1,29 @@
+{
+  "id": "08d1fff1-92a0-4846-8d6f-74e22b4d20c4",
+  "userName": "Jónsi Stefánsson",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJzk0OOeACwNSftTXHNjbPDnATlv7_ODgjlHguajBVzgykntg=mo",
+  "date": "2026-11-28T12:11:02.845Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=08d1fff1-92a0-4846-8d6f-74e22b4d20c4",
+  "title": null,
+  "text": "Better than I expected. I use it every single day. phenomenal work.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    }
+  ]
+}

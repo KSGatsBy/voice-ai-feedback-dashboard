@@ -1,0 +1,29 @@
+{
+  "id": "8bd83bdd-368e-4887-97ac-9c7bce2cd577",
+  "userName": "Jeremy Sprague",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXEZqNpAvYLBxSnEwhQcCVieUbj5T8Kd74ruNd1VKak7GQFAFUvjw",
+  "date": "2026-12-07T09:05:27.912Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=8bd83bdd-368e-4887-97ac-9c7bce2cd577",
+  "title": null,
+  "text": "Obviously, we all know how much of a hands-down amazing, game-changing app this has turned out to be that we end up using every day. However, I'm giving this a one-star rating purely for the fact that the mobile app does not enable a dark mode. Anytime I have to open this thing in the middle of the night, it's a bright, blazing, eye-burning whiteness. Just put a dark theme on there, please. That's ridiculous.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 11,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

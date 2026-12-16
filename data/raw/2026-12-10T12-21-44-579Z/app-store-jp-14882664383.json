@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1984408890"
+    },
+    "name": {
+      "label": "海雪乃"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T02:20:58-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14882664383"
+  },
+  "title": {
+    "label": "最高"
+  },
+  "content": {
+    "label": "Simejiを初めて私の好きなキャラのキーボードにできたり꒰ᐢ⸝⸝´ඉᯅඉ⸝⸝ᐢ꒱可愛い絵文字などもあって最高です。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

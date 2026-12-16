@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id187815029"
+    },
+    "name": {
+      "label": "MDKS"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-06T15:31:21-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14881079896"
+  },
+  "title": {
+    "label": "Incredible"
+  },
+  "content": {
+    "label": "I don't usually post reviews for apps, but I will say: if you do a lot of note-taking, voice-to-text, emails, doesn't matter, this app is unbelievable. It will change how you communicate through text and email. Really puts into perspective how terrible Apple's voice-to-text is. This app is unreal. 5 stars, worth every penny. \n\nFull disclosure, I'm using it as we speak. You will see how perfect everything comes out.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id823512739"
+    },
+    "name": {
+      "label": "dubaaks"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T13:43:43-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.0.7"
+  },
+  "id": {
+    "label": "14863735119"
+  },
+  "title": {
+    "label": "Inconsistent"
+  },
+  "content": {
+    "label": "Wispr Flow doesn’t recognize the voice when speaking at a lower volume in a public space (like a work setting with chatter nearby.) The iOS app is also inconsistent in capturing notes on one app and switching to another.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

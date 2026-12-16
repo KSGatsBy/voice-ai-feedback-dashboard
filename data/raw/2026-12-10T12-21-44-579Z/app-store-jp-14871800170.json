@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id890990297"
+    },
+    "name": {
+      "label": "Low( ᐛ )و"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-04T11:06:01-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14871800170"
+  },
+  "title": {
+    "label": "ドラッグのボタン"
+  },
+  "content": {
+    "label": "指太いから位置ズレただけで感覚変わって誤タップしてしんどい。\nアプデなんかしなきゃよかったと後悔。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

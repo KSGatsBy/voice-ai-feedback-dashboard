@@ -1,0 +1,29 @@
+{
+  "id": "8ca7dbac-6893-4e1e-8a09-784ea38f9d5d",
+  "userName": "Michael Packer",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUFOI4qVKsM9BHSjx5r27DJSP03eHVOOSQzVEh3wauqhOV2gZua",
+  "date": "2026-12-10T11:34:49.365Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=8ca7dbac-6893-4e1e-8a09-784ea38f9d5d",
+  "title": null,
+  "text": "Wispr has a problem. If you have an Android phone, it doesn't lock the app so that you have access 24/7. Frequently, you have to reset it to appear on the page you want to narrate.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    }
+  ]
+}

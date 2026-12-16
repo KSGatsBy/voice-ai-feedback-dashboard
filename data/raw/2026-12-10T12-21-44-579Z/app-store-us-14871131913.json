@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1998547636"
+    },
+    "name": {
+      "label": "Crystalr409"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-04T07:46:21-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.7"
+  },
+  "id": {
+    "label": "14871131913"
+  },
+  "title": {
+    "label": "Love this!"
+  },
+  "content": {
+    "label": "It picks up on everything so effortlessly!! This is going to make things so much easier! I'm actually using the app right now to leave this review.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

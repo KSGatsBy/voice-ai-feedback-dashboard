@@ -1,0 +1,21 @@
+{
+  "id": "173deb6f-7e2b-46ae-9593-095f2f76f1e8",
+  "userName": "Stepan",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVXsO0h1hYU_tWDIe0QAUlTgp3wUT63FZlLE_JSModht1SY_zGTdQ",
+  "date": "2026-12-09T12:06:35.290Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=173deb6f-7e2b-46ae-9593-095f2f76f1e8",
+  "title": null,
+  "text": "Terrible. It recognizes Ukrainian very poorly and constantly makes up random words. It is much worse than the standard recognition in the Google Keyboard.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 2
+    }
+  ]
+}

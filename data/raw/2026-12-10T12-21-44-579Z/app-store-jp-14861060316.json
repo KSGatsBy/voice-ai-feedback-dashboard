@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1805530583"
+    },
+    "name": {
+      "label": "家庭科ノートブックさん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-01T23:25:40-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14861060316"
+  },
+  "title": {
+    "label": "めちゃくちゃ可愛いキーボードがたくさん！！みんなもSimejiを入れるべき!!"
+  },
+  "content": {
+    "label": "ほとんどのキーボードが無料で使えて自分の好きなキーボードが探せる(๑♡∀♡๑)絵文字や顔文字も使い放題お気に入りのキーボードを探して欲しい",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "google_play": [
+    {
+      "product": "Wispr Flow",
+      "app_id": "com.wispr.flowapp",
+      "countries": ["us", "gb", "ca", "au"],
+      "languages": ["en"]
+    },
+    {
+      "product": "Typeless",
+      "app_id": "com.typeless.mobile",
+      "countries": ["us", "gb", "ca", "au"],
+      "languages": ["en"]
+    },
+    {
+      "product": "Simeji",
+      "app_id": "com.adamrocker.android.input.simeji",
+      "locales": [
+        { "country": "jp", "lang": "ja" },
+        { "country": "us", "lang": "en" }
+      ],
+      "countries": ["jp"],
+      "languages": ["ja"]
+    },
+    {
+      "product": "Voiskey",
+      "app_id": "com.creativeapp.voiceinput",
+      "countries": ["us", "gb", "ca"],
+      "languages": ["en"]
+    },
+    {
+      "product": "Aqua Voice",
+      "app_id": "com.aquavoice.android",
+      "countries": ["us", "gb", "ca"],
+      "languages": ["en"]
+    }
+  ],
+  "app_store": [
+    { "product": "Wispr Flow", "app_id": "6497229487", "bundle_id": "com.wispr.flowapp", "countries": ["us", "gb", "ca", "au"] },
+    { "product": "Typeless", "app_id": "6749257650", "bundle_id": "com.typeless.mobile", "countries": ["us", "gb", "ca", "jp"] },
+    { "product": "Simeji", "app_id": "899997582", "bundle_id": "com.baidujp.Simeji", "countries": ["jp", "us"] },
+    { "product": "Voiskey", "app_id": "6766791501", "bundle_id": "com.creativeapp.voiceinput", "countries": ["us", "gb", "ca"] },
+    { "product": "Aqua Voice", "app_id": "6759074969", "bundle_id": "com.aquavoice.ios", "countries": ["us", "gb", "ca", "jp"] }
+  ],
+  "hacker_news": [
+    { "product": "Wispr Flow", "query": "\"Wispr Flow\"", "must_match": "wispr\\s*flow" },
+    { "product": "Typeless", "query": "\"Typeless\"", "must_match": "typeless\\.(com|ai|mobile)|typeless\\s+(ai|app|keyboard|voice|dictat)" },
+    { "product": "Simeji", "query": "Simeji", "must_match": "simeji", "context_match": "keyboard|input|ime|baidu|android|ios|iphone|キーボード|入力|音声", "exclude_match": "github\\.com/simeji|winresizer" },
+    { "product": "Voiskey", "query": "\"Voiskey\"", "must_match": "voiskey" },
+    { "product": "Aqua Voice", "query": "\"Aqua Voice\"", "must_match": "aqua\\s*voice|aquavoice" }
+  ],
+  "reddit": [
+    { "product": "Wispr Flow", "query": "\"Wispr Flow\"", "must_match": "wispr\\s*flow" },
+    { "product": "Typeless", "query": "\"Typeless\" (voice OR dictation OR keyboard OR speech OR whisper)", "must_match": "typeless", "context_match": "voice|dictat|keyboard|speech|whisper|transcri|input|typeless\\.(com|ai)" },
+    { "product": "Simeji", "query": "\"Simeji\" (keyboard OR input OR japanese OR キーボード)", "must_match": "simeji", "context_match": "keyboard|input|ime|ios|android|japanese|kaomoji|flick|キーボード|入力|音声", "exclude_match": "github\\.com/simeji|winresizer" },
+    { "product": "Voiskey", "query": "\"Voiskey\"", "must_match": "voiskey" },
+    { "product": "Aqua Voice", "query": "\"Aqua Voice\"", "must_match": "aqua\\s*voice|aquavoice" }
+  ],
+  "product_hunt": [
+    { "product": "Wispr Flow", "slug": "wispr-flow" },
+    { "product": "Typeless", "slug": "typeless" },
+    { "product": "Simeji", "slug": "simeji" },
+    { "product": "Voiskey", "slug": "voiskey" },
+    { "product": "Aqua Voice", "slug": "aqua-voice" }
+  ],
+  "x": [
+    { "product": "Wispr Flow", "query": "\"Wispr Flow\"", "official_usernames": ["wisprflow"] },
+    { "product": "Typeless", "query": "\"Typeless AI\"", "official_usernames": ["typeless"] },
+    { "product": "Simeji", "query": "Simeji (音声 OR キーボード OR 入力)", "official_usernames": ["simeji_pr"] },
+    { "product": "Voiskey", "query": "\"Voiskey\"", "official_usernames": [] },
+    { "product": "Aqua Voice", "query": "\"Aqua Voice\"", "official_usernames": [] }
+  ]
+}

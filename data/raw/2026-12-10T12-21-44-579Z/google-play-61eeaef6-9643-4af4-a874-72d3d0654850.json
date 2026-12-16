@@ -1,0 +1,29 @@
+{
+  "id": "61eeaef6-9643-4af4-a874-72d3d0654850",
+  "userName": "Khalid Ald",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV7Vi65YHWFTMq7H4krrHKhwuuutWO33ELh7ACunbIA_lcxmdvH",
+  "date": "2026-12-04T12:01:09.115Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=61eeaef6-9643-4af4-a874-72d3d0654850",
+  "title": null,
+  "text": "This app is seriously awesome! I love how it gives you time to think while you’re dictating — no rushing, no stress. The processing speed is super fast, so I’m in and out of tasks without waiting around. And that smart copy to clipboard feature? Total game-changer for my workflow. It’s so intuitive and saves me so much time. Definitely my go-to now.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 2,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id24287987"
+    },
+    "name": {
+      "label": "ismikem"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-08T13:18:31-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14888754881"
+  },
+  "title": {
+    "label": "Fixes Apple's Broken Speech Recognition!"
+  },
+  "content": {
+    "label": "I can't tell you how incredibly frustrating it has been for me to try to use Apple's speech recognition on iOS, only to have it constantly fail to the point where I have wondered if there was something wrong with my phone hardware on multiple occasions. Then I install Wispr Flow, and it just works. And it just works PERFECTLY. \n\nWhy a multi-trillion-dollar company that controls the hardware AND SOFTWARE can't get basic speech-to-text functionality working correctly from the jump is beyond me…",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "6fe54493-2ac0-4dea-96db-d5906d2d31cf",
+  "userName": "みっつぁん",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUlvI-Xm6ec5OcpAqPirQuTyV7ieQaniJd2v73OmZKmMttOUW5j",
+  "date": "2026-11-28T14:24:48.653Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=6fe54493-2ac0-4dea-96db-d5906d2d31cf",
+  "title": null,
+  "text": "マイクラ統合版で横画面だとキーボードの文字が打てなくなる",
+  "replyDate": "2026-12-07T06:34:53.349Z",
+  "replyText": "レビューをお寄せいただきありがとうございます。\n\nマイクラ統合版の横画面で文字が入力できないとのこと、ご不便をおかけし申し訳ございません。\n\nアプリ内の［設定］＞［入力補助］＞［入力画面設定］より「全画面入力モード」をオフにすることで改善する場合がございます。\n\n今後ともSimejiをよろしくお願いいたします。",
+  "version": "23.7",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id363964592"
+    },
+    "name": {
+      "label": "ZheDisco"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-04T02:13:56-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.15.0"
+  },
+  "id": {
+    "label": "14870010320"
+  },
+  "title": {
+    "label": "日本語はイマイチ"
+  },
+  "content": {
+    "label": "他の言語はいい感じで入力できるんですけど、日本語では人の名前の読み方が難しくて、辞書に登録しても全然正確な漢字で出ないです。\n\n辞書のところで読み方の記入機能がないと意味がないと思うので、そのあたりを改善してほしいなと思っています。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

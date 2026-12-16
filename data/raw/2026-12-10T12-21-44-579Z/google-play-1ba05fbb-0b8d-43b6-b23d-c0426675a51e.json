@@ -1,0 +1,29 @@
+{
+  "id": "1ba05fbb-0b8d-43b6-b23d-c0426675a51e",
+  "userName": "あいりん",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXJuy5oA54LrJYFS2ur1MSO0q2DBZGBW-XSBke73SUQWDhK3UOR",
+  "date": "2026-12-07T12:45:31.200Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=1ba05fbb-0b8d-43b6-b23d-c0426675a51e",
+  "title": null,
+  "text": "キーボード以外にYouTube見たいに投稿ができますが、悪口や暴言を吐く方がいます。 あまりおすすめしません。",
+  "replyDate": null,
+  "replyText": null,
+  "version": "23.8",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 1
+    }
+  ]
+}

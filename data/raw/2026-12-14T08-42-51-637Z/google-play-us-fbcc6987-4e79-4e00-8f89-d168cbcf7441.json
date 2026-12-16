@@ -1,0 +1,29 @@
+{
+  "id": "fbcc6987-4e79-4e00-8f89-d168cbcf7441",
+  "userName": "Zoe",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJeBcWtDTpHslglXgMTRewA3W_hSOU0pbLiSEp85QdVzMh4Dcfb=mo",
+  "date": "2026-12-13T04:17:00.490Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=fbcc6987-4e79-4e00-8f89-d168cbcf7441",
+  "title": null,
+  "text": "absolutely unbelievably awesome, it's the 1st voice to text I've used that correctly quotes everything I've said effortlessly perfectly with punctuation super fast, easy to use, I've run out of words for this week on the free version if I could afford the year subscription I would In a heartbeat because its a godsend for people like me who speak fluently but really struggle with spelling & grammar I have ADHD, arthritis in my hands & eyesight issues so for me it's become irreplaceable TY",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 2,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

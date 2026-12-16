@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1986222042"
+    },
+    "name": {
+      "label": "よすぃださん好き"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T01:39:22-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14861371070"
+  },
+  "title": {
+    "label": "便利"
+  },
+  "content": {
+    "label": "可愛い絵文字がたくさんな上､誤字してもAIが正してくれるから誤字はなし！(正してくれない時もあります)\nその上可愛い無料のスタンプ風画像もあるから､LINE等でも使える！\n自分の推しの画像や､家族､友達との写真にキーボードを変えてみては？\n\n注意点\n･複数枚写真を選択する場合課金が必要です｡\n･ゲーム内課金キーボードがあります",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

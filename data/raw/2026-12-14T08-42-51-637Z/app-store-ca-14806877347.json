@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id1992728487"
+    },
+    "name": {
+      "label": "Okay, espera."
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-18T17:19:18-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.2"
+  },
+  "id": {
+    "label": "14806877347"
+  },
+  "title": {
+    "label": "Best app ever!"
+  },
+  "content": {
+    "label": "I'm writing this review with what I think is the best voice recognition app out there. You should really download it! It saves you tons of time.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

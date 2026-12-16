@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id384953843"
+    },
+    "name": {
+      "label": "Baraberacorc"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-08T13:11:12-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14888734514"
+  },
+  "title": {
+    "label": "Gone downhill"
+  },
+  "content": {
+    "label": "The quality of the dictation has gone way downhill over the last few months. I also find it really obnoxious that you’re forced to use their awful Wispr flow keyboard on iOS I much preferred when it was just the dictation mic super laggy and annoying. Looking for alternatives…",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

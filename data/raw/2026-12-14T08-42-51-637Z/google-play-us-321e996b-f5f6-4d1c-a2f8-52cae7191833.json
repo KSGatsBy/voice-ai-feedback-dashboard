@@ -1,0 +1,25 @@
+{
+  "id": "321e996b-f5f6-4d1c-a2f8-52cae7191833",
+  "userName": "Christine Reis",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLnvTJhSzf3_1RLtXCaLBGUrMQ4vWy-xkIk8_xFmIgnQ0SJLQ=mo",
+  "date": "2026-11-27T22:04:54.696Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=321e996b-f5f6-4d1c-a2f8-52cae7191833",
+  "title": null,
+  "text": "Wispr Flow has completely changed how I communicate on my phone. The custom dictionary and text expansion snippets save me so much time, and the adaptive styles make sure my messages always sound just right. Highly recommend it!",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

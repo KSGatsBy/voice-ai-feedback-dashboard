@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id1964396120"
+    },
+    "name": {
+      "label": "jj man1234"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-27T14:49:05-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14842748421"
+  },
+  "title": {
+    "label": "Good App"
+  },
+  "content": {
+    "label": "It a good app but it doesn’t understand the word \"Chargoggagoggmanchauggagoggchaubunagungamaugg\" :(",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dc695ea5-45e1-4e14-9e17-28bfba0a3e39",
+  "userName": "Rob",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKAosKv4Umksnxsmoi1BAFy60U4giS_mh0jZG2euFiTKEWQ5B4=mo",
+  "date": "2026-12-02T20:20:59.742Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=dc695ea5-45e1-4e14-9e17-28bfba0a3e39",
+  "title": null,
+  "text": "ok ok ok! I've tried them all, and even in my drunken, stoned stupor, this app was able to extrapolate, punctuate, and correctly format the mumblings I was saying. It's quite a miracle, if you ask me! Because I've had the idea to create an app that can translate what you're saying in an intoxicated state, and I don't need to do that anymore because this app, by far, nails it!",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 2
+    }
+  ]
+}

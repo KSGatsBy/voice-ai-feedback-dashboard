@@ -1,0 +1,16 @@
+{
+  "id": "5f960b2e-67f4-45ef-a3c5-2cf06ede3df1",
+  "userName": "Chris Ball",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWg54JKPYnR58_w5Y8SyyQ-FJNjiXN9IXqordK4cqxLI0pA73Im",
+  "date": "2026-12-02T05:59:06.375Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=5f960b2e-67f4-45ef-a3c5-2cf06ede3df1",
+  "title": null,
+  "text": "Good app, I've used it since it came out. But occasionally there are server issues that stop your messages from sending, it's rare but losing a long dictation is pretty painful when it does. Local AI models are good enough now and more reliable since they don't need the internet to run. I made my own dictation app using AI using Parakeet with a local test clean up model and it works better than Wisper except it's free, faster and never has reliability issues.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 1,
+  "criterias": []
+}

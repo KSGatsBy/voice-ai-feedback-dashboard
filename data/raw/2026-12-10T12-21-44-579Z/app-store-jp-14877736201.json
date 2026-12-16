@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1873131901"
+    },
+    "name": {
+      "label": "のんきなポテチ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-05T20:58:52-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14877736201"
+  },
+  "title": {
+    "label": "ゴミすぎて滅"
+  },
+  "content": {
+    "label": "ただでさえ、スマホのキーボード使いずらいのにもっと使いづらくなった私の広告を見ていた時間を返して💦💦💦。これからは、絶対使わないみんなも気をつけてー",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

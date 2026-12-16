@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id489116492"
+    },
+    "name": {
+      "label": "あつぱる72"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T21:32:50-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14865049198"
+  },
+  "title": {
+    "label": "予測変換"
+  },
+  "content": {
+    "label": "予測変換クソになった。使っててめちゃくちゃ腹立つ。\nって、他のアプリを使ってみたけど、なんやかんやでSimejiが一番使いやすい。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

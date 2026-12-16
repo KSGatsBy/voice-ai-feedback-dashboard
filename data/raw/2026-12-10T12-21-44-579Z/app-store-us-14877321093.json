@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id968193311"
+    },
+    "name": {
+      "label": "TheSong96"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-05T18:24:03-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.15.0"
+  },
+  "id": {
+    "label": "14877321093"
+  },
+  "title": {
+    "label": "夯到爆！"
+  },
+  "content": {
+    "label": "这是我目前用过的中英文 mix voice input 最好的软件。它学习你各种 customized 的词汇也很强，总之夯爆了",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

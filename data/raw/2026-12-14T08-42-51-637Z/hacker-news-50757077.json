@@ -1,0 +1,41 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "reddmachine"
+    },
+    "title": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "<em>Wispr Flow</em> sends desktop app text to the cloud by default (how to turn it off)"
+    },
+    "url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://docs.wisprflow.ai/articles/4678293671-feature-context-awareness"
+    }
+  },
+  "_tags": [
+    "story",
+    "author_reddmachine",
+    "story_50757077"
+  ],
+  "author": "reddmachine",
+  "children": [
+    50806732
+  ],
+  "created_at": "2026-12-04T06:14:45Z",
+  "created_at_i": 1796364885,
+  "num_comments": 0,
+  "objectID": "50757077",
+  "points": 2,
+  "story_id": 50757077,
+  "title": "Wispr Flow sends desktop app text to the cloud by default (how to turn it off)",
+  "updated_at": "2026-12-08T16:24:17Z",
+  "url": "https://docs.wisprflow.ai/articles/4678293671-feature-context-awareness"
+}

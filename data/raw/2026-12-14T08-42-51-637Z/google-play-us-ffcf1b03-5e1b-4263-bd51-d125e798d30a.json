@@ -1,0 +1,29 @@
+{
+  "id": "ffcf1b03-5e1b-4263-bd51-d125e798d30a",
+  "userName": "Arnab",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU1dHeu15PkEV8Q5mOjLyZpI_Bz_dUjinx2Ss5zQxOp1KGKDpU",
+  "date": "2026-11-29T05:27:49.850Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=ffcf1b03-5e1b-4263-bd51-d125e798d30a",
+  "title": null,
+  "text": "Really good app. I did not think to use it because I thought, \"What can it even change?\" but it is far better than a normal Android voice-to-text translator, especially in AIs like ChatGPT, Gemini, and others. I would obviously recommend it: to download this and use it.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

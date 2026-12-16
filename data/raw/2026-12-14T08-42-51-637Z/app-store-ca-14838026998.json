@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id410300859"
+    },
+    "name": {
+      "label": "Ihab Afia"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-26T11:37:37-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14838026998"
+  },
+  "title": {
+    "label": "It's one of the best, if not the best."
+  },
+  "content": {
+    "label": "This tool is really one of the best, if not the best, dictation sentences or even paragraphs that you can speak and convert to text. It even cleans the text that you speak, and I think it does even correct any grammar mistakes you have, which is fantastic. I really like it.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

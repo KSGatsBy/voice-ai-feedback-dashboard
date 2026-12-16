@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1369830996"
+    },
+    "name": {
+      "label": "Mlevorson"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T03:41:29-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14882884375"
+  },
+  "title": {
+    "label": "Amazing"
+  },
+  "content": {
+    "label": "This app is amazing it’s better than Siri and using any recording device for transcripts in meetings. Definitely recommend it",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

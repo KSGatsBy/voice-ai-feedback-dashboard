@@ -1,0 +1,25 @@
+name: Test GPT gateway connectivity
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: Optional exact model ID for a minimal inference test
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test authorized GPT gateway
+        run: node scripts/test-openai.mjs
+        env:
+          OPENAI_BASE_URL: https://gw.gburouter.com/v1
+          TEST_MODEL: ${{ inputs.model }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

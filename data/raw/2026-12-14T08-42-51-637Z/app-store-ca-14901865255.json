@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id28054529"
+    },
+    "name": {
+      "label": "Yesu46353"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T18:25:17-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14901865255"
+  },
+  "title": {
+    "label": "Excellent app"
+  },
+  "content": {
+    "label": "I used to dictate emails and other meeting notes. Very good app and very useful keyboard.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

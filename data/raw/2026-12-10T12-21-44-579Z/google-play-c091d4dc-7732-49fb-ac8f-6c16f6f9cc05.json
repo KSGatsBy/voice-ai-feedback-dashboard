@@ -1,0 +1,29 @@
+{
+  "id": "c091d4dc-7732-49fb-ac8f-6c16f6f9cc05",
+  "userName": "Richard Ward",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWQVA7OayMQe8Dfwq99en6zigl_sDVx4MwEFtuTT6Qhh_P1TsE",
+  "date": "2026-12-07T02:39:26.990Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=c091d4dc-7732-49fb-ac8f-6c16f6f9cc05",
+  "title": null,
+  "text": "Useless, didn't work with app. I'm not sure what the hype is all about. waste of time.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    }
+  ]
+}

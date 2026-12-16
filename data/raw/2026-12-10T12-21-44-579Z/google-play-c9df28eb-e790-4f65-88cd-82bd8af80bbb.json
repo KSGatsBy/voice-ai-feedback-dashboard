@@ -1,0 +1,29 @@
+{
+  "id": "c9df28eb-e790-4f65-88cd-82bd8af80bbb",
+  "userName": "iOri",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJwe0GIZ9uMMhDT-6bzJKmH1DGzeL7ECuOmHnfrlFbuZ5L315Bq=mo",
+  "date": "2026-12-03T16:08:06.950Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=c9df28eb-e790-4f65-88cd-82bd8af80bbb",
+  "title": null,
+  "text": "変換が変になるのですが。あらてと入れると改めてと変換候補が出てきて新手が後方にいてタップしづらいです。トレードオフ的な問題ですか？ 分かりましたスクショお送りします。",
+  "replyDate": "2023-07-10T01:55:54.170Z",
+  "replyText": "ご不便おかけしております。\nお手数ですが下記をお試しいただけますでしょうか？\n・Simejiアプリを最新にアップデート\n・Simejiの再起動\nSimejiアプリ＞設定＞Simejiについて＞Simejiの再起動\n・端末を再起動\n・ご利用端末のOSを最新にアップデート\n\nまた、上記で解決しない場合は症状の確認と原因調査のため、詳細をお聞かせいただきたく、\nたいへんお手数ですが、アプリ内のお問い合わせから詳細や症状の確認できる動画をお送りいただけませんでしょうか。\n何卒よろしくお願いいたします。",
+  "version": "23.1.1",
+  "thumbsUp": 4,
+  "criterias": [
+    {
+      "criteria": "vaf_never_display_considerate_of_time",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_never_display_visually_bad",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_never_display_inappropriate_ads",
+      "rating": 2
+    }
+  ]
+}

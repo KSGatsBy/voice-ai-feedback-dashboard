@@ -1,0 +1,29 @@
+{
+  "id": "008d5e0e-be49-4440-a00a-06c6ee4e8da0",
+  "userName": "G M",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXbeTDMAUtyVYZB9nj2nl1Bp6V5tEr6DubK9Cu0xVeFVF1wmm027Q",
+  "date": "2026-12-05T23:09:09.398Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=008d5e0e-be49-4440-a00a-06c6ee4e8da0",
+  "title": null,
+  "text": "Great product. But, continuously was flagged by my highly regarded and preferred antivirus. Wispr folks knew it. But, instead of incorporating B2B conversations with antivirus companies, they chose for you and I, the users (paid - annual plan) to have to deal with it every month or every single update, whichever comes first. Can you imagine other companies not communicating their changes B2B? I had to uninstall. $ gone...",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}

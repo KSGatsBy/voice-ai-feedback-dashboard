@@ -1,0 +1,29 @@
+{
+  "id": "cc340f8c-b2c9-4b1d-90a7-6296dc6b748e",
+  "userName": "Eugene Axel",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWBmPxgEI4nNdVJjUt3WpVm1mhDBxDtjw9ycpFAUgWfJ-R7aAJ2",
+  "date": "2026-12-06T13:28:15.915Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=cc340f8c-b2c9-4b1d-90a7-6296dc6b748e",
+  "title": null,
+  "text": "Okay then. Nice job devs. This app is basically perfect. So good that I honestly had to review it. Honestly if you could make it offline, I would give it five stars but honestly everything else about it is perfect. Fantastic job.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1990338929"
+    },
+    "name": {
+      "label": "Simeji大好きユーザー"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T21:59:21-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14865112125"
+  },
+  "title": {
+    "label": "使わないと損かも？"
+  },
+  "content": {
+    "label": "地味なキーボードがかわいくなった！しかも可愛い顔文字もできた！ദ്ദി＞ᴗ＜)🎀✧",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

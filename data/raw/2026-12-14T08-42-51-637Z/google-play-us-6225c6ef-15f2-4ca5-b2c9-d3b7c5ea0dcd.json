@@ -1,0 +1,29 @@
+{
+  "id": "6225c6ef-15f2-4ca5-b2c9-d3b7c5ea0dcd",
+  "userName": "Vivaan Bhardwaj",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVP2Q8_ch-wm8V_nniVDnSgpKD0zZswttcwYcsIyZH0paKIyA",
+  "date": "2026-12-13T08:36:08.940Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6225c6ef-15f2-4ca5-b2c9-d3b7c5ea0dcd",
+  "title": null,
+  "text": "It is the worst app that you can install on your phone if there was an option of giving negative stars i would have given it the app was not working only it's very bad i did not expect it to be bad I thought it was going to be a very good app but I was wrong",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    }
+  ]
+}

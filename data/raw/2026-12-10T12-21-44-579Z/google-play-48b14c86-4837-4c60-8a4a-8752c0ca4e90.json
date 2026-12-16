@@ -1,0 +1,29 @@
+{
+  "id": "48b14c86-4837-4c60-8a4a-8752c0ca4e90",
+  "userName": "藤野恵美",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV0Hh2Tkjwf_Y64VXVknCujtv9upX6SyuEaJxwvwxTOPUPFKvY",
+  "date": "2026-12-08T20:53:36.155Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=48b14c86-4837-4c60-8a4a-8752c0ca4e90",
+  "title": null,
+  "text": "カーソル変換が 上手く打てない時がある、 例えば“は“行を打ったら 一気に“へ“にいってしまうように 頭おかしくなって私に何を 打たせようとしてんだって　 感じてきてストレスになる もうSimeji辞めようかな…。",
+  "replyDate": null,
+  "replyText": null,
+  "version": "23.7",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    }
+  ]
+}

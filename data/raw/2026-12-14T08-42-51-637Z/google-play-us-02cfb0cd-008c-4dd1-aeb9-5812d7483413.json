@@ -1,0 +1,29 @@
+{
+  "id": "02cfb0cd-008c-4dd1-aeb9-5812d7483413",
+  "userName": "Elijah Santamaria",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIDk5Z58K1u4OPyR7v3DmNIvmlOJ6pORCIrRXZyCWCh-2GOyg=mo",
+  "date": "2026-12-09T21:45:35.110Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.creativeapp.voiceinput&reviewId=02cfb0cd-008c-4dd1-aeb9-5812d7483413",
+  "title": null,
+  "text": "how is this app called voiskey",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.2",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

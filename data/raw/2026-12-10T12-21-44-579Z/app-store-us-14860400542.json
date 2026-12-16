@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id43279745"
+    },
+    "name": {
+      "label": "entropia"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-01T18:49:16-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.6"
+  },
+  "id": {
+    "label": "14860400542"
+  },
+  "title": {
+    "label": "Love the app!!"
+  },
+  "content": {
+    "label": "Great tool!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

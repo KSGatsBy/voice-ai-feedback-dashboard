@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id429053270"
+    },
+    "name": {
+      "label": "天・ten"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-03T06:15:16-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14866569713"
+  },
+  "title": {
+    "label": "広告用?!"
+  },
+  "content": {
+    "label": "Xの広告でめちゃくちゃ流れてくるモコモコキーボード可愛くて全部探したけどない。\nどうやって検索したら出てきます?!それとも広告用?!そういうのやめてめっちゃ時間かけて探したのに。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

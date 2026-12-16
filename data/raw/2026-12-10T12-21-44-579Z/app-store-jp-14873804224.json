@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1957590936"
+    },
+    "name": {
+      "label": "阪神おとっち"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-04T23:23:01-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14873804224"
+  },
+  "title": {
+    "label": "すごくいい！！"
+  },
+  "content": {
+    "label": "(･∀･)ｲｲ!!ところが沢山あって🍔✨𝐌𝐜𝐃𝐨𝐧𝐚𝐥𝐝𝐬✨🍟が使えるのが嬉しいです",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

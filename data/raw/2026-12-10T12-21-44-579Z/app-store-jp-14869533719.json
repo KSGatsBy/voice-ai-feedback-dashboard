@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1947883396"
+    },
+    "name": {
+      "label": "M!LK大好き❤️"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-03T22:53:55-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14869533719"
+  },
+  "title": {
+    "label": "Simejiやばい😱"
+  },
+  "content": {
+    "label": "自分でキーボードも作れるしかわいいキーボードも見つけられるし最高すぎ絶対いれな( *ˆ︶ˆ* )(圧)",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

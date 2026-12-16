@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id193384926"
+    },
+    "name": {
+      "label": "rurubumapple"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-24T03:06:06-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.13.0"
+  },
+  "id": {
+    "label": "14828128870"
+  },
+  "title": {
+    "label": "濁点とか っ とかの変換が、LINEとちがってフリック入力がダルすぎる"
+  },
+  "content": {
+    "label": "あと、音声入力待ちがったら一発でやり直したい",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

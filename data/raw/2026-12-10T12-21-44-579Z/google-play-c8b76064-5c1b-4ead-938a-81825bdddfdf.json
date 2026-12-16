@@ -1,0 +1,29 @@
+{
+  "id": "c8b76064-5c1b-4ead-938a-81825bdddfdf",
+  "userName": "Best 1000",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUiRrO11QuZcwAkS5C0P0CIsztUn9eYLZF3Rd9AR9WfKP3IFwEo",
+  "date": "2026-12-05T19:09:10.770Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=c8b76064-5c1b-4ead-938a-81825bdddfdf",
+  "title": null,
+  "text": "Whisper Flow is a brilliant idea destroyed by an absurd business model. A WEEKLY word limit on a voice-to-text app? Seriously? You use the app as intended and suddenly you're locked out until next week unless you pay. What a joke. The free version feels like a subscription advert disguised as an app. Don't advertise convenience if you're going to take it away the moment people actually need it. I shouldn't have to ration my words to communicate. Absolutely disappointing. One star.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 5,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": null
+    }
+  ]
+}

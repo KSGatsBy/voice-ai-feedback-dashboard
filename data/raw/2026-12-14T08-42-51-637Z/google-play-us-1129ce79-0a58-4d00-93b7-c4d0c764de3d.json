@@ -1,0 +1,29 @@
+{
+  "id": "1129ce79-0a58-4d00-93b7-c4d0c764de3d",
+  "userName": "dallas454",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVgSpWSvX8Ct9WL_UaYWApktYDm9XV8F9jkk72rLsYLIzlbiyo",
+  "date": "2026-12-12T00:30:35.429Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=1129ce79-0a58-4d00-93b7-c4d0c764de3d",
+  "title": null,
+  "text": "I drive a truck for a living so this is a lifesaver when I have to make a quick text. It works perfectly!",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    }
+  ]
+}

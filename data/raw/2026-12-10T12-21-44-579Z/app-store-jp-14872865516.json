@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1727387273"
+    },
+    "name": {
+      "label": "A😎🤩"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-04T17:17:00-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14872865516"
+  },
+  "title": {
+    "label": "最高!(*｀ω´)bだけど…"
+  },
+  "content": {
+    "label": "1番最高なのは無料なのがいいd(≧▽≦*)\nしかも、絵文字とか、文字がめっちゃあるからいい‼️\n後キーボード変えられるのもいい！\nでも、著作権とか大丈夫なのかな…🤔",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

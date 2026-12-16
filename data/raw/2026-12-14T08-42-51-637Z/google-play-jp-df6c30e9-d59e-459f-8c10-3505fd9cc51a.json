@@ -1,0 +1,29 @@
+{
+  "id": "df6c30e9-d59e-459f-8c10-3505fd9cc51a",
+  "userName": "s灰音",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLDTHY8Ho6Zj9AoCf7kNnDCv0fcoGhR3g08ijUlN1UHTwgSqg=mo",
+  "date": "2026-12-09T08:46:32.829Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=df6c30e9-d59e-459f-8c10-3505fd9cc51a",
+  "title": null,
+  "text": "絵文字が使いずらい。使用する種類から左に並べたい。使わないものばかり先に並べてくる。使いずらかったら意味が無い。 並べ替えられる機能がほしい。",
+  "replyDate": null,
+  "replyText": null,
+  "version": "23.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

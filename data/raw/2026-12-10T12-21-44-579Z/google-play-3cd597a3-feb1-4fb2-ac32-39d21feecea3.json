@@ -1,0 +1,29 @@
+{
+  "id": "3cd597a3-feb1-4fb2-ac32-39d21feecea3",
+  "userName": "Sai Montero (Rowan_fred)",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIeP_nHaKNXloXeAhNos_JMvwz3Ml2qPhhWC4Rkm7qsX9cw6w=mo",
+  "date": "2026-12-08T08:42:51.874Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=3cd597a3-feb1-4fb2-ac32-39d21feecea3",
+  "title": null,
+  "text": "learned the tutorials and still couldn't find the \"wispr bubble\". this app is entirely useless and do NOT trust the ads!",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

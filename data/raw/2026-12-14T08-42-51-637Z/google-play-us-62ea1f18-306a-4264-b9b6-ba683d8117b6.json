@@ -1,0 +1,29 @@
+{
+  "id": "62ea1f18-306a-4264-b9b6-ba683d8117b6",
+  "userName": "mohammed hussaini wali",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJqad_gTbXrNVEkOp9WjTJqg7Ie9LydvI8Ev1NscExn29iJZXI=mo",
+  "date": "2026-12-09T02:11:28.285Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=62ea1f18-306a-4264-b9b6-ba683d8117b6",
+  "title": null,
+  "text": "good but can be improve in more languages",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "7faa43b1-3afa-4a39-8836-3da6848508c0",
+  "userName": "Ajitha Kumari",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJ_8b53PDvCS0e93RTyGcJM3zgQGjmyvmnQ0AnMtrGwH3MOag=mo",
+  "date": "2026-12-12T10:05:10.751Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=7faa43b1-3afa-4a39-8836-3da6848508c0",
+  "title": null,
+  "text": "it's really bad in a tablet so basically I tried speaking a sentence in telugu and englsih and when I went to the telugu it came out as Arabic. and it doesn't capture the voice properly too even if my mouth is really just 1 inch away it doesn't even I shout it doesn't hear me...tbh I hate it. I don't recoment this much if ur using it in a tablet.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 4,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    }
+  ]
+}

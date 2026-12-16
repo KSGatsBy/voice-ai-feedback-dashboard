@@ -1,0 +1,29 @@
+{
+  "id": "f4979e57-3f7f-44c6-a9f7-102abd13628c",
+  "userName": "don mcclary",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWsMEZBZp5rKY8zRoSZRu3-_b0_HFKRRsS0Zww2hKAdcXL06Wwp",
+  "date": "2026-11-29T01:34:30.448Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=f4979e57-3f7f-44c6-a9f7-102abd13628c",
+  "title": null,
+  "text": "Great app until you run out of words....$12 a month is far beyond what I'm willing to pay for a feature you can get for free elsewhere. Maybe a 1 time fee, because it works. goodbye wisp flow, hello anything else that doesn't have a word limit.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 12,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    }
+  ]
+}

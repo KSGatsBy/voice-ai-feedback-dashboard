@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1831342984"
+    },
+    "name": {
+      "label": "Ggsgts"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-03T15:00:13-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.7"
+  },
+  "id": {
+    "label": "14868307705"
+  },
+  "title": {
+    "label": "This is the best thing ever"
+  },
+  "content": {
+    "label": "This is the best thing ever. It's because on YouTube and TikTok I can't search for anything. I tried to search up Tacky and it said Chucky. Bro, this is the best app ever. You guys, this is five stars, five stars",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1467578373"
+    },
+    "name": {
+      "label": "使いにくいです！"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-05T05:45:40-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14874899517"
+  },
+  "title": {
+    "label": "使いにくい！"
+  },
+  "content": {
+    "label": "キーボードのところをカチカチのやつ(パソコンのキーボードみたいに）を作ろうと思ったら無かったです！！！  スマホでやるならあるんですけど、iPadはできないのはなぜですか？！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

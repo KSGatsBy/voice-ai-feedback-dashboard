@@ -1,0 +1,29 @@
+{
+  "id": "1a7b8b74-0112-4264-aaa5-8acaf8589b15",
+  "userName": "Adrian Taylor",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKNvGe8l6BNO8BKtlzhTpgOJ6aundxHQgTeIqzwdeWtNxpBZg=mo",
+  "date": "2026-12-11T19:53:38.581Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=1a7b8b74-0112-4264-aaa5-8acaf8589b15",
+  "title": null,
+  "text": "I really like the functionality that whisper flow provides it's just a pity that the app is so expensive for full functionality. this description is written using gboard and it does the bulk of what I need for free.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    }
+  ]
+}

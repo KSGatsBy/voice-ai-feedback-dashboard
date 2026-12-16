@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1975702154"
+    },
+    "name": {
+      "label": "non_2525"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-06T23:36:45-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14882281888"
+  },
+  "title": {
+    "label": "入れた方がいいアプリ"
+  },
+  "content": {
+    "label": "ぶっちゃけ危ないアプリなのかな、と思ってました。\nでも、着せ替えも沢山種類がありますし、VIPじゃなくても広告を見れば、着せ替え（VIP専用表記品を含めず）がGET出来るのがいいと思います\nまた、仮にVIPじゃなかったとしても、インスタやXのように、投稿できるのも、便利だなと思いました。\nSimejiと言えば、着せ替えアプリだと思っている人も多いのでは、と思いますが、全然その他にもたくさんの機能が付いているので、迷っている人の手助けになればいいと思います。\n\nNo案件です。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

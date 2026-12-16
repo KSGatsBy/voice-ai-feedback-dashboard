@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1983133706"
+    },
+    "name": {
+      "label": "前世焼きそば屋"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-03T01:51:59-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14865683239"
+  },
+  "title": {
+    "label": "まあまあいい"
+  },
+  "content": {
+    "label": "全然いいんだけど無料だとキャラ物のキーボードが使えない(普通なのか？)可愛いのもあるけどいざ使おうってなると広告が入って来るそれを辞めるにはお金？がかかる",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

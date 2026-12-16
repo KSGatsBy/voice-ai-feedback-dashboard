@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id303016457"
+    },
+    "name": {
+      "label": "ruru512923"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-05T23:31:08-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14878098944"
+  },
+  "title": {
+    "label": "はーちゃんです❄️"
+  },
+  "content": {
+    "label": "Simeji使わせてもらってます。最高です🍀*゜ありがとうございます(((o(*ﾟ▽ﾟ*)o)))",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

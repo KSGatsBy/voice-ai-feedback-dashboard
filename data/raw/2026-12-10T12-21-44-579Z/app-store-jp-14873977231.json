@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1971739704"
+    },
+    "name": {
+      "label": "ﾖﾛｼｸﾈｯ(◍•ᴗ•◍)ゝ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-05T00:33:17-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14873977231"
+  },
+  "title": {
+    "label": "いいね"
+  },
+  "content": {
+    "label": "とても使いやすいです",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id201538010"
+    },
+    "name": {
+      "label": "jotnotleif"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-02T17:52:01-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.0.7"
+  },
+  "id": {
+    "label": "14864462313"
+  },
+  "title": {
+    "label": "Frustrating to use"
+  },
+  "content": {
+    "label": "Swipe this way to use, swipe that way to use. Sometimes it logs in, sometimes it doesn’t. Sometimes the keyboard works, sometimes the keyboard doesn’t. As soon as you’re offline, you’re screwed. You can’t use your keyboard.\nOne of the most trifling things I have ever tried to use in my Life canceling my subscription, very disappointing.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

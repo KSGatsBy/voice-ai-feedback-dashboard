@@ -1,0 +1,29 @@
+{
+  "id": "074c0d17-41b6-42b0-8351-5fbce6df436e",
+  "userName": "tomo kin",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocK_xPFSpKZDEWKLT0S-y_muJ4hRwiIBTdZidujlq7y99izipQ=mo",
+  "date": "2026-11-21T23:31:49.968Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=074c0d17-41b6-42b0-8351-5fbce6df436e",
+  "title": null,
+  "text": "入力しようとすると現在の入力方法が表示されて煩わしい。文字を入力しようとすると、選択欄に顔文字が出てくるので鬱陶しい。よく辞書が落ちる、登録しようとしてる時に落ちると鬱陶しい。改善してください。 それからAi翻訳増やして欲しい インドネシア語、中国語の繁体字 タガログ語など。 あと、キーボードも50音全部打てるようなのがあれば便利です。すごく辞書が使いにくくなった。元に戻して欲しい。上にあるみんなの辞書とか要らない邪魔‼️ 相変わらず翻訳はタイ語と中国語、英語、スペイン語、とか一般的なのばかりだし、余計な顔文字とか要らないからもっと使いやすくして欲しい。 ゆうとか入力しようとすると顔文字がたくさん出てきてウザイ。顔文字は文字の下でいい。 壁紙とかいらないし余計な機能要らないから、もっと使いやすくして欲しい。Googleのキーボード見習って。相変わらず重くて使いにくい。辞書を編集しようとするとすぐ落ちる予測変換も使えない。役たたずアプリ。 相変わらず辞書を開くと頻繁に落ちる カスアプリ。余計な顔文字いらない。 使い物にならないカスアプリ 辞書使おうとすると頻繁に落ちます！！！改善しろ！",
+  "replyDate": "2025-08-26T05:47:31.763Z",
+  "replyText": "ご不便をおかけしております。お手数ですが、サポート窓口にてお伺いさせていただけないでしょうか。\nサポート窓口へは、Simejiのアプリ内フィードバックからお送りいただけます。\n何卒よろしくお願いいたします。",
+  "version": "23.7",
+  "thumbsUp": 49,
+  "criterias": [
+    {
+      "criteria": "vaf_never_display_spend_more_time",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_never_display_visually_bad",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_emojis",
+      "rating": 2
+    }
+  ]
+}

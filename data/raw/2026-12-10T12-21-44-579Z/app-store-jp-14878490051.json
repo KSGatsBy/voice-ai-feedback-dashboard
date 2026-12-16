@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1933583962"
+    },
+    "name": {
+      "label": "みるくろ♡"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-06T02:06:49-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14878490051"
+  },
+  "title": {
+    "label": "可愛い((o(｡･ω･｡)o))"
+  },
+  "content": {
+    "label": "色んなのあって良かったよ(๑♡∀♡๑)おすすめは、これ↓ ↓ ↓",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

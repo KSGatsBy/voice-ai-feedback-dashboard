@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id668950887"
+    },
+    "name": {
+      "label": "partha72"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-07T06:31:36-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14883461955"
+  },
+  "title": {
+    "label": "Best dictation app ever."
+  },
+  "content": {
+    "label": "I get myself surprised, everytimenu use wisper flow. It not only can detect multiple languages in the same conversation but also it makes so precise and accurate well organized note out of it, it kept me in awe so many times. If anyone considers subscribing Ai help for note taking and dictation, this one is worth a shot and it’s the top one.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

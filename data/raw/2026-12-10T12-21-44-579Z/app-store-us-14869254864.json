@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1757828405"
+    },
+    "name": {
+      "label": "Nightmare special"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-03T20:50:16-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.0.7"
+  },
+  "id": {
+    "label": "14869254864"
+  },
+  "title": {
+    "label": "The app is good"
+  },
+  "content": {
+    "label": "I love the app personally its great but I wish I had unlimited words its says I don't but the adds say i do but the app is amazing everyone should get it",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
