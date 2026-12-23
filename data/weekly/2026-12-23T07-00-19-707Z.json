@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-23T07:00:19.707Z",
+  "window": {
+    "start": "2026-12-16T01:00:00.000Z",
+    "end": "2026-12-23T01:00:00.000Z",
+    "timezone": "Asia/Shanghai"
+  },
+  "records": [
+    {
+      "source": "google_play",
+      "source_id": "3bf0a8b6-0d47-4d4a-aa19-fbb469b2ef1e",
+      "product_id": "com.wispr.flowapp",
+      "product": "Wispr Flow",
+      "platform": "Google Play",
+      "context": "Google Play Store official review (US)",
+      "author": "Mehdi",
+      "published_at": "2026-12-22T05:07:27.516Z",
+      "date": "2026-12-22 05:07",
+      "rating": 1,
+      "content_original": "Uninstall within a few minutes, the first time use setup is very inconvenient.",
+      "content_translation": "",
+      "sentiment": "Negative",
+      "sentimentLabel": "负面/痛点",
+      "tag": "待分类",
+      "category_lvl1": "待分类",
+      "category_lvl2": "待分类",
+      "category_lvl3": "待分类",
+      "fetched_at": "2026-12-23T07:00:19.707Z",
+      "raw_sha256": "d34e3c04ca910027a5d115241bc8e91b11ad8b1b1b337926d4362214a5d492e4",
+      "evidence_ref": "data/raw/2026-12-23T07-00-19-707Z/google-play-us-3bf0a8b6-0d47-4d4a-aa19-fbb469b2ef1e.json",
+      "verification_status": "official_api_verified",
+      "risk_status": "Verified",
+      "risk_label": "官方商店响应已留证",
+      "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=3bf0a8b6-0d47-4d4a-aa19-fbb469b2ef1e",
+      "id": "GP-3bf0a8b6-0d47-4d4a-aa19-fbb469b2ef1e"
+    },
+    {
+      "source": "google_play",
+      "source_id": "05f9057b-e545-4973-84e3-404243d2db54",
+      "product_id": "com.wispr.flowapp",
+      "product": "Wispr Flow",
+      "platform": "Google Play",
+      "context": "Google Play Store official review (US)",
+      "author": "Thakkar Mamta",
+      "published_at": "2026-12-22T04:44:21.985Z",
+      "date": "2026-12-22 04:44",
+      "rating": 4,
+      "content_original": "so good 👍😎",
+      "content_translation": "",
+      "sentiment": "Positive",
+      "sentimentLabel": "正向好评",
+      "tag": "待分类",
+      "category_lvl1": "待分类",
+      "category_lvl2": "待分类",
+      "category_lvl3": "待分类",
+      "fetched_at": "2026-12-23T07:00:19.707Z",
+      "raw_sha256": "d91a14ae6567f61072cffd527cb86a6890159aa81ace65a4e4496d199a1a0602",
+      "evidence_ref": "data/raw/2026-12-23T07-00-19-707Z/google-play-us-05f9057b-e545-4973-84e3-404243d2db54.json",
+      "verification_status": "official_api_verified",
+      "risk_status": "Verified",
+      "risk_label": "官方商店响应已留证",
+      "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=05f9057b-e545-4973-84e3-404243d2db54",
+      "id": "GP-05f9057b-e545-4973-84e3-404243d2db54"
+    },
+    {
+      "source": "google_play",
+      "source_id": "6740a9ca-7f47-4c8c-8ef2-dca2b77fcc42",
+      "product_id": "com.wispr.flowapp",
+      "product": "Wispr Flow",
+      "platform": "Google Play",
+      "context": "Google Play Store official review (US)",
+      "author": "Arroju Naveen Kumar",
+      "published_at": "2026-12-22T03:56:49.440Z",
+      "date": "2026-12-22 03:56",
+      "rating": 3,
+      "content_original": "Feedback: There should be an option to delete all prompts at once. Deleting them one by one is tedious and time-consuming. Similarly, users should be able to clear their entire search history, just like in other apps. Search history may contain private or sensitive information that users don't want others to see. Please introduce a \"Clear All History\" option to improve usability and protect user privacy.",
+      "content_translation": "",
+      "sentiment": "Neutral",
+      "sentimentLabel": "中立讨论",
+      "tag": "待分类",
+      "category_lvl1": "待分类",
+      "category_lvl2": "待分类",
+      "category_lvl3": "待分类",
+      "fetched_at": "2026-12-23T07:00:19.707Z",
+      "raw_sha256": "ade454b6c813fcbb275ad6f454924c3102a6886f8aba4bf34dd505b2a768fb67",
+      "evidence_ref": "data/raw/2026-12-23T07-00-19-707Z/google-play-us-6740a9ca-7f47-4c8c-8ef2-dca2b77fcc42.json",
+      "verification_status": "official_api_verified",
+      "risk_status": "Verified",
+      "risk_label": "官方商店响应已留证",
+      "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6740a9ca-7f47-4c8c-8ef2-dca2b77fcc42",
+      "id": "GP-6740a9ca-7f47-4c8c-8ef2-dca2b77fcc42"
+    },
+    {
+      "source": "google_play",
+      "source_id": "8615790b-f324-43a6-8d90-44c7c432fb9b",
+      "product_id": "com.wispr.flowapp",
+      "product": "Wispr Flow",
+      "platform": "Google Play",
+      "context": "Google Play Store official review (US)",
+      "author": "Jonathon Reeves",
+      "published_at": "2026-12-22T02:33:40.979Z",
+      "date": "2026-12-22 02:33",
+      "rating": 5,
+      "content_original": "it is awesome",
+      "content_translation": "",
+      "sentiment": "Positive",
+      "sentimentLabel": "正向好评",
+      "tag": "待分类",
+      "category_lvl1": "待分类",
+      "category_lvl2": "待分类",
+      "category_lvl3": "待分类",
+      "fetched_at": "2026-12-23T07:00:19.707Z",
+      "raw_sha256": "0f7cb01de463a852958a44402a8c84d9010d7e3dcea8a4d4a79a251ede97c65c",
+      "evidence_ref": "data/raw/2026-12-23T07-00-19-707Z/google-play-us-8615790b-f324-43a6-8d90-44c7c432fb9b.json",
+      "verification_status": "official_api_verified",
+      "risk_status": "Verified",
+      "risk_label": "官方商店响应已留证",
+      "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=8615790b-f324-43a6-8d90-44c7c432fb9b",
+      "id": "GP-8615790b-f324-43a6-8d90-44c7c432fb9b"
+    }
+  ],
+  "platform_status": {
+    "Google Play": {
+      "mode": "public_scraper",
+      "status": "ok",
+      "attempted": 16,
+      "succeeded": 16,
+      "new_records": 4,
+      "errors": []
+    },
+    "App Store": {
+      "mode": "public_itunes_rss",
+      "status": "ok",
+      "attempted": 17,
+      "succeeded": 17,
+      "new_records": 0,
+      "errors": []
+    },
+    "Reddit": {
+      "mode": "public_json_api",
+      "status": "error",
+      "attempted": 5,
+      "succeeded": 0,
+      "new_records": 0,
+      "errors": [
+        "reddit:Wispr Flow: Reddit search failed for Wispr Flow: 403",
+        "reddit:Typeless: Reddit search failed for Typeless: 403",
+        "reddit:Simeji: Reddit search failed for Simeji: 403",
+        "reddit:Voiskey: Reddit search failed for Voiskey: 403",
+        "reddit:Aqua Voice: Reddit search failed for Aqua Voice: 403"
+      ],
+      "note": "Reddit 公共 .json 接口返回 403，请配置环境变量 REDDIT_CLIENT_ID 与 REDDIT_CLIENT_SECRET 启用官方 OAuth API。"
+    },
+    "Hacker News": {
+      "mode": "public_algolia_api",
+      "status": "ok",
+      "attempted": 5,
+      "succeeded": 5,
+      "new_records": 0,
+      "errors": []
+    },
+    "Product Hunt": {
+      "mode": "graphql_v2_token",
+      "status": "skipped_missing_token",
+      "attempted": 0,
+      "succeeded": 0,
+      "new_records": 0,
+      "errors": [],
+      "note": "未配置 PRODUCT_HUNT_TOKEN（Product Hunt 官方 GraphQL 接口要求开发者 Token），已如实跳过。"
+    },
+    "X (Twitter)": {
+      "mode": "x_api_v2_bearer",
+      "status": "skipped_missing_token",
+      "attempted": 0,
+      "succeeded": 0,
+      "new_records": 0,
+      "errors": [],
+      "note": "未配置 X_BEARER_TOKEN（X 官方 recent search 接口需付费开发者权限），已如实跳过。"
+    }
+  },
+  "errors": [
+    {
+      "platform": "Reddit",
+      "target": "reddit:Wispr Flow",
+      "message": "Reddit search failed for Wispr Flow: 403",
+      "at": "2026-12-23T07:01:13.289Z"
+    },
+    {
+      "platform": "Reddit",
+      "target": "reddit:Typeless",
+      "message": "Reddit search failed for Typeless: 403",
+      "at": "2026-12-23T07:01:13.926Z"
+    },
+    {
+      "platform": "Reddit",
+      "target": "reddit:Simeji",
+      "message": "Reddit search failed for Simeji: 403",
+      "at": "2026-12-23T07:01:14.566Z"
+    },
+    {
+      "platform": "Reddit",
+      "target": "reddit:Voiskey",
+      "message": "Reddit search failed for Voiskey: 403",
+      "at": "2026-12-23T07:01:15.196Z"
+    },
+    {
+      "platform": "Reddit",
+      "target": "reddit:Aqua Voice",
+      "message": "Reddit search failed for Aqua Voice: 403",
+      "at": "2026-12-23T07:01:15.832Z"
+    }
+  ]
+}
