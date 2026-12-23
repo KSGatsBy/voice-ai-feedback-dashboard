@@ -1,0 +1,29 @@
+{
+  "id": "59aed2bb-5a7d-4f7c-abf6-04497da5fb9f",
+  "userName": "Xperia Neo V",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJrp8_WWjDMUTBjCZSYVHj6ZkxJnvSruChBw-8v_k4W_bk7ig=mo",
+  "date": "2026-12-19T19:26:52.890Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=59aed2bb-5a7d-4f7c-abf6-04497da5fb9f",
+  "title": null,
+  "text": "doesn't work for me keeps crashing",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    }
+  ]
+}

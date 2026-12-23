@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1667442050"
+    },
+    "name": {
+      "label": "カマキリボール"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T03:47:53-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14927975979"
+  },
+  "title": {
+    "label": "キーボードが好き"
+  },
+  "content": {
+    "label": "キーボードが可愛いのばかりで好きです。早く音声入力できるので、とても嬉しいです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

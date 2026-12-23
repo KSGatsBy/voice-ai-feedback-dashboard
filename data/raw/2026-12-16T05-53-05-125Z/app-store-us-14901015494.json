@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id48863974"
+    },
+    "name": {
+      "label": "Relmshadow"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T13:18:15-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14901015494"
+  },
+  "title": {
+    "label": "I'm testing it right now."
+  },
+  "content": {
+    "label": "I almost never leave reviews. To be honest the reason is it's just kind of a pain to have to sit there and write and figure out my thoughts and how I feel about things. But leaving this review is actually the perfect test of this app and service. It's great. I'm having a wonderful time with it. I absolutely love it. Can't recommend it enough.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

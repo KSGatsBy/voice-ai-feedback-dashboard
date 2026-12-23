@@ -1,0 +1,29 @@
+{
+  "id": "93304881-beb7-452b-9874-9212d39b8f12",
+  "userName": "Saras Pandey",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLVBW6asyd6fwgPbbAdqrR9R4JhuTpt2ufsxV-NeKYFjqThLA=mo",
+  "date": "2026-12-18T17:05:22.399Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=93304881-beb7-452b-9874-9212d39b8f12",
+  "title": null,
+  "text": "Wispr Flow is a nice app. In this, you can type fluently, and it catches hard word also, so I recommend the Wispr Flow app. And the Wispr Flow app is for the writers who type frequently and write more.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    }
+  ]
+}

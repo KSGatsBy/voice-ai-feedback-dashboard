@@ -1,0 +1,29 @@
+{
+  "id": "7f786780-7e9e-4942-9fac-dbb38f73cd32",
+  "userName": "Arshdeep",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUrvhO545MMrHXAd9r3LUxiWVAfLIj47ZIaw1bD1pNFtvQqgPE",
+  "date": "2026-12-20T18:06:27.419Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=7f786780-7e9e-4942-9fac-dbb38f73cd32",
+  "title": null,
+  "text": "I love this app and it works really well, but most of the time, when I try to open it, the button that is used to talk just doesn't show up, so except that I would recommend this app.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    }
+  ]
+}

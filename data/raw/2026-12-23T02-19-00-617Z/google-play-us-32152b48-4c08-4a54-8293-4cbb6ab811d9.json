@@ -1,0 +1,29 @@
+{
+  "id": "32152b48-4c08-4a54-8293-4cbb6ab811d9",
+  "userName": "Abdul moeez",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKbFZc4V-dDLdz_5rEKjVrKTu5Haa0bbE4cILDaHtOQ0-oydw=mo",
+  "date": "2026-12-21T11:22:39.440Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=32152b48-4c08-4a54-8293-4cbb6ab811d9",
+  "title": null,
+  "text": "Every time I say something it doesn't even... It literally autocorrects. It's kind of like the actual thingy. Every time I say something it's literally autocorrect, not autocorrecting. It was just saying something else. For example I say \"carrot.\" It says something else sometimes. But I still like this game. It's kind of still good. This app is kind of still good because then I could, for example, say things to do on Sunday: Trafford Centre, City Centre.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 2,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    }
+  ]
+}

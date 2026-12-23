@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id15213388"
+    },
+    "name": {
+      "label": "W London"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T10:55:40-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14908939147"
+  },
+  "title": {
+    "label": "I know it's voice but"
+  },
+  "content": {
+    "label": "Can you please make your keyboard even half decent. Trying to type with it (I'm not always in a position to talk to my phone) makes me want to kill myself. I've had to correct it at least 15 times just to write this review.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

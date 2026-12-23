@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1289183762"
+    },
+    "name": {
+      "label": "千本杉の木"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-26T14:55:44-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14838571843"
+  },
+  "title": {
+    "label": "課金圧がカス"
+  },
+  "content": {
+    "label": "ツールバーを変更して音声入力ボタンを真ん中に持ってくるな\nツールバーの並び替えを課金限定にするな",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "bc43dda1-4a79-4327-a400-2eff955c134c",
+  "userName": "Shrikant Mangekar",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLLVZjzPQg10VMJJAPJIiwy-KJmOd9Ebwj9wHwWUtO-7ynSfQ=mo",
+  "date": "2026-12-13T16:13:50.899Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=bc43dda1-4a79-4327-a400-2eff955c134c",
+  "title": null,
+  "text": "very easy chat",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 1
+    }
+  ]
+}

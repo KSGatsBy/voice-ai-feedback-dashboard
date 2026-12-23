@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1994193537"
+    },
+    "name": {
+      "label": "I love peanuts72"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-12T16:16:28-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14905687170"
+  },
+  "title": {
+    "label": "𝔻𝕦𝕠𝕝𝕚𝕟𝕘𝕠ではこの名前でやってます！フレンドになろう！"
+  },
+  "content": {
+    "label": "Simejiはおすすめのキーボードからしかキーボードを選べないので検索機能を追加して欲しいです！（自分で作ったキーボード以外\nお願いします‎(՞  ܸ. .ܸ՞)︎♡✨️",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

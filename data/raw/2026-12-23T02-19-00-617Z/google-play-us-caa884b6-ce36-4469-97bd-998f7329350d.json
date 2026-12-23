@@ -1,0 +1,25 @@
+{
+  "id": "caa884b6-ce36-4469-97bd-998f7329350d",
+  "userName": "Patricia Kinzer",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWn9BOboFHc614wvuU50FoaVhYJ4DkawaiTBe5IkRkQiT5ApMU",
+  "date": "2026-12-19T23:15:51.754Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=caa884b6-ce36-4469-97bd-998f7329350d",
+  "title": null,
+  "text": "I like this a lot! I have it on my Samsung phone and two iPads and it works beautifully",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}

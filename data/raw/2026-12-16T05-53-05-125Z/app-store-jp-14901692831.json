@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id396975712"
+    },
+    "name": {
+      "label": "NMB'z"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T17:23:42-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14901692831"
+  },
+  "title": {
+    "label": "前はこんなことなかったのに"
+  },
+  "content": {
+    "label": "毎日使っていて予測変換にすぐ出てくる言葉が、あるタイミングで急に予測変換から消えるバグ何とかなりませんかね。\n\n予測変換に出すために何度も同じ文字打って記憶させなおして、、、ストレス。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

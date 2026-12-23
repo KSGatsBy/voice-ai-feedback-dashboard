@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id32706481"
+    },
+    "name": {
+      "label": "JoshFree"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-10T07:43:26-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14895908590"
+  },
+  "title": {
+    "label": "So far, so good!"
+  },
+  "content": {
+    "label": "Wispr Flow is far and away the best dictation experience I've had on an iPhone. It's fast, remarkably accurate and corrects all the \"uhs\" and \"ers.\" Great app.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

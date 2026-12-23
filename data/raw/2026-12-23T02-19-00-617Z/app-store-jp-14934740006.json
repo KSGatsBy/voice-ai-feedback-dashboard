@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1692251196"
+    },
+    "name": {
+      "label": "ローマ字入力の人"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T17:11:41-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14934740006"
+  },
+  "title": {
+    "label": "どのキーボードアプリよりも神"
+  },
+  "content": {
+    "label": "他社製のキーボードアプリよりも断然simejiをおすすめします😆\n特に良かった点\n1.ローマ字入力に対応🥳\n私はローマ字入力を使っているのですが、どのアプリよりもsimejiのローマ字入力が、小さいキーボードならではの誤字脱字を修正してくれるところです。\n2.たくさんの絵文字顔文字が使える(๑˙³˙)♥\n普段絵文字や顔文字を使っていませんでしたが、simejiが確定後に絵文字顔文字をおすすめしてくれるので、普段使わない人におすすめです✨️\n\nこの点から私はsimejiをおすすめします(*^^*)",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

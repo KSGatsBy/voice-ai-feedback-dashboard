@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id255141423"
+    },
+    "name": {
+      "label": "ハイランダー ナッシュ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T04:42:34-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14899339273"
+  },
+  "title": {
+    "label": "音声入力酷い‼️"
+  },
+  "content": {
+    "label": "入力はその都度表示されるべき　チョー使いにくい　削除しました",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

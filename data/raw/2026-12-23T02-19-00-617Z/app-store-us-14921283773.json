@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id529683680"
+    },
+    "name": {
+      "label": "SPV01"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T10:47:28-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14921283773"
+  },
+  "title": {
+    "label": "Great but free is soooo limited"
+  },
+  "content": {
+    "label": "I was actually very excited to try out this app and add it to my tools.  But a weekly character limit is soooo limited, that what I received that message, \"you've reached your weekly word limit,\" I honestly had not been able to tell if it would be worth spending the money for a subscription.\nSo, that said, I determined that free Apple dictation works just fine for me and I'm deleting this app.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

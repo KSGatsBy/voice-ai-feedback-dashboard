@@ -1,0 +1,29 @@
+{
+  "id": "c1d6b339-bf64-4fd9-a37c-ae5c1705f4d4",
+  "userName": "Nathan Zhang",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVEGLYhOj0ery5lGUrV8-Pn4BDDTd-aZiRRGkS_u6vWFTAnyMhY",
+  "date": "2026-12-19T09:59:26.175Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.typeless.mobile&reviewId=c1d6b339-bf64-4fd9-a37c-ae5c1705f4d4",
+  "title": null,
+  "text": "it's setup flow asks for some advanced features on my phone that I am not comfortable giving it privileges to use. uninstalled. lesson learned; not doing that again anymore.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.17.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    }
+  ]
+}

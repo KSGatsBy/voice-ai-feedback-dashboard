@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id42594869"
+    },
+    "name": {
+      "label": "y.rich"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-17T05:48:48-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "2.17.0"
+  },
+  "id": {
+    "label": "14924337531"
+  },
+  "title": {
+    "label": "入力できてないことが多い"
+  },
+  "content": {
+    "label": "日本語の設定にしてるのに勝手に中国語になってたりとか、最初から最後まで入力されてないことっていうのがたびたび起きる。100回に1回とかそんなレベルではない。体感だと10回に1、2回か3回くらいかな、なんかそんな感じ。\n\n使い方によるのかもしれないが、これで月額結構な金額払って音声入力してたと思ってタップして、入力されてない時の絶望といったらありゃしない。\n\n手間が省けたのか逆に手間が増えたのかわからないくらい。\n潔く純正の音声入力がタイピングしていたほうがマシなんじゃないかって思ってしまう",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

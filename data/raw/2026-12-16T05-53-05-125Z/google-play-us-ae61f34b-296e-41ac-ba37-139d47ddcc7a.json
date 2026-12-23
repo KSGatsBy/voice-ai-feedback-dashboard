@@ -1,0 +1,29 @@
+{
+  "id": "ae61f34b-296e-41ac-ba37-139d47ddcc7a",
+  "userName": "Nathan Smith",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJk2eMofok3NQN1KvnBoEAUjETNb7bDe7132DzHSjQTuW3Daw=mo",
+  "date": "2026-12-14T20:10:48.900Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=ae61f34b-296e-41ac-ba37-139d47ddcc7a",
+  "title": null,
+  "text": "it contains alot of. grammar, I really don't have to edit like siri",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.8.8",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

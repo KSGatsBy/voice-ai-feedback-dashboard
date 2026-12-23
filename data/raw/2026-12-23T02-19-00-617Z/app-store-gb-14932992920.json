@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/gb/reviews/id149255968"
+    },
+    "name": {
+      "label": "Ibdanaddes"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T07:44:40-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14932992920"
+  },
+  "title": {
+    "label": "Great improvement"
+  },
+  "content": {
+    "label": "Excellence improvement I user it today it was actually best I ever use you are the winners",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/gb/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

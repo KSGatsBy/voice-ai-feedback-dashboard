@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2001419801"
+    },
+    "name": {
+      "label": "PW＆CT"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T03:49:19-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14919815646"
+  },
+  "title": {
+    "label": "報告無し"
+  },
+  "content": {
+    "label": "VIP以外報告無しでやって欲しいです。そっちの方がインストールしてくれる人や、いっぱい、いろんなキーボードを使ってくれる人が多くなるとおもいます！！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

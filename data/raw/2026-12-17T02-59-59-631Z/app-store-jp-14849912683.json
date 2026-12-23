@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1891587877"
+    },
+    "name": {
+      "label": "Tokmeichan"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T07:45:04-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14849912683"
+  },
+  "title": {
+    "label": "鬱陶しい"
+  },
+  "content": {
+    "label": "使い心地は大変良いのですが、音声入力が鬱陶しいです。誤タップすることがよくあります。それはいいのですが、毎度毎度Simejiのアプリに移動するのが苛立たしいです。これ消せる設定追加してください",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

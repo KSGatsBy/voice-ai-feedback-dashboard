@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/gb/reviews/id35094026"
+    },
+    "name": {
+      "label": "Wul 7"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T11:50:10-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14900764596"
+  },
+  "title": {
+    "label": "Free"
+  },
+  "content": {
+    "label": "Really good app, really expensive so I’ll have to stick to the free version",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/gb/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

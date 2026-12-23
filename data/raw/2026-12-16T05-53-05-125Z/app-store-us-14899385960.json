@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id516545637"
+    },
+    "name": {
+      "label": "kigthil"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T04:56:44-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14899385960"
+  },
+  "title": {
+    "label": "App functionality"
+  },
+  "content": {
+    "label": "really a great app to have, a must for everyone in this busy day life, since sometimes we are busy with some other things and can't even have enough time to type long, long conversations or emails, anything. This app is really handy. You don't need to buy any AI product and then, again, take a subscription. Just one subscription, multiple devices, and as many ways as you want, you can use it.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

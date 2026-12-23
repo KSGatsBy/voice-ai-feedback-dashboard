@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id116275201"
+    },
+    "name": {
+      "label": "A14831"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T10:20:50-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14908823222"
+  },
+  "title": {
+    "label": "Super accurate"
+  },
+  "content": {
+    "label": "It has helped me so much whenever I feel like I can't have my fingers go as fast as my brain is currently thinking. As of right now, I don't pay for it, but I get a lot of use out of the free version, so I'm thankful for that. Would highly recommend.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

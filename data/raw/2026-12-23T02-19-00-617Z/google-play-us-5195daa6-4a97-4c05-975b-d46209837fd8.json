@@ -1,0 +1,29 @@
+{
+  "id": "5195daa6-4a97-4c05-975b-d46209837fd8",
+  "userName": "Amay Dutta",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIncIIa4sCDvlbaybq3i8QL3THiFD7uoVh2jNcCuvo1e_EUjw=mo",
+  "date": "2026-12-19T00:53:08.929Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=5195daa6-4a97-4c05-975b-d46209837fd8",
+  "title": null,
+  "text": "pretty good one point off it would be a 5 if it didn't make you pay weekly to have unlimited words or a limit per week",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    }
+  ]
+}

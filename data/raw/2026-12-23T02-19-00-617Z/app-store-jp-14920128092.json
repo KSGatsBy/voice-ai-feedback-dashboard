@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1445543977"
+    },
+    "name": {
+      "label": "HDSこーぢ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T05:20:39-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14920128092"
+  },
+  "title": {
+    "label": "フルアクセス"
+  },
+  "content": {
+    "label": "個人情報打ち込んだのが記録されるのが怖くてGboardに逃げましたが、iOSのGboardが使い勝手悪く、こちらが圧倒的に使い勝手が良い為戻しました！\n\nなんかあったら怖いからフルアクセスは許可しないでおきます😅",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

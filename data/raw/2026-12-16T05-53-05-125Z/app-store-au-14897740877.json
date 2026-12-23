@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/au/reviews/id158622661"
+    },
+    "name": {
+      "label": "TimothyCSMoore"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-10T18:00:01-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14897740877"
+  },
+  "title": {
+    "label": "Outstanding"
+  },
+  "content": {
+    "label": "I wasn't sure if it was worth the money. However, having used it for a couple of weeks, it's outstanding, both in how rapidly it converts words to text, how accurately it does it, and also how it strips out the ums, the rs, and the errors.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/au/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

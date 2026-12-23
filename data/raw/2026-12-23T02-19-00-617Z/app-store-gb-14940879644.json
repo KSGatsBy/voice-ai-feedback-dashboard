@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/gb/reviews/id277989301"
+    },
+    "name": {
+      "label": "cinimod2001"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T05:48:36-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14940879644"
+  },
+  "title": {
+    "label": "wish it just opened to dictation when switching to the keyboard rather than the full qwerty keyboard"
+  },
+  "content": {
+    "label": "^^",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/gb/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

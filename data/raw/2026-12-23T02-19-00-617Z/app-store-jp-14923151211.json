@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1619298406"
+    },
+    "name": {
+      "label": "れる㌧@ピグパ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T22:31:11-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14923151211"
+  },
+  "title": {
+    "label": "まじっすか？"
+  },
+  "content": {
+    "label": "打った文字中国の会社に送信されるって本当ですか……？\n怖いんですけど……\nそれさえなければ★５です！！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

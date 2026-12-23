@@ -1,0 +1,45 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "emnlmn"
+    },
+    "story_text": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "I just needed a tool that let's me:\n- transcribe a meet, slack huddle, external meeting on teams\n- keep the informations private\n- get screenshot of screen sharing for having context about the transcript<p>And i built it, it's like <em>Wispr Flow</em>, but runs on your mac, with sub second transcription time, smart text revision, small vision engine for slide capturing... and a lovely UX.<p>If you have the same need, let me know what you think.<p>Best,\nEmanuele"
+    },
+    "title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Show HN: Transcribe you meeting in real time on Mac"
+    },
+    "url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://github.com/emnlmn/undertone"
+    }
+  },
+  "_tags": [
+    "story",
+    "author_emnlmn",
+    "story_50951864",
+    "show_hn"
+  ],
+  "author": "emnlmn",
+  "created_at": "2026-12-18T14:23:14Z",
+  "created_at_i": 1797603794,
+  "num_comments": 0,
+  "objectID": "50951864",
+  "points": 1,
+  "story_id": 50951864,
+  "story_text": "I just needed a tool that let&#x27;s me:\n- transcribe a meet, slack huddle, external meeting on teams\n- keep the informations private\n- get screenshot of screen sharing for having context about the transcript<p>And i built it, it&#x27;s like Wispr Flow, but runs on your mac, with sub second transcription time, smart text revision, small vision engine for slide capturing... and a lovely UX.<p>If you have the same need, let me know what you think.<p>Best,\nEmanuele",
+  "title": "Show HN: Transcribe you meeting in real time on Mac",
+  "updated_at": "2026-12-18T14:24:18Z",
+  "url": "https://github.com/emnlmn/undertone"
+}

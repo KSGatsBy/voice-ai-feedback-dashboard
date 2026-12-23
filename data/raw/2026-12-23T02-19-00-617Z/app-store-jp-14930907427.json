@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id284766397"
+    },
+    "name": {
+      "label": "だん！ただんだん！"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T19:39:23-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "1.1.22"
+  },
+  "id": {
+    "label": "14930907427"
+  },
+  "title": {
+    "label": "メチクチャ正確"
+  },
+  "content": {
+    "label": "AI入力には手放せなくなりました。打つと時間がかかるAIへの会話もすぐできます。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

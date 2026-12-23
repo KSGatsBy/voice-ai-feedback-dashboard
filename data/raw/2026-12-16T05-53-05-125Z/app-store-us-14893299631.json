@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id87230080"
+    },
+    "name": {
+      "label": "Lledmij"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-09T15:51:47-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14893299631"
+  },
+  "title": {
+    "label": "Owner of company"
+  },
+  "content": {
+    "label": "I’m just now starting using whisper flow on my texting for my phone. I’ve been using it on my laptop and could not be happier.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id255603529"
+    },
+    "name": {
+      "label": "Eric Piccione"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-12T10:18:25-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14904661721"
+  },
+  "title": {
+    "label": "Game changer"
+  },
+  "content": {
+    "label": "To be honest, I had used it in the past and never really thought it was that helpful but I gave it another shot today and haven't been able to stop using it. It does such a really good job of expanding upon my thoughts and articulating as I brain dump a lot for work. It helps tremendously to be able to capture the thought concisely and put it into words. For work, because I transcribe meetings, it allows me to work so much more efficiently and buy back so much more of my time.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

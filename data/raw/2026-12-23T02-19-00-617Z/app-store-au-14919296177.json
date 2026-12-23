@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/au/reviews/id166067677"
+    },
+    "name": {
+      "label": "yoppippi"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T00:38:08-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14919296177"
+  },
+  "title": {
+    "label": "Stops working"
+  },
+  "content": {
+    "label": "It's amazing when it's working. However, all of a sudden, it stops working and becomes really, really inaccurate, and it detects something completely different. I am just asking for some solution from the support. No reply. I am providing 1 star until this problem is resolved. Too expensive for this issue",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/au/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1739578470"
+    },
+    "name": {
+      "label": "SUSTIKU"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T05:26:07-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14932478358"
+  },
+  "title": {
+    "label": "これを作ったのは天才"
+  },
+  "content": {
+    "label": "可愛いキーボードからかっこいいキーボード色んな着せ替えができて素敵普段の生活にも文字変換がどうやってるの！？と聞かれ人気者になれたりもしました！皆インストールするべき！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

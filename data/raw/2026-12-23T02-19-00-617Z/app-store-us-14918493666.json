@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id40307590"
+    },
+    "name": {
+      "label": "DahveedGR"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-15T19:10:24-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14918493666"
+  },
+  "title": {
+    "label": "Great tech! Terrible keyboard"
+  },
+  "content": {
+    "label": "I absolutely love your transcription product. It's top-notch and without equal in the industry. In fact, I'm writing this review using your tool.\n\nHow come such a great technological accomplishment is not seen matched in the iOS keyboard when I am combining my voice and my typing? Your typing recognition is terribly inaccurate and cannot compare to the iOS native one. Could you put some love into that aspect of your holistic solution... so I can increase my rating to a deserving 5?\n\nThank you for listening.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

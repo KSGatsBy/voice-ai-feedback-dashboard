@@ -1,0 +1,29 @@
+{
+  "id": "d919717a-a8d0-42c3-8a38-b2edebf3d324",
+  "userName": "Trevor Hardesty",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLAxg-BGEs93tMOb6BWFihdqL7emhqgd4XeryqoIg3oWbnSjw=mo",
+  "date": "2026-12-21T03:47:39.548Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=d919717a-a8d0-42c3-8a38-b2edebf3d324",
+  "title": null,
+  "text": "The ads didn't lie, they add punctuation and hashtags and any symbols when it detects it, only problem is the credits, but it's a very good app",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}

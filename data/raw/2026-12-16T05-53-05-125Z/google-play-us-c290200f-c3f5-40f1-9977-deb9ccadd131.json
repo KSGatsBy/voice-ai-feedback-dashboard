@@ -1,0 +1,29 @@
+{
+  "id": "c290200f-c3f5-40f1-9977-deb9ccadd131",
+  "userName": "Leard Bytyqi",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLh_3MAI5UdLlm3pbgsWGzdw727Qu2l1iD070rwWyLZmEmUIg=mo",
+  "date": "2026-12-14T16:39:57.820Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=c290200f-c3f5-40f1-9977-deb9ccadd131",
+  "title": null,
+  "text": "idk if it was this or my normal alarm but I woke up with lots of energy I only had like 6h of sleep that might seem like a lot but normally I wouldn't even wake up that's how tired I would be",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

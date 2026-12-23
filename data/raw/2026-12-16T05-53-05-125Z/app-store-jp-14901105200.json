@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id327677292"
+    },
+    "name": {
+      "label": "@kujila@"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T13:50:45-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14901105200"
+  },
+  "title": {
+    "label": "基本役に立ちます"
+  },
+  "content": {
+    "label": "が、「ひろうこんばい」とか、簡単な変換もできないことがあります…\nなんで？ってなるのでこの評価です。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

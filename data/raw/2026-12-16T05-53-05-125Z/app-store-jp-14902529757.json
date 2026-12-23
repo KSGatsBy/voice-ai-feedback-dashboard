@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1736756930"
+    },
+    "name": {
+      "label": "おとち〜"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T22:52:30-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14902529757"
+  },
+  "title": {
+    "label": "気に入ったものを保存すると……"
+  },
+  "content": {
+    "label": "気に入ったものを保存するとキーボード自体が解除される。改善して欲しい",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

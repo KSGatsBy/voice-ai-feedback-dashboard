@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/gb/reviews/id1164066786"
+    },
+    "name": {
+      "label": "edocariati"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T07:17:10-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14928697915"
+  },
+  "title": {
+    "label": "Amazing! Use it for anything"
+  },
+  "content": {
+    "label": "The product is really great. I use it for anything and it makes my life so much easier",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/gb/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

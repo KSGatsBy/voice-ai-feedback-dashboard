@@ -1,0 +1,29 @@
+{
+  "id": "5810782f-0973-4703-a3ca-7440d05901db",
+  "userName": "Shambhavi vatsa",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW0UKkgwnDwnq5HI-dugw966wYN-TAC4HL9aE--FbjHu2Qpy_Y",
+  "date": "2026-12-14T14:33:37.338Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=5810782f-0973-4703-a3ca-7440d05901db",
+  "title": null,
+  "text": "I am literally using Wispr Flow to write this rating. Honestly it's really good. Through Wispr Flow I can Write properly and Wispr Flow removes unwanted words such as \"um\" or \"Uhh\"",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    }
+  ]
+}

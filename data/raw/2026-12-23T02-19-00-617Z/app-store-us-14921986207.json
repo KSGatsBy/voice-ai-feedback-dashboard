@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id28575750"
+    },
+    "name": {
+      "label": "Rob the Boss"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T14:48:14-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14921986207"
+  },
+  "title": {
+    "label": "Easy Flow"
+  },
+  "content": {
+    "label": "Yeah, I've been using this app for about a week or two now, and it's been working really well. It definitely dictates better than the standard phone dictation, and it's definitely faster to speak everything and then not have to go back and adjust for mistakes all the time. It does really well. I'm happy with it so far.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

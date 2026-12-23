@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id2003991067"
+    },
+    "name": {
+      "label": "Cameron Paczek"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T17:56:46-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14930626655"
+  },
+  "title": {
+    "label": "Voive dictation is good but the keyboard sufks"
+  },
+  "content": {
+    "label": "The voice dictation is fantastic. Sometimes it does take a little bit to start up but oh my god, the keyboard is horrible, especially if you're typing technical terms or even just using shorthand. It will autocorrect to UR and not lowcase ur and it's just horrible to type on. It's annoying to have to switch between voice and the regular Apple default keyboard but the keyboard sucks",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id153245627"
+    },
+    "name": {
+      "label": "Danthatswho"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-10T06:59:46-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14895754317"
+  },
+  "title": {
+    "label": "Powerful Tool"
+  },
+  "content": {
+    "label": "By far, one of the best tools I’ve ever used. Does what it says it does does it better than I expect? Comes up with consistently valuable updates to features and new functions. I’m happy to pay the bill every month until everybody I know to buy it.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

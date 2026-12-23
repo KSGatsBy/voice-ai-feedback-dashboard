@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1691441434"
+    },
+    "name": {
+      "label": "(✧⩊✧)"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T14:52:05-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14851312705"
+  },
+  "title": {
+    "label": "ほんとにこれ邪魔！"
+  },
+  "content": {
+    "label": "文字を打ってる最中にミスってマイクのボタン（音声入力）押してしまう事が多くて🥲💧‬Simejiに飛ばされるのがすごいストレスです😭‼️\n飛ばされた瞬間戻ったらまた飛ばされて3回くらいSimejiに飛ばされることがあります🥹💭\nそれ以外の性能（キーボードの着せ替えなど）凄くいいので音声入力のボタンの表示オンオフが欲しいです、😔‼️",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1907582858"
+    },
+    "name": {
+      "label": "た？ゆ（ねつふらみるつは"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T04:57:56-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14928200721"
+  },
+  "title": {
+    "label": "運がいいー"
+  },
+  "content": {
+    "label": "なんかこのSimejiのキーボードのポコポコみたいな木のキーボードがあって運➕1となってそのキーボードを使っていたら\nヤッターメンが2連続あたり、サッカースクラッチでおかし100円の量無料券もゲットできてクソ運が上がりました\n友達には、キモっと言われましたなんたってSimejiのおかげで",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

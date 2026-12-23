@@ -1,0 +1,29 @@
+{
+  "id": "74071398-b33c-4213-8f10-5d5e2a201cf3",
+  "userName": "Clark Riddle",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXfhgz1NQjQ14xYaJMVSJQ6uJB8shiNoJbZUDZ1OsCF5kNhkil4lA",
+  "date": "2026-12-19T07:33:58.680Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=74071398-b33c-4213-8f10-5d5e2a201cf3",
+  "title": null,
+  "text": "Might be for someone but at that limited free weekly usage and that monthly price point definitely not for me.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    }
+  ]
+}

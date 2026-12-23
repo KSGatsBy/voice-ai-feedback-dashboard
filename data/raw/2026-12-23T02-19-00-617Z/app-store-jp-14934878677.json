@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id376966381"
+    },
+    "name": {
+      "label": "番長( ´ ▽ ` )"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T18:02:17-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14934878677"
+  },
+  "title": {
+    "label": "ヤバすぎ"
+  },
+  "content": {
+    "label": "こんなのいらないって思ってる人ストップ！\nこれ入れた瞬間毎日か楽しくキーボードを打つのが楽しくなりました！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

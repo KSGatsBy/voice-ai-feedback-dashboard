@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2000340310"
+    },
+    "name": {
+      "label": "🪸🐚アリエル🐚 🪸"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-09T03:32:45-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14890894472"
+  },
+  "title": {
+    "label": "楽しいけど、"
+  },
+  "content": {
+    "label": "キーボードも可愛くできるし、可愛い絵文字も沢山あるけど、たまにSimeji部で、子供の教育に良くない投稿されたりしていて嫌な気持ちになる。それ以外はサイコー☆+☆)/ｻｲｯｺｰ",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

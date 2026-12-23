@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id143230059"
+    },
+    "name": {
+      "label": "Kmarie811384!5"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T10:25:30-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "1.1.22"
+  },
+  "id": {
+    "label": "14933567208"
+  },
+  "title": {
+    "label": "Life-changing!"
+  },
+  "content": {
+    "label": "I can't tell you how grateful I am for this app. I was having a lot of hand pain, and getting back to people via text was a challenge.\n\nI am just now so obsessed. This app has been truly life-changing",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

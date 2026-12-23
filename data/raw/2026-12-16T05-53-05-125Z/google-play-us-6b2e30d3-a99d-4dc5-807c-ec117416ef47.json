@@ -1,0 +1,29 @@
+{
+  "id": "6b2e30d3-a99d-4dc5-807c-ec117416ef47",
+  "userName": "Sheiķh Ahil",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXEvORzsXS1JtvJZfl-VLgZ7ntktioJAWJDbmh8l0uinh7qbgU",
+  "date": "2026-12-14T12:37:38.181Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6b2e30d3-a99d-4dc5-807c-ec117416ef47",
+  "title": null,
+  "text": "I SAW THIS VERY ANNOYING BUT ONE DAY WHEN I WAS JUST PLAYING I SAW THIS AD AND I WAS LIKE BRO THIS IS SO ANNOYING BUT WHEN I TRIED IT ACTUALLY WORKED VERY GOOD THANK YOU WISPRFLOW",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id670539732"
+    },
+    "name": {
+      "label": "01かいねこ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-12T20:32:02-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14906377793"
+  },
+  "title": {
+    "label": "なぜかつかえません"
+  },
+  "content": {
+    "label": "アップデートや丸い地球儀みたいなマークも押しているのですが全く使えないです（ ;  ; ）",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

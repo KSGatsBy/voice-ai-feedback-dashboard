@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1942268946"
+    },
+    "name": {
+      "label": "16歳ニート"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T06:29:43-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14920381705"
+  },
+  "title": {
+    "label": "人生終わった"
+  },
+  "content": {
+    "label": "「え」と打ったら予測変換でエロ漫画と出てきて先生にガン見されました。Simejiの予測変換のせいで私は先生にエロ漫画少年という印象になりました。学校が終わりました、このSimejiというひとつのアプリのせいで私の名誉が壊れました。普通に最悪なアプリです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

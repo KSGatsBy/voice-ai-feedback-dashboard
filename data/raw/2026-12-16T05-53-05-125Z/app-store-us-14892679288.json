@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1263166985"
+    },
+    "name": {
+      "label": "Lakshya25"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-09T12:13:34-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14892679288"
+  },
+  "title": {
+    "label": "It’s Awesome!"
+  },
+  "content": {
+    "label": "The speech-to-text quality is just great. It removes all the ums and the ahs. It automatically formats things into a bulleted list when needed. Overall, it's just great for me.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

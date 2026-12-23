@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id833995963"
+    },
+    "name": {
+      "label": "Thesaltycritic"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T16:20:19-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14909883224"
+  },
+  "title": {
+    "label": "Way better than willow"
+  },
+  "content": {
+    "label": "I typed 100,000 words with Willow for about a month but then small things started to piss me off so I came and tried Wispr. Everything about it is better and I'm glad it exists! I immediately bought the Pro membership and I'll be bringing my entire company over to this as well",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

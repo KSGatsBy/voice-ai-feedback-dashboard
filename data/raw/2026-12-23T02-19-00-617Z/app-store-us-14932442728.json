@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id15063875"
+    },
+    "name": {
+      "label": "drewbreezy13"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T05:16:06-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14932442728"
+  },
+  "title": {
+    "label": "Ill change my rating if..."
+  },
+  "content": {
+    "label": "If I didn’t set it up correctly. I’ll give it two stars if I didn’t set it up correctly and you have this feature because there are a lot of steps to set up to use the app; so, I’m not using Wispr flow to write this review, is because I like to see what I’m saying, and with whisper flow, I have to wait until I hit the checkmark to read what I said. That in itself makes the app not worth it, free or not. If there is a way, I can see what I am saying, especially in a text before I hit the checkmark, Please contact me.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

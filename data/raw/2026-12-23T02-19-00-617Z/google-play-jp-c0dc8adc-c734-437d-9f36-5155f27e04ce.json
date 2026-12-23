@@ -1,0 +1,29 @@
+{
+  "id": "c0dc8adc-c734-437d-9f36-5155f27e04ce",
+  "userName": "いまひと",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWEzXymHsZP4Djycu5gG7ELS7rH_ewU1YcQCu-omzKHSAuTt0CX",
+  "date": "2026-12-16T19:24:34.267Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=c0dc8adc-c734-437d-9f36-5155f27e04ce",
+  "title": null,
+  "text": "使わなくなった",
+  "replyDate": null,
+  "replyText": null,
+  "version": "22.4",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_autocorrect_feature",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_predictive_typing",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_making_lists",
+      "rating": 1
+    }
+  ]
+}

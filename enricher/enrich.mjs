@@ -49,7 +49,11 @@ function interleaveByBucket(list){
    if(!buckets.has(bk))buckets.set(bk,[]);
    buckets.get(bk).push(r);
   }
-  const queues=[...buckets.values()];
+  const queues=[...buckets.values()].map(arr=>arr.sort((a,b)=>{
+   const ta=Date.parse(a.published_at||''), tb=Date.parse(b.published_at||'');
+   if(Number.isFinite(ta)&&Number.isFinite(tb)&&tb!==ta)return tb-ta;
+   return 0;
+  }));
   let added=true;
   while(added){
    added=false;

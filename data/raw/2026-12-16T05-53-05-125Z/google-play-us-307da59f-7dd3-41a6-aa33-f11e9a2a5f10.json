@@ -1,0 +1,29 @@
+{
+  "id": "307da59f-7dd3-41a6-aa33-f11e9a2a5f10",
+  "userName": "Scott Van Rixel",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLCQiYvX7k2-sekWV5v8DOKMGa_BtJ3fd5Yx9-H7ZEcfrBJzw=mo",
+  "date": "2026-12-13T19:16:06.530Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=307da59f-7dd3-41a6-aa33-f11e9a2a5f10",
+  "title": null,
+  "text": "About time, Thanks. Great app",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    }
+  ]
+}

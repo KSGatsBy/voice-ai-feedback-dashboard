@@ -1,0 +1,21 @@
+{
+  "id": "405bb4eb-88db-4a9d-978b-e750bb9e38d2",
+  "userName": "Mohmed tarek",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUaLVcW1SFndLCF0jRe3bS62hChBmeWMFLSxMzmXWruNcR7Qlw",
+  "date": "2026-12-22T01:59:01.240Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=405bb4eb-88db-4a9d-978b-e750bb9e38d2",
+  "title": null,
+  "text": "some times I said something it says something else",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 3
+    }
+  ]
+}

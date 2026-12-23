@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id320489647"
+    },
+    "name": {
+      "label": "List Extravaganza"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T02:38:43-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14898972714"
+  },
+  "title": {
+    "label": "Wispr Flow is saving my hands and wrists"
+  },
+  "content": {
+    "label": "I'm a professor and leave a lot of online feedback as well as do a lot of writing. This app has been a game changer. I can grade so much faster, and anything that previously required typing, I can now dispatch in about a third of the time, if that. It is amazingly accurate once it gets to know your voice, speaking style, and intonation. I do a little bit of light editing but not much. Totally worth it!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

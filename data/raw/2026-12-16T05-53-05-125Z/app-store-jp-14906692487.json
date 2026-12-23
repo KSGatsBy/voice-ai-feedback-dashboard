@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id511697246"
+    },
+    "name": {
+      "label": "松竹梅573197"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-12T22:44:27-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14906692487"
+  },
+  "title": {
+    "label": "サービスとしてどうか"
+  },
+  "content": {
+    "label": "アプデにより、コントロールパネルのマイク入力ボタンと入力位置移動ボタンの位置が逆になった。\n元の位置に戻すためには課金(月課)が必要。\n課金をさせないとサービスがたちいかなくなるのは分かるが不便を押し付けてそれを解消させるために課金を強いるのは良いサービスとは言えない。\n\nこれはアプデとは関係ないことだが要らない予測変換(例えばかおで変換すると出る(   ຶ- ຶ )←これなど)は弾けるようにして欲しい。\n一応長押しすれば最下部に追いやることもできるのだが定期的に追加されるため面倒。\nこういうふざけた変換は設定でオンにしている場合のみ表示されるなどしてほしい。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

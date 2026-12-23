@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1117554311"
+    },
+    "name": {
+      "label": "𓏲•᎑•"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-20T05:21:09-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14936671757"
+  },
+  "title": {
+    "label": "なぜ？"
+  },
+  "content": {
+    "label": "私iPadでやっているのですが、キーボードの種類か7個くらいしかないのですが、どうしてですか？",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

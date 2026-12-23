@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1904944298"
+    },
+    "name": {
+      "label": "麗パンダ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T23:34:26-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14902629015"
+  },
+  "title": {
+    "label": "ちょと、惜しい点があります😭"
+  },
+  "content": {
+    "label": "沢山のキーボードがあり、予測変換見たいなやつもすごく使いやすいです✨️残念な点が、例えばミリプロのキーボードにしたいななど思った時に、調べ物ができないのでそこが残念な点ですね。なので調べる昨日などが出るとより嬉しいです😭✨️ですがキーボードなどに色々な種類があり、VIP専用と書いてあるのに、VIPでは無い人でもそれを使えるという嬉しい点があります(*^^*)\nなのでこれからも沢山使わせて頂きます✨️",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

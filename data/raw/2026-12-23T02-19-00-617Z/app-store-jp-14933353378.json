@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1905099332"
+    },
+    "name": {
+      "label": "アボカドのリーさん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T09:23:25-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14933353378"
+  },
+  "title": {
+    "label": "定型文っっっっ！！！😭"
+  },
+  "content": {
+    "label": "私はピグパーティーにてピグアイドルをしてる者\nなのですが、アップデートによって定型文の場所が変わってしまい、歌詞うちが出来なくなり(やりずらくなり)困っています。今の位置だと記号と押し間違えたりしてしまうので、前の位置に戻して頂きたいです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

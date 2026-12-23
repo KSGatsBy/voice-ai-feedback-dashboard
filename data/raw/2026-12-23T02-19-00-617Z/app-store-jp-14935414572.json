@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id453613249"
+    },
+    "name": {
+      "label": "無花果..."
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T21:27:14-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14935414572"
+  },
+  "title": {
+    "label": "音声入力ごみ"
+  },
+  "content": {
+    "label": "10年くらい使っていましたが元々邪魔だった音声入力が誤タップを狙うような場所に設置＆大きな表示になっていて改悪過ぎたのでついに他のアプリにします。ごみですね",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

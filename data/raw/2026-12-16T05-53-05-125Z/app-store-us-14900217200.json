@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id198865678"
+    },
+    "name": {
+      "label": "Liaoye"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T08:55:12-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "1.1.19"
+  },
+  "id": {
+    "label": "14900217200"
+  },
+  "title": {
+    "label": "Amazing App"
+  },
+  "content": {
+    "label": "Believe me, this is the best app in its category. I often mix Chinese and English when I speak, and this app transcribes both with remarkable accuracy.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

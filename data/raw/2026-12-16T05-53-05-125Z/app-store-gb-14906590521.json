@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/gb/reviews/id222254866"
+    },
+    "name": {
+      "label": "joy602"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-12T22:00:16-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14906590521"
+  },
+  "title": {
+    "label": "Brilliant!"
+  },
+  "content": {
+    "label": "I have not experienced something like this ever. This is something brilliant, and the way it sorted and fine-tuned the entire conversations and dictations is quite phenomenal! It has changed my entire life and the way I communicate with any system. It really saves a lot of time.\n\nIn the first few hours, I used the free version, and then I jumped into the pro version. It really didn't take longer to decide whether I should opt for pro. I think it's a must-have app.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/gb/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

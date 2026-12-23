@@ -1,0 +1,29 @@
+{
+  "id": "3de5e687-207e-4e8c-8dae-d939f40ec057",
+  "userName": "Mateo Garcia",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW5m5lcHoqdD9bvZVeYwTxQJD7sUfiaoPEIUG9H11wmy4uS4k20",
+  "date": "2026-12-15T02:47:33.373Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=3de5e687-207e-4e8c-8dae-d939f40ec057",
+  "title": null,
+  "text": "I hate this app",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 1
+    }
+  ]
+}

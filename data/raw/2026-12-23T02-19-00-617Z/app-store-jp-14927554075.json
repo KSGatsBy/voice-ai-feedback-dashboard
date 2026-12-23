@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id854994591"
+    },
+    "name": {
+      "label": "な か む"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T01:07:13-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.17.0"
+  },
+  "id": {
+    "label": "14927554075"
+  },
+  "title": {
+    "label": "性能が落ちた"
+  },
+  "content": {
+    "label": "以前はすごく満足していたが、直近だと聞き取りの精度が落ちたように感じる。また読み込む時間もかなりかかる。\n\nデスクワークをしていてPCでTypelessで音声入力していると、待ち時間が長いと感じるようになった",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

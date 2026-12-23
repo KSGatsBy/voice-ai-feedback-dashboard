@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id572111599"
+    },
+    "name": {
+      "label": "jumpuchi"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T23:25:42-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "1.1.20"
+  },
+  "id": {
+    "label": "14923274791"
+  },
+  "title": {
+    "label": "クリップボードに入れたい。"
+  },
+  "content": {
+    "label": "iPhone版のアプリを使用していますが、入力欄にカーソルを置く使用シーンより、クリップボードにいれてほかのショートカットと連携させるシーンの方が多いです。\n\n対応していただけると嬉しいです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

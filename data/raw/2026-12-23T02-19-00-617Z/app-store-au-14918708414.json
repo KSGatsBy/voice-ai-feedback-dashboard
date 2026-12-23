@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/au/reviews/id1293017238"
+    },
+    "name": {
+      "label": "6679h"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-15T20:33:48-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14918708414"
+  },
+  "title": {
+    "label": "Great app"
+  },
+  "content": {
+    "label": "I love this app it is the best app for dictation better than the average one for phone 😊😊😁",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/au/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

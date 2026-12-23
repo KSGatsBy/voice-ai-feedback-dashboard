@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id146396738"
+    },
+    "name": {
+      "label": "ぽんちまんまんまん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T04:58:35-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14928202956"
+  },
+  "title": {
+    "label": "エグすぎんなだろ"
+  },
+  "content": {
+    "label": "メールアドレスとかこのアプリ知らされるの嫌やわ",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "2"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "2"
+  }
+}

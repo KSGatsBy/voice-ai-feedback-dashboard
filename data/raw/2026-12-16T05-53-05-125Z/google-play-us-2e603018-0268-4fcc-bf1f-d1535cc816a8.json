@@ -1,0 +1,29 @@
+{
+  "id": "2e603018-0268-4fcc-bf1f-d1535cc816a8",
+  "userName": "Thomas Pool",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKxSP5AthAUMdxj4J5Eufgzr6Rr6MvqrfbClAuB4xZoM0KGSg=mo",
+  "date": "2026-12-14T23:14:54.385Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=2e603018-0268-4fcc-bf1f-d1535cc816a8",
+  "title": null,
+  "text": "I don't think this needs much explanation but it's perfect and does everything it says on the ad. it works brilliantly and I very rarely have to correct anything. 10/10 five stars would recommend 💎",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "jhickok"
+    },
+    "comment_text": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "Definitely not, but I work from home in my office and I frequently walk/jog/run on my desk treadmill so things like this are a godsend *if they work well. I have been very happy with <em>Wispr Flow</em> for email, chat, dictation to agents, but I do have to slow down to ~3mph if I want to control my mouse and keyboard for any length of time."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Meet Skydive"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://openai.com/index/meet-skydive/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_jhickok",
+    "story_50895017"
+  ],
+  "author": "jhickok",
+  "children": [
+    50895308
+  ],
+  "comment_text": "Definitely not, but I work from home in my office and I frequently walk&#x2F;jog&#x2F;run on my desk treadmill so things like this are a godsend *if they work well. I have been very happy with Wispr Flow for email, chat, dictation to agents, but I do have to slow down to ~3mph if I want to control my mouse and keyboard for any length of time.",
+  "created_at": "2026-12-14T19:14:05Z",
+  "created_at_i": 1797275645,
+  "objectID": "50895197",
+  "parent_id": 50895159,
+  "story_id": 50895017,
+  "story_title": "Meet Skydive",
+  "story_url": "https://openai.com/index/meet-skydive/",
+  "updated_at": "2026-12-14T19:24:37Z"
+}

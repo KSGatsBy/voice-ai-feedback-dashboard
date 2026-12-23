@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T08:42:51.637Z",
+  "generated_at": "2026-12-23T02:19:00.617Z",
   "window": {
-    "start": "2026-11-14T08:42:51.637Z",
-    "end": "2026-12-14T08:42:51.637Z",
+    "start": "2026-12-16T01:00:00.000Z",
+    "end": "2026-12-23T01:00:00.000Z",
     "timezone": "Asia/Shanghai"
   },
   "platforms": {
@@ -11,7 +11,7 @@
       "status": "ok",
       "attempted": 16,
       "succeeded": 16,
-      "new_records": 478,
+      "new_records": 202,
       "errors": []
     },
     "App Store": {
@@ -19,7 +19,7 @@
       "status": "ok",
       "attempted": 17,
       "succeeded": 17,
-      "new_records": 25,
+      "new_records": 160,
       "errors": []
     },
     "Reddit": {
@@ -34,14 +34,15 @@
         "reddit:Simeji: Reddit search failed for Simeji: 403",
         "reddit:Voiskey: Reddit search failed for Voiskey: 403",
         "reddit:Aqua Voice: Reddit search failed for Aqua Voice: 403"
-      ]
+      ],
+      "note": "Reddit 公共 .json 接口返回 403，请配置环境变量 REDDIT_CLIENT_ID 与 REDDIT_CLIENT_SECRET 启用官方 OAuth API。"
     },
     "Hacker News": {
       "mode": "public_algolia_api",
       "status": "ok",
       "attempted": 5,
       "succeeded": 5,
-      "new_records": 7,
+      "new_records": 4,
       "errors": []
     },
     "Product Hunt": {

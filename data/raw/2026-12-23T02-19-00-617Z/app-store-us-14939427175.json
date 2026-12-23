@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1094488723"
+    },
+    "name": {
+      "label": "Evy F."
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-20T20:27:12-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14939427175"
+  },
+  "title": {
+    "label": "i love this tool."
+  },
+  "content": {
+    "label": "I'm literally writing this with Wispr Flow. It's the most useful and practical tool you'll ever use and it saves me so much time as a writer and business owner. As a side benefit the notes I'm taking really stick because I'm speaking them outloud.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "14a2bf9a-81e9-4d2f-aa61-26dd963b0dee",
+  "userName": "Dylan Lalonde",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUhPj0U9Tit-sWVP7QBvzdukEIA53oAG8VWwvDwKNB6l_OgWOssRA",
+  "date": "2026-12-21T05:11:41.896Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.typeless.mobile&reviewId=14a2bf9a-81e9-4d2f-aa61-26dd963b0dee",
+  "title": null,
+  "text": "It used to be amazing when I didn't run out of words every week. This is trying to get me to purchase a paid plan, which I'm not doing just to talk to my phone. I'm happy to type out whatever I need and use AI to edit it if that is what needs to be done. The app is convenient, allows you to sound natural, and gives you time to think before you speak when you're typing. But I'm not paying for the app; I did some math earlier this year, and I'm not going to spend another year paying $580 in Subs..",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.17.0",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}

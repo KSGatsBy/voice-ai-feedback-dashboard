@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id79021572"
+    },
+    "name": {
+      "label": "KJW123"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T10:16:17-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14933536235"
+  },
+  "title": {
+    "label": "Great app, but falling behind on bilingual & Cantonese support"
+  },
+  "content": {
+    "label": "I’m on an annual subscription and have been genuinely happy with Wispr Flow overall. However, I recently tried Typeless, and honestly, had I known about it earlier, I would have subscribed to them instead.\n\nHere is where Wispr Flow is currently falling behind:\nBilingual handling: Typeless handles mixed-language speech much more smoothly.\n\nColloquial Cantonese vs. Formal Chinese: When I speak Cantonese, Wispr Flow rewrites it into formal written Chinese, which feels very unnatural in Hong Kong culture. Typeless faithfully transcribes spoken Hong Kong Cantonese word-for-word—which is genuinely impressive.\n\nTraditional vs. Simplified Chinese: Wispr Flow outputs Cantonese in Simplified Chinese. For many Hong Kong users, this is genuinely offensive and shows a lack of local cultural fluency. Typeless recognizes Cantonese accurately and automatically outputs Traditional Chinese.\n\nRegional variants: Typeless lets users select specific language variants—such as Mexican vs. Spain Spanish, or Mainland, Taiwan, Hong Kong, and Cantonese options for Chinese.\n\nI still have 9–10 months left on my annual plan. I’m sharing this constructively because I want to see Wispr Flow improve, but if these gaps aren’t addressed before my renewal, I’ll be making the switch.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id31967323"
+    },
+    "name": {
+      "label": "Edulvers"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T07:03:38-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14928648613"
+  },
+  "title": {
+    "label": "Keyboard"
+  },
+  "content": {
+    "label": "Hi guys,\n\nI have to say that I'm a fan of your app. It's been helping me on my computer immensely. Definitely, it's a game changer, as other people mentioned.\n\nOn my cell phone, it hasn't been a good experience, to be honest, so that's the only part. I know you guys changed some things, but one very important addition is this: when you dictate something and then you need to do a manual change, you guys need to be more flexible (like the regular keyboard on your cell phone). Sometimes, even after doing the change manually, you fix it and make it wrong.\n\nIf you guys can nail that, this is a perfect app. Again, it's not a criticism. It's just my opinion for something that will make it even better. Other than that, I think it's an amazing app!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

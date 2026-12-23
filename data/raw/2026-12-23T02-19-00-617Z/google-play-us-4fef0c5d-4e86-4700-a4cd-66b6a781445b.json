@@ -1,0 +1,29 @@
+{
+  "id": "4fef0c5d-4e86-4700-a4cd-66b6a781445b",
+  "userName": "Arnold S. Campbell",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXdwwsKwBkOUCS5aLkQnuwA5e9389tnXjIjf_FEy8n1qHZM1x7_LA",
+  "date": "2026-12-20T23:01:50.185Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=4fef0c5d-4e86-4700-a4cd-66b6a781445b",
+  "title": null,
+  "text": "confused and forcing control over other apps. no thanks",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 3
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id85643340"
+    },
+    "name": {
+      "label": "MitchellSTL"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-20T10:25:09-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14937745093"
+  },
+  "title": {
+    "label": "Unable to create account"
+  },
+  "content": {
+    "label": "I tried to create account multiple times. Each time it says, “try again later.” I’ve tried again multiple times later and it just will not let me create an account. I’ve clicked on the app support and it’s taken me to the website. Scroll down a long way to get to the only to type in my issue and then scroll even longer down their page, looking at all their issues, and nothing comes to mind on what can fix this. I was really looking forward to trying this program. So I will probably just delete it. It’s a shame.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

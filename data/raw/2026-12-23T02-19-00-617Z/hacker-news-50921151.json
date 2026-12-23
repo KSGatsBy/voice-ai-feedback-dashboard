@@ -1,0 +1,47 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "dimitrinakis"
+    },
+    "comment_text": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "Hey guys, the team shipped <em>Wispr Flow</em> for Linux today. It should support the vast majority of set-ups! Hope you like it!"
+    },
+    "story_title": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "<em>Wispr Flow</em> Now on Linux"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://wisprflow.ai/post/flow-on-linux"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_dimitrinakis",
+    "story_50921150"
+  ],
+  "author": "dimitrinakis",
+  "comment_text": "Hey guys, the team shipped Wispr Flow for Linux today. It should support the vast majority of set-ups! Hope you like it!",
+  "created_at": "2026-12-16T15:34:50Z",
+  "created_at_i": 1797435290,
+  "objectID": "50921151",
+  "parent_id": 50921150,
+  "story_id": 50921150,
+  "story_title": "Wispr Flow Now on Linux",
+  "story_url": "https://wisprflow.ai/post/flow-on-linux",
+  "updated_at": "2026-12-16T15:37:57Z"
+}

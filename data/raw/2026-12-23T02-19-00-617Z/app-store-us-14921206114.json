@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1626971998"
+    },
+    "name": {
+      "label": "Zoo zoo guyline1"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T10:23:19-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14921206114"
+  },
+  "title": {
+    "label": "Correct things."
+  },
+  "content": {
+    "label": "I give 5 out of 5. It corrects things when I stutter or make a mistake. I love it. 5 out of 5.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

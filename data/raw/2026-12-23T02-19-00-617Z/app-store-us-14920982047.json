@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id346077600"
+    },
+    "name": {
+      "label": "Jeff Bech"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T09:16:21-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14920982047"
+  },
+  "title": {
+    "label": "So much better than Siri"
+  },
+  "content": {
+    "label": "Wispr Flow is excellent. I’m much more efficient effective and faster now that I do not need to type or rely on Siri, which does not listen well and is not nearly as good.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

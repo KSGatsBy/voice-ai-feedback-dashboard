@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1464590868"
+    },
+    "name": {
+      "label": "らら―"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T16:44:59-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14901585221"
+  },
+  "title": {
+    "label": "壁紙壁紙変えれない……"
+  },
+  "content": {
+    "label": "壁紙が変えれません……。どうしたらいいですか߹𖥦߹(これはレビューと言っていいのか？？)",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

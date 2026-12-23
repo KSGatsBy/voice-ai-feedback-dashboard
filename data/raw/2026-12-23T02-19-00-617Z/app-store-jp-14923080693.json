@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id417812275"
+    },
+    "name": {
+      "label": "くぁｗせｄｒｆｔｇｙふじｋ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T21:59:35-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14923080693"
+  },
+  "title": {
+    "label": "広告がウザイ＋改善求む点"
+  },
+  "content": {
+    "label": "その時々で壁紙が変えられるので推し変した時などに重宝してますが、アプデを経てフルアクセス許可の広告が変換部分に出るのがすごく使いにくくて煩わしいです。\n私のようなフルアクセスを必要としてない層を虐めないでください。\n\n【改善して欲しい】\n昨今スマホが巨大化しつつある市場ですが、でかいスマホだと片手キーモードにしても指が届きにくく打ち間違いが頻発するようになりました\nですので、幅調節ができるようになるとより便利だと思います。この点の改善を求めます",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

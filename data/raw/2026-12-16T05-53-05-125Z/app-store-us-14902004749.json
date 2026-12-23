@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id171645247"
+    },
+    "name": {
+      "label": "$D-MONEY$ 420"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T19:15:53-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14902004749"
+  },
+  "title": {
+    "label": "Best app ever!"
+  },
+  "content": {
+    "label": "This app has truly changed my life. \n\nAs someone who's always struggled with creative writing, responding to text messages, and communicating my authentic voice, Wispr has made as big of an impact on my world as apps like ChatGPT. \n\nLove how effortless it is and love how fast this company seems to be releasing new features. \n\nKeep it going!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

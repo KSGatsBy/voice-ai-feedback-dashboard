@@ -475,7 +475,7 @@ for (const rawEntry of config.hacker_news || []) {
 // 6. Reddit (Dual-mode: OAuth API when credentials exist, automatic public .json API fallback otherwise!)
 {
   const useOAuth = Boolean(process.env.REDDIT_CLIENT_ID && process.env.REDDIT_CLIENT_SECRET);
-  const userAgent = process.env.REDDIT_USER_AGENT || 'Mozilla/5.0 (compatible; ai-voice-voc-collector/2.1)';
+  const userAgent = process.env.REDDIT_USER_AGENT || 'macos:ai-voice-voc-collector:v2.1';
   let redditHeaders = { 'User-Agent': userAgent, Accept: 'application/json' };
   let redditBase = 'https://www.reddit.com';
   let oauthReady = !useOAuth;
@@ -645,6 +645,9 @@ for (const st of Object.values(platformStatus)) {
   else if (st.succeeded === st.attempted) st.status = 'ok';
   else if (st.succeeded > 0) st.status = 'partial_error';
   else st.status = 'error';
+}
+if (platformStatus.Reddit.mode === 'public_json_api' && platformStatus.Reddit.status === 'error' && platformStatus.Reddit.errors.some(e => e.includes('403'))) {
+  platformStatus.Reddit.note = 'Reddit 公共 .json 接口返回 403，请配置环境变量 REDDIT_CLIENT_ID 与 REDDIT_CLIENT_SECRET 启用官方 OAuth API。';
 }
 
 // Persist immutable collection snapshot and merge unreviewed community candidates cleanly.

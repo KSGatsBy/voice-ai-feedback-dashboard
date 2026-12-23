@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1873034709"
+    },
+    "name": {
+      "label": "isme\"(ﾉ*>∀<)ﾉ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-12T23:08:30-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14906748951"
+  },
+  "title": {
+    "label": "iPadでもいっぱい着せ替えしたい､､､､"
+  },
+  "content": {
+    "label": "iPadでいっぱい着せ替えしたいです､､､､他にもこう思っている人がいると思いますので、可愛いものをiPadで着せ替えできるようにしてください<(_ _)>〈 ｺﾞﾝ!〕",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

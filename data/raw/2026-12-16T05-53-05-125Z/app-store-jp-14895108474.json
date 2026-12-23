@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1906363429"
+    },
+    "name": {
+      "label": "オモローじゃん🤣"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-10T03:53:11-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.1"
+  },
+  "id": {
+    "label": "14895108474"
+  },
+  "title": {
+    "label": "グッド👍"
+  },
+  "content": {
+    "label": "犬の可愛いキーボードや、ペットの写真を使いカスタマイズ出来るのがとてもいい(*•̀ㅂ•́)و✧\n絵文字も気に入っテマス(๑˙³˙)♥！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

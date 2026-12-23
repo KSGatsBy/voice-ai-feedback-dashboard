@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1716580798"
+    },
+    "name": {
+      "label": "Glitched crystal"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-15T19:37:57-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14918564275"
+  },
+  "title": {
+    "label": "The reason why I rate Wispr Flow 3 stars"
+  },
+  "content": {
+    "label": "It's really great. It has good grammar, but it doesn't even have the dashes like one of the apps. It also sometimes gets the names wrong. So I have to sometimes edit stuff,  but it's really good, but I think you should go with your own opinion and recommend it or not if you want.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id76005275"
+    },
+    "name": {
+      "label": "Docsherman"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T12:30:00-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14933962272"
+  },
+  "title": {
+    "label": "My favorite productivity app"
+  },
+  "content": {
+    "label": "I learned about this app from a podcast where someone was using it frequently for his work. It works extremely well and is saving me a great deal of time in my daily work.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1355711595"
+    },
+    "name": {
+      "label": "うえだわか"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T07:33:25-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14908233594"
+  },
+  "title": {
+    "label": "楽しめる"
+  },
+  "content": {
+    "label": "色々なキーボードの種類があってとても楽しめます！自分でアレンジしてつかえるし！！\nそして、普通のキーボードではつかえない\nいろんな絵文字や、アルファベットがたくさんある！\n\nだけど、自分の使い方がわるいのか\nわからないけど、時々普通のキーボードに戻ってイラつくところもある\n\nだけど！\n戻せばいいからいい",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

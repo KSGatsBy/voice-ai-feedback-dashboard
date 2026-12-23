@@ -1,0 +1,43 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "chaos_emergent"
+    },
+    "comment_text": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "I totally disagree. I can type at 90 words per minute and have decades-plus reflexes built in from software engineering but I have no desire to hold on to those.<p>I started voice dictating last year when AquaVoice first came out and now I'm using <em>Wispr Flow</em> for 90% of the text that I input into a computer. Obviously there are still times when I have to slow down and think by writing but so much of our interactions with our computer are so routine and uninspired. I'd rather not be hunched over my laptop for most of the day.<p>So much of my work is now doable on a walk and I really deeply enjoy that. I would absolutely say that there's pull from consumers, just less from power users like us."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Skydive"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://openai.com/index/meet-skydive/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_chaos_emergent",
+    "story_50895017"
+  ],
+  "author": "chaos_emergent",
+  "comment_text": "I totally disagree. I can type at 90 words per minute and have decades-plus reflexes built in from software engineering but I have no desire to hold on to those.<p>I started voice dictating last year when AquaVoice first came out and now I&#x27;m using Wispr Flow for 90% of the text that I input into a computer. Obviously there are still times when I have to slow down and think by writing but so much of our interactions with our computer are so routine and uninspired. I&#x27;d rather not be hunched over my laptop for most of the day.<p>So much of my work is now doable on a walk and I really deeply enjoy that. I would absolutely say that there&#x27;s pull from consumers, just less from power users like us.",
+  "created_at": "2026-12-14T21:14:31Z",
+  "created_at_i": 1797282871,
+  "objectID": "50897228",
+  "parent_id": 50896769,
+  "story_id": 50895017,
+  "story_title": "Skydive",
+  "story_url": "https://openai.com/index/meet-skydive/",
+  "updated_at": "2026-12-15T14:39:09Z"
+}

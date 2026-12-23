@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1338533500"
+    },
+    "name": {
+      "label": "（๑ ᷇"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T06:00:44-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14907901850"
+  },
+  "title": {
+    "label": "いい感じ！？うん多分？"
+  },
+  "content": {
+    "label": "後ろの背景とか、顔文字の種類が沢山あるのはちょーーーーいい！んだけど文字が見にくいことがあるからその背景に合わせてちゃんと見やすい色を出して欲しい😭🫨",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

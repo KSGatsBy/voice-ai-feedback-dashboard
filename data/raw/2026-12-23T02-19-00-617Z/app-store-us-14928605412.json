@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id40688907"
+    },
+    "name": {
+      "label": "kizerblade"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T06:51:45-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "1.1.22"
+  },
+  "id": {
+    "label": "14928605412"
+  },
+  "title": {
+    "label": "Best dictation app out there"
+  },
+  "content": {
+    "label": "This app does everything you wish Siri dictation would do and more. Absolutely amazing. Flawless translation, dictation, cleanup.\n\nI use it on my computer at work. I use it on my phone. I use it inside all of my apps.\n\nI have it record meetings and give me AI-powered notes, and it is just absolutely amazing, and I couldn't recommend it enough. I actually have the business plan, and I have my whole team on it.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

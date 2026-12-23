@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1649410551"
+    },
+    "name": {
+      "label": "That_onekid751"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-12T21:21:51-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14906500142"
+  },
+  "title": {
+    "label": "This is an awesome dictation & notes app!"
+  },
+  "content": {
+    "label": "So I decided to get Wispr Flow because I've been seeing it in ads, and it kept inspiring me. Since this thing also supported my language too, I got it, and it helped me a lot with dictation. The one I have used to get things wrong like wrong punctuation and stuff, but this actually helped, unlike my usual dictation app!!! \n\n(BTW, I just used it to make this review right here.)",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

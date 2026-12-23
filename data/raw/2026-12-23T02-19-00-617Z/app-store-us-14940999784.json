@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id29270572"
+    },
+    "name": {
+      "label": "infdaze"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T06:22:18-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14940999784"
+  },
+  "title": {
+    "label": "Most Accurate Dictation and Notetaker"
+  },
+  "content": {
+    "label": "This is a noticeable improvement over Apple's dictation, Even with the inconvenience of not seeing a live preview while you talk. It is also the best notetaker and recognizes different speakers and, again, has great accuracy, sometimes superhuman. The AI works\nBetter then Gemini, Fireflies, and Granola. I just wish I could import audio files and transcripts (it only supports a few external providers) until then I have to use another AI to sort through previous transcripts.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

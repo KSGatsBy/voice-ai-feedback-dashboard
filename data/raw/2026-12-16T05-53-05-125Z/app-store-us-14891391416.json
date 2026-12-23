@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id489718697"
+    },
+    "name": {
+      "label": "Pastor Well"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-09T05:55:59-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.8"
+  },
+  "id": {
+    "label": "14891391416"
+  },
+  "title": {
+    "label": "Gets it right 99% of the time!"
+  },
+  "content": {
+    "label": "I am really impressed by Wispr Flow's ability to figure out context, choose the proper spelling of a word, even capitalization and punctuation. I work with a very specific theological vocabulary, and Wispr is educated in the way it needs to be to write on my behalf. I highly recommend it.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

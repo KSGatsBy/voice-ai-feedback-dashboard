@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id105883735"
+    },
+    "name": {
+      "label": "Rally Turner"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-10T05:59:57-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14895541955"
+  },
+  "title": {
+    "label": "Fountain of Youth"
+  },
+  "content": {
+    "label": "I'm at that weird midlife crisis age where I was starting to feel like I needed to be put in a rest home in the middle of tech tools conversations. Now the kids can't keep up. I'm using the Wispr Flow keyboard as we speak. Great product.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

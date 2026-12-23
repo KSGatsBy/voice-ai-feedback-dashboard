@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id27385490"
+    },
+    "name": {
+      "label": "Harry Stiltskin"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-11T09:55:05-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14900414190"
+  },
+  "title": {
+    "label": "Game changer"
+  },
+  "content": {
+    "label": "Most talk-to-text tools fail at keeping your useless blabbering in check, but Wispr Flow allows me to talk naturally. It helps to edit what I say so that it comes through clear and concise. Love this for quick texts on the go, as well as for AI prompts.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

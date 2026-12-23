@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id39005450"
+    },
+    "name": {
+      "label": "J-Double"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T07:57:50-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14933041796"
+  },
+  "title": {
+    "label": "Unusable on iPhone, what am I missing?"
+  },
+  "content": {
+    "label": "You can't hold down the spacebar to move the cursor? You can’t use your own custom dictionary for names?  \n\nIf I’m missing something let me know. But this doesn’t work on iOS.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

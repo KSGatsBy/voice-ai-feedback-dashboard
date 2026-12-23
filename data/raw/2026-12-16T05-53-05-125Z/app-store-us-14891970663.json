@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id290333432"
+    },
+    "name": {
+      "label": "Urban Worker"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-09T08:35:25-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.9"
+  },
+  "id": {
+    "label": "14891970663"
+  },
+  "title": {
+    "label": "Finally"
+  },
+  "content": {
+    "label": "The voice-to-text is so much more accurate than Siri for whatever reason. It's making my life much more efficient. I'm also using it on my desktop for work emails and Slack, etc.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

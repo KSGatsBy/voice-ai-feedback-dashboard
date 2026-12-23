@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id397222001"
+    },
+    "name": {
+      "label": "のぞみウィット"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T18:47:08-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14935001646"
+  },
+  "title": {
+    "label": "サンリオキャラクターは有料"
+  },
+  "content": {
+    "label": "お金を払って手に入れたいが毎月支払いは辛い。一度きりの500円で買取制にして欲しい",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

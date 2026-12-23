@@ -1,0 +1,29 @@
+{
+  "id": "2775a3ea-7c31-495a-b771-fbef27ab1f34",
+  "userName": "KUMIKO Y",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW3hAm8gqoX5-AdF5g5qm5Xt_qnrtwopVoVEp9LdQ97he-fdc4J6g",
+  "date": "2026-12-20T14:19:02.287Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=2775a3ea-7c31-495a-b771-fbef27ab1f34",
+  "title": null,
+  "text": "最初の一文字目が飛んでしまう。（例︰あさひと入力してもさひとなる。）",
+  "replyDate": null,
+  "replyText": null,
+  "version": "23.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 1
+    }
+  ]
+}

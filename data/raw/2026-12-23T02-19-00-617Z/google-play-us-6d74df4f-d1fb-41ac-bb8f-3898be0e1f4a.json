@@ -1,0 +1,29 @@
+{
+  "id": "6d74df4f-d1fb-41ac-bb8f-3898be0e1f4a",
+  "userName": "Femi",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWNT8omMEZqBLFJ0p8_H740NKWlQhm1sRR_NK71WrGM0GF48q6-xg",
+  "date": "2026-12-19T09:09:49.786Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6d74df4f-d1fb-41ac-bb8f-3898be0e1f4a",
+  "title": null,
+  "text": "Love the app, but I use it less now due to the limit and it's not affordable for an average user like me.. its almost 12$ in my local currency",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    }
+  ]
+}

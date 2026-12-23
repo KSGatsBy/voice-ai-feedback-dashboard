@@ -1,0 +1,29 @@
+{
+  "id": "dff59c38-67ce-4238-97ea-148b29719ab5",
+  "userName": "Richard F",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWUZHJjb_cdq7EqZgLBSI62jFkPuutuTfsp2cApmenYa-2Q-t2r",
+  "date": "2026-12-18T06:06:04.678Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=dff59c38-67ce-4238-97ea-148b29719ab5",
+  "title": null,
+  "text": "⚠️ Collecting all your personal information , which is highly sensitive which serves no purpose apart from selling to third party advertisers. I guess if the product is \"free\" , you are the product. you've made it extremely hard to delete your data and your account",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 3
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id237028717"
+    },
+    "name": {
+      "label": "mm.nita_gh"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-15T23:58:08-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "1.1.20"
+  },
+  "id": {
+    "label": "14919197313"
+  },
+  "title": {
+    "label": "使いやすい"
+  },
+  "content": {
+    "label": "ストレスなく使えてよい",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "659cda63-7234-4687-b123-e1e14388c6bb",
+  "userName": "Vijay Koli",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXrihQSuB25-tJJCrV1khRsRit2m1oTXUnR1sBGr-xnQpWgsEnyxQ",
+  "date": "2026-12-18T12:56:59.825Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=659cda63-7234-4687-b123-e1e14388c6bb",
+  "title": null,
+  "text": "Data theft issue ... so uninstalled.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 1
+    }
+  ]
+}

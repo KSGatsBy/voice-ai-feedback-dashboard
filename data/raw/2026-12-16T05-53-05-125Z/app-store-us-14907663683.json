@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id210149392"
+    },
+    "name": {
+      "label": "scooterdog_2"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T04:50:22-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14907663683"
+  },
+  "title": {
+    "label": "Wispr Flow is amazing."
+  },
+  "content": {
+    "label": "I never thought that audio transcription of words could be so useful and so time-saving.\n\nI'm using this heavily the first day, so much so that I decided I'd subscribe for an annual subscription because I ran out of my quota in about an hour. Nonetheless, being able to dictate emails, being able to have interactive chats with an AI LLM model, namely Claude, is such a time saver.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "kpilotlabs"
+    },
+    "story_text": {
+      "fullyHighlighted": false,
+      "matchLevel": "full",
+      "matchedWords": [
+        "wispr",
+        "flow"
+      ],
+      "value": "No sign-up, on karea.app<p>I started off setting up a Claude Code plugin that used my Macbook's Reminders app as a task manager, but with in-Claude UI. Worked for a few weeks, then I got tired of the bad UI and craved a richer experience that also helped me with my work tasks' context management. Each new session only had the codebase. I'd completely forgotten about the decisions from last week or the solutions we started and dropped. Which meant a constant explanation that drained me even with <em>Wispr Flow</em>.<p>That turned into Karea. A suite tailored for developers, maybe developers with a certain workflow but I tried to make it as generic as possible, and still constantly maintaining and improving it for the past year. Now my tasks don't just explain the requirement, but actually KNOW stuff. Tasks now hold decisions, my thoughts, the product owners' feedback, the demo Loom videos, questions I need to ask in the next daily, and most importantly, AI context.<p>Later I found myself constantly switching windows and finding which Claude Code session I was using for each task. So I added Karea Connect, which allows me to spin up a session from the task itself, having absolutely all the context it needs, literally knowing more about the task than I do, as my little brain cannot keep all the tasks' details and progress and decisions. I made it compatible with Codex and OpenCode even though I mostly use Claude Code daily. All end-to-end encrypted. All the code lives on my machine. I can even set up multiple machines as I have a few VPS servers plus my laptops. Now all handled from a single point of contact.<p>Then it became where I spend my whole day. I do absolutely all my work in it. Except a few admin tasks that require my company's own tools like timesheets, chats, and emails, although some of those are on my list. Even JIRA I don't have to open as it's synced with Karea both ways.<p>Another very important thing it covers is topics I used to silently drop. The typical message to my coworkers, client, or boss &quot;lemme check and get back to you&quot; (last week). Now that becomes a task with a reminder and Karea keeps nagging me until I get it done. All with a visual countdown to clearly see what I have to get done ASAP vs tasks that can wait a bit more. Real fun fact: I got told (too) many times that the countdown looked like a bomb timer, so I was forced to change it lol.<p>Smaller things that helped me too: concentration ratings, which give me a report on my best concentration hours and days and recommendations based on the task SLAs combined with concentration ratings.<p>It's a solo project. I'm polishing the iOS and MacOS apps (in beta for the last months) I built which use the same Karea account to extend compatibility. They'll soon be released to the App Store.<p>I used it every day for over a year now, and built it inside itself. Karea's own board is past 1,200 tasks.<p>I'd love some honest feedback especially if you work with coding agents daily as you're who this is tailored to. My wife says it's genuinely the best task management app she's ever seen. She's absolutely not impartial.<p>You can try it without signing up: karea.app and click on the &quot;guest badge&quot; demo button, it gives you a 24h demo account. Doesn't even ask for your real name. You can also sign up for free. The app is completely free for individuals with all its features, no limits. I'm only charging companies to roll it out to their teams.<p>If you tried the demo: where did you get lost?"
+    },
+    "title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Show HN: My coding agents launch from tasks with full context (no signup)"
+    },
+    "url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://karea.app"
+    }
+  },
+  "_tags": [
+    "story",
+    "author_kpilotlabs",
+    "story_50933468",
+    "show_hn"
+  ],
+  "author": "kpilotlabs",
+  "created_at": "2026-12-17T09:59:01Z",
+  "created_at_i": 1797501541,
+  "num_comments": 0,
+  "objectID": "50933468",
+  "points": 2,
+  "story_id": 50933468,
+  "story_text": "No sign-up, on karea.app<p>I started off setting up a Claude Code plugin that used my Macbook&#x27;s Reminders app as a task manager, but with in-Claude UI. Worked for a few weeks, then I got tired of the bad UI and craved a richer experience that also helped me with my work tasks&#x27; context management. Each new session only had the codebase. I&#x27;d completely forgotten about the decisions from last week or the solutions we started and dropped. Which meant a constant explanation that drained me even with Wispr Flow.<p>That turned into Karea. A suite tailored for developers, maybe developers with a certain workflow but I tried to make it as generic as possible, and still constantly maintaining and improving it for the past year. Now my tasks don&#x27;t just explain the requirement, but actually KNOW stuff. Tasks now hold decisions, my thoughts, the product owners&#x27; feedback, the demo Loom videos, questions I need to ask in the next daily, and most importantly, AI context.<p>Later I found myself constantly switching windows and finding which Claude Code session I was using for each task. So I added Karea Connect, which allows me to spin up a session from the task itself, having absolutely all the context it needs, literally knowing more about the task than I do, as my little brain cannot keep all the tasks&#x27; details and progress and decisions. I made it compatible with Codex and OpenCode even though I mostly use Claude Code daily. All end-to-end encrypted. All the code lives on my machine. I can even set up multiple machines as I have a few VPS servers plus my laptops. Now all handled from a single point of contact.<p>Then it became where I spend my whole day. I do absolutely all my work in it. Except a few admin tasks that require my company&#x27;s own tools like timesheets, chats, and emails, although some of those are on my list. Even JIRA I don&#x27;t have to open as it&#x27;s synced with Karea both ways.<p>Another very important thing it covers is topics I used to silently drop. The typical message to my coworkers, client, or boss &quot;lemme check and get back to you&quot; (last week). Now that becomes a task with a reminder and Karea keeps nagging me until I get it done. All with a visual countdown to clearly see what I have to get done ASAP vs tasks that can wait a bit more. Real fun fact: I got told (too) many times that the countdown looked like a bomb timer, so I was forced to change it lol.<p>Smaller things that helped me too: concentration ratings, which give me a report on my best concentration hours and days and recommendations based on the task SLAs combined with concentration ratings.<p>It&#x27;s a solo project. I&#x27;m polishing the iOS and MacOS apps (in beta for the last months) I built which use the same Karea account to extend compatibility. They&#x27;ll soon be released to the App Store.<p>I used it every day for over a year now, and built it inside itself. Karea&#x27;s own board is past 1,200 tasks.<p>I&#x27;d love some honest feedback especially if you work with coding agents daily as you&#x27;re who this is tailored to. My wife says it&#x27;s genuinely the best task management app she&#x27;s ever seen. She&#x27;s absolutely not impartial.<p>You can try it without signing up: karea.app and click on the &quot;guest badge&quot; demo button, it gives you a 24h demo account. Doesn&#x27;t even ask for your real name. You can also sign up for free. The app is completely free for individuals with all its features, no limits. I&#x27;m only charging companies to roll it out to their teams.<p>If you tried the demo: where did you get lost?",
+  "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
+  "updated_at": "2026-12-17T10:12:59Z",
+  "url": "https://karea.app"
+}

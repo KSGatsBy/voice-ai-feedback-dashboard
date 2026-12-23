@@ -1,0 +1,29 @@
+{
+  "id": "55f8aabe-d6f1-495e-be69-47a00430ba64",
+  "userName": "Gabriel Gomes da Silva",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLk7tTYCswetdnTub8fmJmjiR1XuJIF99GCC0pV4TpjRGb-blY=mo",
+  "date": "2026-12-20T23:32:11.764Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=55f8aabe-d6f1-495e-be69-47a00430ba64",
+  "title": null,
+  "text": "I can't go past the display app over other apps. it is asking for access on apps that I don't even need to type anything. I am not giving access to private apps.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 2,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    }
+  ]
+}

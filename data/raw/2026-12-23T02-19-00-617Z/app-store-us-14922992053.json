@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id269825718"
+    },
+    "name": {
+      "label": "Nikhil Patolia"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T21:19:39-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14922992053"
+  },
+  "title": {
+    "label": "Fails 75% of the time in no dark mode."
+  },
+  "content": {
+    "label": "If you're going to make this app fail so often (meaning I have to go to the app and copy the response myself), at least make the dark mode so I'm not flashbanged every time I have to go see the app unnecessarily. Ideally, the simple act of a voice dictation should just work, but I guess that's too complicated for this company. A one-feature company and can't even get it right.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/au/reviews/id1545581492"
+    },
+    "name": {
+      "label": "Sticker fold review"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-18T20:26:58-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14931030102"
+  },
+  "title": {
+    "label": "The best voice listening app"
+  },
+  "content": {
+    "label": "Wispr Flow is a really good app because it lets you speak all your ideas and put it in punctuation, and it does so much! I'm even using it right now.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/au/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

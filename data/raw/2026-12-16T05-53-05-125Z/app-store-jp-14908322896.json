@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1530947901"
+    },
+    "name": {
+      "label": "-/— —\\-"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T07:58:27-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14908322896"
+  },
+  "title": {
+    "label": "不便な点について"
+  },
+  "content": {
+    "label": "エフェクトなどの設定が見つからないことや他人が作ったキーボードを検索し使うということができない事が少し不便だなと思う点です改良されると凄く使いやすくなると思っています",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "caa850a5-c273-48a9-820a-93cf45dd871d",
+  "userName": "Lawrence E",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUUaXHdjvGgCp3siMqTqsy6W0Wyk-Ywi7ALLDVsfjavrItgd9Gdew",
+  "date": "2026-12-19T17:58:29.258Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=caa850a5-c273-48a9-820a-93cf45dd871d",
+  "title": null,
+  "text": "I like the app but I'm probably going to have to uninstall it. It keeps giving me this pop-up notification and I've tried everything to get rid of it but I can't. It just keeps coming back.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    }
+  ]
+}

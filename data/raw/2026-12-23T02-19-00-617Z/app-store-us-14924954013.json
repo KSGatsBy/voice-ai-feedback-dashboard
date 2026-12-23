@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1678612648"
+    },
+    "name": {
+      "label": "CorpseratePunishment"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-17T08:43:51-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14924954013"
+  },
+  "title": {
+    "label": "Wispr Flow changed my life"
+  },
+  "content": {
+    "label": "As a person with one damaged hand and no capacity to type anymore and not even able to write with my offhand, I have become completely dependent on Wispr Flow. It literally opens up the entire world to me... Other speech-to-text systems were completely useless.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

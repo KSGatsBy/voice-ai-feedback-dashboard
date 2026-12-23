@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1965575227"
+    },
+    "name": {
+      "label": "そこらの暇人だ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-19T09:10:49-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14933308836"
+  },
+  "title": {
+    "label": "とても良き(*•̀ᴗ•́*)👍"
+  },
+  "content": {
+    "label": "キーボード着せ替えは無料でかわいいデザインが多く、とても良いです。\n\n顔文字絵文字も豊富で選び放題です、自分で作った顔文字を他の方に共有することも可能です\n\n私はよくSimeji部という機能を使っています。これは他の人の投稿が見れる機能でほかのアプリでは規制されてそうな内容まで投稿されています、これに関してですが良くない節もありますが家庭事情や学校生活などの悩みを言い合ったり、励ましだったりしていて誰かの心の支えになっているアプリです",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

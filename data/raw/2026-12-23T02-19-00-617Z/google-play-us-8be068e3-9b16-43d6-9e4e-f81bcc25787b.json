@@ -1,0 +1,29 @@
+{
+  "id": "8be068e3-9b16-43d6-9e4e-f81bcc25787b",
+  "userName": "Lila Demeyer- Lorette",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLtZ_pDCT3orX3yqvTk8UPBoqf6RhPkFsDczJf9uWSXVYZ7xB4H=mo",
+  "date": "2026-12-18T20:03:02.491Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=8be068e3-9b16-43d6-9e4e-f81bcc25787b",
+  "title": null,
+  "text": "tellement utile ! j'adore",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    }
+  ]
+}
