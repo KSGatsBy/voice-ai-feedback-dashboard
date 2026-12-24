@@ -1,9 +1,34 @@
 {
   "prompt_sha256": "f3bc8adf9af8258298ee5f8c693d0ba3b74b85930b95f4f12b7af82a853775e1",
-  "total": 16,
-  "completed": 16,
-  "skipped_non_voice": 4,
-  "remaining": 958,
+  "total": 300,
+  "completed": 31,
+  "skipped_non_voice": 8,
+  "remaining": 1048,
   "quarantined": 0,
-  "failed": []
+  "failed": [
+    {
+      "id": "GP-e36fd5a7-6151-46f4-b87d-5a6327c7ca80",
+      "source": "google_play",
+      "source_id": "e36fd5a7-6151-46f4-b87d-5a6327c7ca80",
+      "retry_count": 0,
+      "stage": "review",
+      "attempt": 1,
+      "reason": "AI HTTP 429: litellm.RateLimitError: AzureException RateLimitError - {\n  \"error\": {\n    \"message\": \"Your requests to gpt-6-luna for gpt-6-luna in japaneast have exceeded token rate limit.\",\n    \"type\": \"too_many_requests\",\n    \"param\": null,\n    \"code\": \"rate_limit_exceeded\"\n  }\n}. Received Model Group=gbu-azure-gpt-6-luna\nAvailable Model Group Fallbacks=None",
+      "fatal": true,
+      "returned": null,
+      "validation": null
+    },
+    {
+      "id": "GP-efa598c1-c4b4-4d22-a699-ff67e5cbade4",
+      "source": "google_play",
+      "source_id": "efa598c1-c4b4-4d22-a699-ff67e5cbade4",
+      "retry_count": 0,
+      "stage": "summary",
+      "attempt": 1,
+      "reason": "AI HTTP 429: litellm.RateLimitError: AzureException RateLimitError - {\n  \"error\": {\n    \"message\": \"Your requests to gpt-6-luna for gpt-6-luna in japaneast have exceeded token rate limit.\",\n    \"type\": \"too_many_requests\",\n    \"param\": null,\n    \"code\": \"rate_limit_exceeded\"\n  }\n}. Received Model Group=gbu-azure-gpt-6-luna\nAvailable Model Group Fallbacks=None",
+      "fatal": true,
+      "returned": null,
+      "validation": null
+    }
+  ]
 }
