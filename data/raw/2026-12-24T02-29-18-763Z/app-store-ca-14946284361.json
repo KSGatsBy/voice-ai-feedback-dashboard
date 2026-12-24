@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/ca/reviews/id1481520731"
+    },
+    "name": {
+      "label": "JG27182818"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-22T12:07:49-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14946284361"
+  },
+  "title": {
+    "label": "Laggy keyboard"
+  },
+  "content": {
+    "label": "Voice transcription works great but the app’s third party keyboard is super laggy and unresponsive, meaning I have to switch back to the default keyboard when I want to type.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/ca/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

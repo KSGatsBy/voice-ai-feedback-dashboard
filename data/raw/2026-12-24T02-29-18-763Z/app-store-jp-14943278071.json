@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1714592784"
+    },
+    "name": {
+      "label": "田舎の否か"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T18:34:25-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14943278071"
+  },
+  "title": {
+    "label": "コンパネ、でしたっけ"
+  },
+  "content": {
+    "label": "どうも、田舎の否かです。\nコンパネを変えるためにVIPにならなきゃならない、と書いてありますが、無料でできるようにして欲しいです。\n\n何故かと言うと\n熊のマークを誤タップするのが多く、無料版だと消したりできないからです。めちゃくちゃ不便です。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1637712441"
+    },
+    "name": {
+      "label": "The mean one Mr.Grinch"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-22T12:05:49-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14946278366"
+  },
+  "title": {
+    "label": "Help talking right"
+  },
+  "content": {
+    "label": "The best",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

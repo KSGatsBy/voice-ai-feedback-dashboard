@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/gb/reviews/id601603826"
+    },
+    "name": {
+      "label": "Best goals app"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-22T12:32:19-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14946357078"
+  },
+  "title": {
+    "label": "Brilliant tool."
+  },
+  "content": {
+    "label": "Speed and productivity have increased my day-to-day with this tool.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/gb/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

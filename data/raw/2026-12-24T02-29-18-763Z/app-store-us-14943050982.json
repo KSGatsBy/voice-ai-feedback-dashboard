@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1197443510"
+    },
+    "name": {
+      "label": "Deuce Sims"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T17:11:15-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14943050982"
+  },
+  "title": {
+    "label": "Bought back my time!"
+  },
+  "content": {
+    "label": "I'm actually using Wispr Flow as I write this right now, but over the last two years of my life, I've journaled excessively. I've worked with tools that require a lot of writing, and until I heard about this tool called Wispr Flow, I was wasting so much time typing those words.\n\nSince using the tool, I've been able to buy back so many hours, save so much time, and do three times the amount of work. What an amazing tool! The accuracy. I've used other audio tools, and I've had to repeat myself over and over and over again.\n\nWhoever's behind Wispr Flow, that amazing team they have running this: this is an amazing tool, and I intend on using it for the rest of my life.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

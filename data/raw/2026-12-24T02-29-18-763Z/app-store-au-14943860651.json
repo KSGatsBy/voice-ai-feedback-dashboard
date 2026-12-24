@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/au/reviews/id226106030"
+    },
+    "name": {
+      "label": "Queglay"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T22:37:34-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14943860651"
+  },
+  "title": {
+    "label": "Used to be good"
+  },
+  "content": {
+    "label": "Buggy as hell, and bad service with a smile doesn’t make it good.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/au/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

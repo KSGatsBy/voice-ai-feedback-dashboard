@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id993315108"
+    },
+    "name": {
+      "label": "Jay Jam Jo"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T20:03:54-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14943510442"
+  },
+  "title": {
+    "label": "So helpful! I even used it for this."
+  },
+  "content": {
+    "label": "I recently hurt my wrist, and after being curious about this app, I decided to download it. Honestly, I'm so impressed! It's made everything so much easier, and everything is so much clearer. My dictation and my pauses are accounted for, and the punctuation is so much better than the native Apple dictation tool.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id37748712"
+    },
+    "name": {
+      "label": "trekken73"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-16T20:24:56-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.3.1"
+  },
+  "id": {
+    "label": "14922865996"
+  },
+  "title": {
+    "label": "Needs Vision Pro support"
+  },
+  "content": {
+    "label": "Works great on iPad and I phone, but doesn’t support Vision Pro and with as bad as series dictation is this is seriously needed",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6766791501&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

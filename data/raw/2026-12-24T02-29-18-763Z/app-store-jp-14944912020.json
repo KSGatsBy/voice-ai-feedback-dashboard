@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1492238943"
+    },
+    "name": {
+      "label": "ひなチーズ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-22T05:22:41-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14944912020"
+  },
+  "title": {
+    "label": "ごみ"
+  },
+  "content": {
+    "label": "急にキーボード出なくなったし、音声入力邪魔すぎる。使わんし違うとこにしろよ。邪魔やねん。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

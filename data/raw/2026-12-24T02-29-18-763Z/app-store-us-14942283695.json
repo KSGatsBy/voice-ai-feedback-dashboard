@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1970557639"
+    },
+    "name": {
+      "label": "Jainny_ur _fav _girl_"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T12:35:48-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14942283695"
+  },
+  "title": {
+    "label": "Such an amazing app!"
+  },
+  "content": {
+    "label": "Every single time I need to text someone or write notes or need to take something that people are telling me, I just got to record, let the person speak, then stop recording. Boom, it's all there in one organized section! Also, not only does it keep your words organized, but it's really fast. Instead of typing for minutes, you could just say it, and then boom, it's all done! You should really try this app. 5 stars, I love it!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

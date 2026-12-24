@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id234074141"
+    },
+    "name": {
+      "label": "ニャルラトホテプ555"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-22T06:14:34-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14945092032"
+  },
+  "title": {
+    "label": "定型文"
+  },
+  "content": {
+    "label": "今まであった機能を削除して復活させるのには課金しろは悪質過ぎる",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

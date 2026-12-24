@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id85432961"
+    },
+    "name": {
+      "label": "Yasmhine"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T09:40:57-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14941713509"
+  },
+  "title": {
+    "label": "REALLY GOOD APP"
+  },
+  "content": {
+    "label": "This is a really good app especially if you're a very slow typer and your grammar isn't as good. Wispr Flow will fix it for you. It makes typing and writing, or even sending a simple text, so much easier for you. If you change your mind it will correct your errors. If you have a friend who has an unusually spelled name, Wispr Flow has a dictionary so you can put your friend's name in and how to pronounce it. I really like this app and I definitely think you should download it!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id173419453"
+    },
+    "name": {
+      "label": "DanubePM"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-22T08:23:42-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14945550822"
+  },
+  "title": {
+    "label": "Onboarding Too Long"
+  },
+  "content": {
+    "label": "Please don’t give me a personality test with 10 prompts. I just want to use your app. Especially when I’m setting up an old account on a new device. Infuriating.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

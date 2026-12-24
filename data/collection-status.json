@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:00:19.707Z",
+  "generated_at": "2026-12-24T02:29:18.763Z",
   "window": {
     "start": "2026-12-16T01:00:00.000Z",
     "end": "2026-12-23T01:00:00.000Z",
@@ -11,7 +11,7 @@
       "status": "ok",
       "attempted": 16,
       "succeeded": 16,
-      "new_records": 4,
+      "new_records": 31,
       "errors": []
     },
     "App Store": {
@@ -19,7 +19,7 @@
       "status": "ok",
       "attempted": 17,
       "succeeded": 17,
-      "new_records": 0,
+      "new_records": 37,
       "errors": []
     },
     "Reddit": {

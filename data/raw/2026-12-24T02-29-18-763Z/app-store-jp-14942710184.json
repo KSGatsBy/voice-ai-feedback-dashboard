@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1394303904"
+    },
+    "name": {
+      "label": "処刑猫"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T15:04:56-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14942710184"
+  },
+  "title": {
+    "label": "早く修正して"
+  },
+  "content": {
+    "label": "早くこのマイク消せ。いちいちうぜぇわ。たまたま押したらガチャガチャ動きやがって。そもそも使わねぇし勧めてくんな。あと固定すんなデカくすんな要らねぇ。使わねぇよ。でもそれ以外はとても良い。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

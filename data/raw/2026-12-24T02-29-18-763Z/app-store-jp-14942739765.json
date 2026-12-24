@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1894133157"
+    },
+    "name": {
+      "label": "ぷるるん！乳"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T15:15:58-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14942739765"
+  },
+  "title": {
+    "label": "最小は友人からの進め"
+  },
+  "content": {
+    "label": "友人からの進めで使い始めてみたが…今では、めちゃくちゃ使ってます。笑\n自分好みに変えたりも出来るから、めっちゃ嬉しいです\n\n風景や様々な画面が有り悩んだりもしますね😅ww\n\n保存もできたりするから、最高です👍",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

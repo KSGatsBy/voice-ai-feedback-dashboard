@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id41523153"
+    },
+    "name": {
+      "label": "omar0131"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T19:34:42-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.17.1"
+  },
+  "id": {
+    "label": "14943437440"
+  },
+  "title": {
+    "label": "Please..."
+  },
+  "content": {
+    "label": "I would like it so that when I write in audio, I don't have to leave the application and log in to yours again, but continue with what I want to say.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

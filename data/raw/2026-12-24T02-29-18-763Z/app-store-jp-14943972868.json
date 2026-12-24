@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2005233993"
+    },
+    "name": {
+      "label": "うどんのぺ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T23:28:32-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14943972868"
+  },
+  "title": {
+    "label": "Simejiさん！🍄"
+  },
+  "content": {
+    "label": "自分で好きな着せ替えのキーボードを作ってたら、最後に音を設定できるとこあるじゃないですか！あそこで設定してる時はちゃんと音が鳴るのに、LINEで使ってみると全然音が鳴らないし、すっっっっごくたまに急に1、2回位だけ音が出るのは何故ですか!?びっくりしちゃいます！(⊙⊙).ᐟ.ᐟ.ᐟ.ᐟそこの理由が知りたいのと、あと！出来ればでいいんですが…………………………\n自分の推し様とコラボしていただくことって可能ですかね…？\n因みに自分の推し様は日常組さんというゲーム実況者グループです！Simejiさんの絵文字すっごくかわいいのでこれからも使わせていただきます！💕よろしくお願い致しますm(_ _)m",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

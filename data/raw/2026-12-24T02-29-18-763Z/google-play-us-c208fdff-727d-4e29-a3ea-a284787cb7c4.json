@@ -1,0 +1,29 @@
+{
+  "id": "c208fdff-727d-4e29-a3ea-a284787cb7c4",
+  "userName": "Vuca",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUudHuVqR-eideZbfuTOPXldUTZH6bptkRxu34C6wuUDHdkIHZS",
+  "date": "2026-12-22T15:01:46.610Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=c208fdff-727d-4e29-a3ea-a284787cb7c4",
+  "title": null,
+  "text": "The downside of text-to-speech thus far was that it transcribes every word verbatim, including umms and accidental words. But what this app does is FIRST it records you, and THEN it processes it to fix it up and spits out what you were actually intending to say and removes all the mistakes and formats it correctly. Artificial intelligence is awesome!",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}

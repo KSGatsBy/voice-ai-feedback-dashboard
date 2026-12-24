@@ -1,0 +1,29 @@
+{
+  "id": "daf50381-18ef-4d3e-add2-2dba5326d97b",
+  "userName": "Abdolhosein V. Ebrahimi",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW3ZJp1jxVM_KoPmO2T__YEBvJ9nQMLlSVyRtrHa7Q6vR2kt-Izfw",
+  "date": "2026-12-22T16:59:20.831Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=daf50381-18ef-4d3e-add2-2dba5326d97b",
+  "title": null,
+  "text": "I wish it had an option to change the color of the bubble.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    }
+  ]
+}

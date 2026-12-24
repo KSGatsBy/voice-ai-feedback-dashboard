@@ -1,0 +1,29 @@
+{
+  "id": "4b7a2f80-3a43-4eb3-ad8c-bebb4270b0ff",
+  "userName": "Lolas account Hi",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLgT1W-M4cxZuQIf7jB5jRf3SBZdaiZ52wedo9bVNtDeSAQCg=mo",
+  "date": "2026-12-22T19:38:38.827Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=4b7a2f80-3a43-4eb3-ad8c-bebb4270b0ff",
+  "title": null,
+  "text": "Wispr Flow is great. You can even use emojis. If you say \"smiley face\" you'll get 😊. It's really handy. It gives you bullet lists so let's make one right now. Shopping list: - Maltesers - bananas - apples - milk - tomatoes The only thing about is that it might spell a name wrong. I gave it four stars because like the name Sky would be spelled SKY instead of SKYE. It's really nice though. If you found this helpful, thank you.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 2
+    }
+  ]
+}

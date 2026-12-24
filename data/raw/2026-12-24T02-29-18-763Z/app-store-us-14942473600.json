@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id959966322"
+    },
+    "name": {
+      "label": "I think you should try out"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-21T13:40:12-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14942473600"
+  },
+  "title": {
+    "label": "This deserves a five out of five stars."
+  },
+  "content": {
+    "label": "This app is so amazing. It shortens down what I say to actual reading pieces. It's amazing.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
