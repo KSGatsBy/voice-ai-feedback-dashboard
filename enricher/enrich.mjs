@@ -27,7 +27,9 @@ const limitFlagIdx=process.argv.indexOf('--limit');
 const limit=Number((limitFlagIdx>=0?process.argv[limitFlagIdx+1]:process.env.ANALYSIS_LIMIT)||100);
 if(!Number.isInteger(limit)||limit<1)throw new Error('Invalid ANALYSIS_LIMIT');
 const concurrency=Math.max(1,Number(process.env.ENRICH_CONCURRENCY||4));
+const delayMs=Math.max(0,Number(process.env.ENRICH_DELAY_MS||0));
 const maxRetries=Math.max(1,Number(process.env.MAX_ENRICH_RETRIES||3));
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const retryQuarantined=process.env.RETRY_QUARANTINED==='true';
 const simejiFullEnrich=process.env.SIMEJI_FULL_ENRICH==='true';
 
@@ -123,22 +125,34 @@ async function ask(record,stage,input,check,instruction=''){
   prompt:prompts[stage]+'\n'+instruction,
   check:v=>{const res=check(v);accepted=v;return res;},
   request:async messages=>{
-   const response=await fetch(base+'/chat/completions',{
-    method:'POST',
-    redirect:'error',
-    signal:AbortSignal.timeout(90000),
-    headers:{Authorization:`Bearer ${apiKey}`,'Content-Type':'application/json'},
-    body:JSON.stringify({model,response_format:{type:'json_object'},messages})
-   });
-   if(!response.ok){
+   const maxRateRetries=4;
+   for(let rAttempt=0;rAttempt<=maxRateRetries;rAttempt++){
+    if(delayMs>0)await sleep(delayMs);
+    const response=await fetch(base+'/chat/completions',{
+     method:'POST',
+     redirect:'error',
+     signal:AbortSignal.timeout(90000),
+     headers:{Authorization:`Bearer ${apiKey}`,'Content-Type':'application/json'},
+     body:JSON.stringify({model,response_format:{type:'json_object'},messages})
+    });
+    if(response.ok){
+     const body=await response.json();
+     return JSON.parse(body.choices?.[0]?.message?.content||'null');
+    }
     const detail=await response.json().catch(()=>({}));
     const message=String(detail.error?.message||'').split(apiKey).join('[REDACTED]').replace(/sk-[A-Za-z0-9_-]+/g,'[REDACTED]').slice(0,800);
+    if([429,502,503,504].includes(response.status)&&rAttempt<maxRateRetries){
+     const retryHeader=Number(response.headers?.get?.('retry-after')||0);
+     const msgMatch=message.match(/retry\s+after\s+(\d+)\s*s/i);
+     const waitSec=Math.min(60,Math.max(retryHeader||0,msgMatch?Number(msgMatch[1])+2:0,(rAttempt+1)*15));
+     console.warn(`[${record.id}] ${stage} HTTP ${response.status} rate-limited; backing off ${waitSec}s (retry ${rAttempt+1}/${maxRateRetries})`);
+     await sleep(waitSec*1000);
+     continue;
+    }
     const error=new Error(`AI HTTP ${response.status}: ${message}`);
     error.fatal=[401,402,403,429].includes(response.status);
     throw error;
    }
-   const body=await response.json();
-   return JSON.parse(body.choices?.[0]?.message?.content||'null');
   },
   onFailure:async detail=>{
    await logAttempt({id:record.id,source:record.source,source_id:record.source_id,...detail});

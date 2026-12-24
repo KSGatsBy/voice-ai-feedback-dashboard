@@ -49,8 +49,9 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: gbu-azure-gpt-6-luna
           OPENAI_BASE_URL: https://gw.gburouter.com/v1
-          ANALYSIS_LIMIT: '300'
-          ENRICH_CONCURRENCY: '5'
+          ANALYSIS_LIMIT: '120'
+          ENRICH_CONCURRENCY: '2'
+          ENRICH_DELAY_MS: '600'
       - name: Preserve completed and pending records
         if: always()
         run: bash scripts/save-data.sh
