@@ -1,0 +1,29 @@
+{
+  "id": "5263a0c3-3761-408a-94e0-609d11223d71",
+  "userName": "Ricky Lipe",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXh1830umZtDFLhZefRWFctOCrhNdUK_Xz2kJlFKNc-KjXAjwPvTw",
+  "date": "2026-12-28T02:04:20.273Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=5263a0c3-3761-408a-94e0-609d11223d71",
+  "title": null,
+  "text": "I have used Wispr Flow since the moment I found out about it because it was by far the best speech to text translation or conversion app, however you want to phrase it, that has existed for the objective. I use it everyday on a daily basis, in multiple facets of my job, my personal life, and any way that talking could just save me any time. Up until a day ago, it worked perfectly; once I noticed the hover button gone, it hasn't shown its stupid little buttoo face sense. WisprFlow != Working",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    }
+  ]
+}

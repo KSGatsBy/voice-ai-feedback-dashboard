@@ -1,0 +1,29 @@
+{
+  "id": "da826d95-e5e3-491a-b61d-a7d53b5a10e3",
+  "userName": "Jared Ide",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXzrEG96lwUt1sD63zFmAu2RBKkAJCi2kASrb4fz3-HDftSickvew",
+  "date": "2026-12-28T20:28:05.268Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.typeless.mobile&reviewId=da826d95-e5e3-491a-b61d-a7d53b5a10e3",
+  "title": null,
+  "text": "I like it, but don't love it. The voice recognition is excellent and the pop up can run along with your desired keyboard, that was a previous sore spot. The issue I have at the moment is that pop up floating button pops up on every page even with no fields to fill in and without the keyboard open. It gets in the way when I don't need it. If you press and hold and drag it to the bottom to remove it, it comes back almost immediately without being removed.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.17.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "7c836b1b-e7e5-4f8c-b877-98de18c5a6df",
+  "userName": "Bharat Shah",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJo-kWNBlhKvfR4JnBpPwZA1A-qa9Z-prmfOjtcRZZI8OmO8g=mo",
+  "date": "2026-12-28T14:43:08.171Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=7c836b1b-e7e5-4f8c-b877-98de18c5a6df",
+  "title": null,
+  "text": "I hit my weekly limit soon so I am a little on edge but if not for weekly limits I rate this app a solid 1000000/100000000",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}

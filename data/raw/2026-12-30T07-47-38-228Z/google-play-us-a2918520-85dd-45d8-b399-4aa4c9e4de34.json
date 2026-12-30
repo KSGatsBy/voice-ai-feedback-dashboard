@@ -1,0 +1,29 @@
+{
+  "id": "a2918520-85dd-45d8-b399-4aa4c9e4de34",
+  "userName": "Devon T",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJsuaAcXlSQS3GTM6tRUUf7Zfj-LCy2Hltlxc3s8YbAGsMvhg=mo",
+  "date": "2026-12-28T00:11:49.991Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=a2918520-85dd-45d8-b399-4aa4c9e4de34",
+  "title": null,
+  "text": "genuinely horrible button placement. when ever i want to send a text on say a horizontal mode on my phone the damn bubble keeps blocking it. Also it is not much different than TTS on your phone. DONT SPEND MONEY ON THIS GARBAGE OF AN APP!",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    }
+  ]
+}

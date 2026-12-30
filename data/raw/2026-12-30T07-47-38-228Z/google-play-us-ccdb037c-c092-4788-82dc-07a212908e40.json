@@ -1,0 +1,29 @@
+{
+  "id": "ccdb037c-c092-4788-82dc-07a212908e40",
+  "userName": "Gabriel Chacon",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU3nothk1K_psXw_2sMDtfnL6gZYybYC4i2Hq0JZsioZcJOZSo",
+  "date": "2026-12-28T02:21:04.479Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=ccdb037c-c092-4788-82dc-07a212908e40",
+  "title": null,
+  "text": "Absolutely incredible. I could never imagine a world not having Wispr Flow downloaded on my phone now. This app has tremendously helped me out in terms of using my phone and helping me being more productive. 10/10",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    }
+  ]
+}

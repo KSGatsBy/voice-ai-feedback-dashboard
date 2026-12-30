@@ -1,0 +1,29 @@
+{
+  "id": "a537ac9a-2aac-481e-85b9-906b9a2f338f",
+  "userName": "Kylo B, ReyeS",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJzlCLHMmdT4ulWzIr46RYkkNRY7pGbpMO76gsJkM9sPF31PHQ=mo",
+  "date": "2026-12-26T04:22:44.633Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=a537ac9a-2aac-481e-85b9-906b9a2f338f",
+  "title": null,
+  "text": "❤️❤️❤️❤️",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 1
+    }
+  ]
+}

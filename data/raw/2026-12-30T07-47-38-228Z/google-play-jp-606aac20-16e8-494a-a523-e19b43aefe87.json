@@ -1,0 +1,29 @@
+{
+  "id": "606aac20-16e8-494a-a523-e19b43aefe87",
+  "userName": "佐藤陽子（よーちゃん）",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUpDCdEvdDDou9GnRmXFkMb7MVYbxR2aJZmcBPU0tFR4f5hqclB",
+  "date": "2026-12-25T04:05:26.575Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=606aac20-16e8-494a-a523-e19b43aefe87",
+  "title": null,
+  "text": "ゴジラのエフェクトが一部出ない事があったようなので残念でしかありません。",
+  "replyDate": null,
+  "replyText": null,
+  "version": "23.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    }
+  ]
+}

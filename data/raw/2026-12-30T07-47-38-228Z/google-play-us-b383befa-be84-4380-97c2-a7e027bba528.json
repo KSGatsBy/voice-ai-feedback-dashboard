@@ -1,0 +1,29 @@
+{
+  "id": "b383befa-be84-4380-97c2-a7e027bba528",
+  "userName": "Rashed",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV6rx8ZIu1p5p41Ps7Mz0bxsu2TTCVv_3niP5yQh0wagsh9uoIl",
+  "date": "2026-12-28T11:25:05.802Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=b383befa-be84-4380-97c2-a7e027bba528",
+  "title": null,
+  "text": "I used to use other voice-to-text apps, but I struggled a lot with getting the pronunciation and punctuation right. Even after trying many times to fix the issues, nothing changed. Then I heard about this app, and honestly, it's incredibly easy to use, sophisticated and unmatched. Everything I say, it catches voices like glue, TBH! 😄 I don't even know how to thank the developers of this app. Lots of love ❤️ to them for saving my time and helping me get rid of all the hassle. Hats off! 🫡",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "332a6c3b-b959-4735-9e21-fe9e2489cb58",
+  "userName": "Malik Khan",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUT0Cf9jAaN2K7LZniLGHIPDGEw2NAhzcMeQnSqhM7HOlnf_Yso",
+  "date": "2026-12-28T14:21:12.138Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=332a6c3b-b959-4735-9e21-fe9e2489cb58",
+  "title": null,
+  "text": "Not good,, very very very costly",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    }
+  ]
+}

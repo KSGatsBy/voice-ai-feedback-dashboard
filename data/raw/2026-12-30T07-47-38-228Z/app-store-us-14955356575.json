@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id2006295588"
+    },
+    "name": {
+      "label": "Han_00x"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T19:26:31-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.17.1"
+  },
+  "id": {
+    "label": "14955356575"
+  },
+  "title": {
+    "label": "希望补充键盘排序功能"
+  },
+  "content": {
+    "label": "很喜欢，也希望在手机上用，作为主力输入法。\n希望增加键盘排序功能，即打开typeless后默认先打开键盘输入还是语音输入，可以在app里设置，因为有些场合不希望用语音输入，而每次转换app后打开键盘都是默认语音输入，需要每次都切换一次，很麻烦。谢谢🙏",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6749257650&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

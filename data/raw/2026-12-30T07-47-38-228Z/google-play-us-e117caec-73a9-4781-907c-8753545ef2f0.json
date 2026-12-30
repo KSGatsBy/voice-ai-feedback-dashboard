@@ -1,0 +1,29 @@
+{
+  "id": "e117caec-73a9-4781-907c-8753545ef2f0",
+  "userName": "Jp Jp",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJnXm61Twhy2FAEengRoBT4mWQ0uu2mycIh7yKjF8loHJ9H9A=mo",
+  "date": "2026-12-24T19:58:46.668Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=e117caec-73a9-4781-907c-8753545ef2f0",
+  "title": null,
+  "text": "Deceptive. Yes, it works but the cost is astronomical. This app is really, really expensive, and who could afford its cost. I'm a disabled veteran, and I can't afford this trash.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}

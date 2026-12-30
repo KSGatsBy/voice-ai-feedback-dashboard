@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id116613833"
+    },
+    "name": {
+      "label": "ook93"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-27T03:35:43-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "1.1.22"
+  },
+  "id": {
+    "label": "14964544391"
+  },
+  "title": {
+    "label": "音声認識はとても優秀。iPadでの使い勝手にも期待しています！"
+  },
+  "content": {
+    "label": "Mac・iPhone・iPadで利用しており、音声認識の精度や、辞書・カスタム指示が端末間で同期される点が気に入っています。Maxプランにも加入しました。\n\n一方、iPad Pro（M1）にMagic Keyboardを接続し、ウインドウ表示で複数のアプリを並べて作業する環境では、Aqua Voiceのキーボードを呼び出しにくく、音声入力を始めるまでに手間がかかります。現在はQuick Dictationで文字起こしした内容をコピーして貼り付けています。\n\niPadへのネイティブ対応や、外付けキーボード使用中でも簡単に音声入力を起動できる機能を希望します。また、iPhone・iPadでもリアルタイムモードや「送信して」などの音声コマンドが使えるようになると、さらに便利になると思います。\n\n音声入力が日常の作業に欠かせないものになりつつあるので、今後の進化にも期待しています。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

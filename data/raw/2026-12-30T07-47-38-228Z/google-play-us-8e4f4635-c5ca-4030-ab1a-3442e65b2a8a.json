@@ -1,0 +1,29 @@
+{
+  "id": "8e4f4635-c5ca-4030-ab1a-3442e65b2a8a",
+  "userName": "Bob Meyer",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU1ApX6GmRY2RK5It623BZOEBbprboROAWT6oPNI6zCEA7zRCnxhw",
+  "date": "2026-12-29T05:07:05.448Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=8e4f4635-c5ca-4030-ab1a-3442e65b2a8a",
+  "title": null,
+  "text": "A very handy tool that works well when needed.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    }
+  ]
+}

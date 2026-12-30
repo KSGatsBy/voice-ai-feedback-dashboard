@@ -1,0 +1,29 @@
+{
+  "id": "5f19b7cc-5e54-42d4-8c93-089a5aa6773b",
+  "userName": "Tom Trainer",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVJSiWQnE7g9C1sF6eB1OFw57sFAkNma7PK2nFzBUVbCRd1OeJSPg",
+  "date": "2026-12-28T12:37:08.274Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=5f19b7cc-5e54-42d4-8c93-089a5aa6773b",
+  "title": null,
+  "text": "gets it right the first time.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    }
+  ]
+}

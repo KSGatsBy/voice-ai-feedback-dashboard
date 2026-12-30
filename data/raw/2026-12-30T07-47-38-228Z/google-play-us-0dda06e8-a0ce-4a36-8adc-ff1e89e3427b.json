@@ -1,0 +1,29 @@
+{
+  "id": "0dda06e8-a0ce-4a36-8adc-ff1e89e3427b",
+  "userName": "Gavin Mophett",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocK4TKuillM_YiyXgKtQOe6SUp2_XtXvX7L7UdqNzfBV5cBPgA=mo",
+  "date": "2026-12-27T18:45:04.718Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=0dda06e8-a0ce-4a36-8adc-ff1e89e3427b",
+  "title": null,
+  "text": "The voice to text quality is unmatched but I wouldn't pay for a monthly subscription.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    }
+  ]
+}

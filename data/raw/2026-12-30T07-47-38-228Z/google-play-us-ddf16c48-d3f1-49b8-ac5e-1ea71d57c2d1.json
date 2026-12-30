@@ -1,0 +1,29 @@
+{
+  "id": "ddf16c48-d3f1-49b8-ac5e-1ea71d57c2d1",
+  "userName": "Somu Kang",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU5atrpbovt8ftFKH0TpyJ8i9y6K1mxaSXcUEYPKuBau0bl2y3YsA",
+  "date": "2026-12-24T18:54:53.276Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=ddf16c48-d3f1-49b8-ac5e-1ea71d57c2d1",
+  "title": null,
+  "text": "this app works so well it needs no ads to present it. I like the app more than the ad representing it... try it once, try it once. The WaThFak, you are even talking, the app works better than the people talk about it in the ad for it... so yes, I am impressed by it, it works well.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

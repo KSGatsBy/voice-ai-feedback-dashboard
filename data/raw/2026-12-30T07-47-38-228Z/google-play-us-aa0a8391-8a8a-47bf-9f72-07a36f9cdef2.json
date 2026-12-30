@@ -1,0 +1,29 @@
+{
+  "id": "aa0a8391-8a8a-47bf-9f72-07a36f9cdef2",
+  "userName": "Anna Kwiatkowska",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW6xIumxA2U-g-WPQGEGjAT1uGLZtcRPaTtq69jzz-dJQYhtMjc",
+  "date": "2026-12-24T15:58:35.465Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=aa0a8391-8a8a-47bf-9f72-07a36f9cdef2",
+  "title": null,
+  "text": "This app isn't the best if you stutter a lot. It does not pick up on any of my words and whenever it can't understand me it just resets. Also it uses a lot of AI. Plus who would be on ChatGPT? Also I bet most of these words are wrong because I use Wispr Flow. I think you shouldn't just focus on how fast it picks up on words. It should matter most in actually finding out what words people actually say and stop turning my words into Chinese.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 18,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 3
+    }
+  ]
+}

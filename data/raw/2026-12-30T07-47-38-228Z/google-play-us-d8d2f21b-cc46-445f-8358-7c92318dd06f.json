@@ -1,0 +1,29 @@
+{
+  "id": "d8d2f21b-cc46-445f-8358-7c92318dd06f",
+  "userName": "Nic Scott",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWHo61J-EbVQNi_g59ToW1OeKmStRRN54pnNByIbRMSr8N9FrewAQ",
+  "date": "2026-12-24T16:37:58.323Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=d8d2f21b-cc46-445f-8358-7c92318dd06f",
+  "title": null,
+  "text": "it's not unlimited free.... the \"ad\" on Google said \"Now unlimited talk to text.....\" it is not.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    }
+  ]
+}

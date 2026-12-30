@@ -1,0 +1,29 @@
+{
+  "id": "6fb57e4c-6a4d-49ed-b303-f8e3e4f27ce0",
+  "userName": "Christopher Brown",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIjIQruzJZf2qSIMceRGcVPxLk6LhXJVvXKmIfg9fhXwdJXYQ=mo",
+  "date": "2026-12-24T05:42:57.283Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6fb57e4c-6a4d-49ed-b303-f8e3e4f27ce0",
+  "title": null,
+  "text": "So far (3 days) this is an amazing app but with a major issue for me. I work in aviation and need times to be in 24 hour mode (UTC) and this is struggling to find a way to make this work. So every message I send needs sometimes editing but the rest of the message is significantly better",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

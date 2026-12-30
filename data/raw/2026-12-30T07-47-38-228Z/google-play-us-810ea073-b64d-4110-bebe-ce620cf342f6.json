@@ -1,0 +1,29 @@
+{
+  "id": "810ea073-b64d-4110-bebe-ce620cf342f6",
+  "userName": "Jason F.",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU4N6BMtfxT0K5cPCxc9fLqsAIP8_ACzXWgALPH1-C7jjNfokcH",
+  "date": "2026-12-25T22:04:54.363Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=810ea073-b64d-4110-bebe-ce620cf342f6",
+  "title": null,
+  "text": "Just downloaded but seems great so far. I don't like to have voice activated on my phone because then it's always listening to you. The option to just turn on the mic and speak when you're in a text field is really great.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    }
+  ]
+}

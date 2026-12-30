@@ -1,0 +1,29 @@
+{
+  "id": "2f7f8d1e-5836-4d45-a8ec-421c3e627ce1",
+  "userName": "goto t.",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLoXePy4UE_V3qPEAXTT8EqvLeDSe7befh-F_HBgMxYscbYfg=mo",
+  "date": "2026-12-27T13:59:10.220Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=2f7f8d1e-5836-4d45-a8ec-421c3e627ce1",
+  "title": null,
+  "text": "分かりやすいやりたいと思うちっちゃいこもやりやすいと思うと思います。",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    }
+  ]
+}

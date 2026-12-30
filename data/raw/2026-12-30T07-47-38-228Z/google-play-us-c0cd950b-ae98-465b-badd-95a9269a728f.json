@@ -1,0 +1,29 @@
+{
+  "id": "c0cd950b-ae98-465b-badd-95a9269a728f",
+  "userName": "Fatma Al-Karkhe",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJXnUo7WRbjv40ljXnLv_Y0Eg4OMbgYiHawsB4X_-75vpi-IA=mo",
+  "date": "2026-12-25T03:53:14.138Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=c0cd950b-ae98-465b-badd-95a9269a728f",
+  "title": null,
+  "text": "It always gets the words and the spelling wrong, it just wastes your time. I do NOT recommend.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    }
+  ]
+}

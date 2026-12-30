@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id145819294"
+    },
+    "name": {
+      "label": "zero21245"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T14:17:34-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "1.1.22"
+  },
+  "id": {
+    "label": "14954627821"
+  },
+  "title": {
+    "label": "ダークパターン悪徳企業"
+  },
+  "content": {
+    "label": "料金体系が悪徳すぎる。年額支払いにわからない感じで入れさせられたり、プロなどにダウングレードしようとすると、また元の画面に戻ったり。\n\nとにかく騙して金を取りたいといった社内倫理観の欠如を感じた。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

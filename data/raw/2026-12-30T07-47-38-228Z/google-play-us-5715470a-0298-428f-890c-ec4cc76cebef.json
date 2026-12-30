@@ -1,0 +1,29 @@
+{
+  "id": "5715470a-0298-428f-890c-ec4cc76cebef",
+  "userName": "Decoy Nochoice",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWi811j_k_Z35z4TmJGTdPaE3NO_d32yOz1IkNxf-tBkrNok6fN",
+  "date": "2026-12-24T18:01:40.912Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=5715470a-0298-428f-890c-ec4cc76cebef",
+  "title": null,
+  "text": "yeah! THe Best I've ever used FOR SURE and No Ads",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

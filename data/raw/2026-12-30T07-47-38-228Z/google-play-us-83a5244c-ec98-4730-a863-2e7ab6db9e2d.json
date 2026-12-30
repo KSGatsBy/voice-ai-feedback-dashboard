@@ -1,0 +1,29 @@
+{
+  "id": "83a5244c-ec98-4730-a863-2e7ab6db9e2d",
+  "userName": "James",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUWJXEl6TSRCKHqfhocxjLje0QPuLWbKJQbM4zsqgqXP-xD7-Y91g",
+  "date": "2026-12-24T05:16:14.370Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=83a5244c-ec98-4730-a863-2e7ab6db9e2d",
+  "title": null,
+  "text": "super invasive. requires full control access over your phone, including hardware (camera, microphone, etc.) why does a speech app need camera access? can't even get through setup without a whole data collection scheme. you don't need to know what I do for work to let me use your app. instantly uninstalled.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 9,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 1
+    }
+  ]
+}

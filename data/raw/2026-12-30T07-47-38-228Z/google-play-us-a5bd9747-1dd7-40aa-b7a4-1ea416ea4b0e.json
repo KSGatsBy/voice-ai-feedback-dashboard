@@ -1,0 +1,29 @@
+{
+  "id": "a5bd9747-1dd7-40aa-b7a4-1ea416ea4b0e",
+  "userName": "Craig",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLlPwp4Y5dI9U02EDJmoVhW2c_X3wtW_8b3rn1y2IciQ2yUFw=mo",
+  "date": "2026-12-26T10:56:33.304Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=a5bd9747-1dd7-40aa-b7a4-1ea416ea4b0e",
+  "title": null,
+  "text": "Never worked, reset all my app settings, took forever to sort phone after installing this.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    }
+  ]
+}

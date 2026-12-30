@@ -1,0 +1,29 @@
+{
+  "id": "aa5be0e6-4c34-49ee-9d3a-8e4dfd59e848",
+  "userName": "Mathisha Gammanpila",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUkJPLC7vee02IbZezXYqp-MspUqMerWSz2xudeFPVvo9I809Dp-w",
+  "date": "2026-12-24T02:16:55.794Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=aa5be0e6-4c34-49ee-9d3a-8e4dfd59e848",
+  "title": null,
+  "text": "The best TTS app I've ever seen",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    }
+  ]
+}

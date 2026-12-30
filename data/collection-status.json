@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T02:29:18.763Z",
+  "generated_at": "2026-12-30T07:47:38.228Z",
   "window": {
-    "start": "2026-12-16T01:00:00.000Z",
-    "end": "2026-12-23T01:00:00.000Z",
+    "start": "2026-12-23T01:00:00.000Z",
+    "end": "2026-12-30T01:00:00.000Z",
     "timezone": "Asia/Shanghai"
   },
   "platforms": {
@@ -11,7 +11,7 @@
       "status": "ok",
       "attempted": 16,
       "succeeded": 16,
-      "new_records": 31,
+      "new_records": 207,
       "errors": []
     },
     "App Store": {
@@ -19,7 +19,7 @@
       "status": "ok",
       "attempted": 17,
       "succeeded": 17,
-      "new_records": 37,
+      "new_records": 4,
       "errors": []
     },
     "Reddit": {

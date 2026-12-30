@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1431948550"
+    },
+    "name": {
+      "label": "TF0119"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-23T11:07:15-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "1.1.22"
+  },
+  "id": {
+    "label": "14950147407"
+  },
+  "title": {
+    "label": "最高だが"
+  },
+  "content": {
+    "label": "日本語のキーボードが欲しいです。本当にお願いします。\n\nそしたら最上位プランに入りますから、お願いします。本当にお願いします。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=6759074969&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

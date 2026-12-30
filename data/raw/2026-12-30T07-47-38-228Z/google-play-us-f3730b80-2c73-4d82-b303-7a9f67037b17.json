@@ -1,0 +1,29 @@
+{
+  "id": "f3730b80-2c73-4d82-b303-7a9f67037b17",
+  "userName": "Joel Henslee",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWX1Uq_XzmqluZAW4IdzV2n82_N3Z5-MdwsaCPa-n604ddNeOEb",
+  "date": "2026-12-25T04:21:40.465Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=f3730b80-2c73-4d82-b303-7a9f67037b17",
+  "title": null,
+  "text": "it didnt even work on my samsung ≠",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 2
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "c4e13a14-9ed4-4626-9d73-1746e7b184de",
+  "userName": "Marc Staveley",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUCjVAYn_XMtjuE06g5b4I7Ti0ZkkNCx9Gs7xjCiQFV89Zfrbga",
+  "date": "2026-12-26T23:41:32.220Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=c4e13a14-9ed4-4626-9d73-1746e7b184de",
+  "title": null,
+  "text": "The floating button keeps getting in the way, uninstalled.",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    }
+  ]
+}
