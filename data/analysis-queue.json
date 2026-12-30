@@ -37255,7 +37255,9 @@
         "end": "2026-12-30T01:00:00.000Z",
         "timezone": "Asia/Shanghai"
       },
-      "enrichment_status": "pending"
+      "enrichment_status": "pending",
+      "analysis_cache": {},
+      "last_error": "AI HTTP 403: "
     },
     {
       "source": "google_play",
@@ -43851,7 +43853,9 @@
         "end": "2026-12-30T01:00:00.000Z",
         "timezone": "Asia/Shanghai"
       },
-      "enrichment_status": "pending"
+      "enrichment_status": "pending",
+      "analysis_cache": {},
+      "last_error": "AI HTTP 403: "
     },
     {
       "source": "google_play",
